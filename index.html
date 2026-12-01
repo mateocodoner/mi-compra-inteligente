@@ -2239,7 +2239,7 @@ function render(){
 
 const aviso=`<p class="aviso">Precios orientativos de demostración. App independiente, sin relación con ningún supermercado.</p>`;
 
-const VERSION_APP='28 · 1 dic';  // súbela en cada cambio: sirve para saber qué versión tiene cada móvil
+const VERSION_APP='29 · 1 dic';  // súbela en cada cambio: sirve para saber qué versión tiene cada móvil
 const PRESU_MIN=20, PRESU_MAX=400;
 const FRECUENCIAS=[[7,'Toda la semana','De lunes a domingo'],[4,'4 días','Desde hoy'],[3,'3 días','Desde hoy'],[2,'2 días','Desde hoy']];
 function vHogar(){
@@ -2764,8 +2764,7 @@ function pintarBienvenida(){
   if(obPaso===0){
     cuerpo=obCab('¿Para cuántos','compramos?','Empezamos por lo básico: quién come y cuánto queréis gastar.')+`
       <div class="ob-bloque">
-        <div class="ob-mesa">${mesaSVG(h.personas)}</div>
-        <div class="row between"><span class="ob-preg">Personas en casa</span>
+        <div class="row between"><span class="row ob-preg" style="gap:10px">${icon('personas',22)}¿Cuántos coméis?</span>
           <div class="bigstep sm"><button data-act="ob-pers" data-v="-1" aria-label="Quitar persona">−</button><output class="num">${h.personas}</output><button data-act="ob-pers" data-v="1" aria-label="Añadir persona">+</button></div></div>
         <label class="row between ob-switch"><span>Hay niños en casa</span><input type="checkbox" id="ob-ninos" ${h.ninos?'checked':''}><span class="sw" aria-hidden="true"></span></label>
       </div>
