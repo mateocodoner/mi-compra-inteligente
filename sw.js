@@ -19,6 +19,8 @@ const CORE = [
   './icons/favicon-48.png',
   './icons/favicon-96.png',
   './icons/logo.svg',
+  './icons/logo-cabecera.webp',
+  './icons/logo-cabecera.png',
   './aparatos/fuegos.webp', './aparatos/horno.webp', './aparatos/freidora.webp',
   './aparatos/micro.webp', './aparatos/olla.webp', './aparatos/robot.webp',
 ];
