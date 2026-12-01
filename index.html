@@ -721,6 +721,30 @@ const PRODUCTOS = [
   {id:'solomillo', nombre:'Solomillo de cerdo',         seccion:'Carne', unidad:'g', envase:500, formato:'Bandeja 500 g', precio:5.60, tipo:'carne'},
   {id:'jamon',     nombre:'Jamón ibérico de cebo loncheado', seccion:'Charcutería', unidad:'g', envase:100, formato:'Sobre 100 g', precio:4.50, tipo:'carne'},
   {id:'manchego',  nombre:'Queso manchego curado',      seccion:'Queso', unidad:'g', envase:250, formato:'Cuña 250 g', precio:4.20, alergenos:['lacteos']},
+  // ---- Para platos especiales: carnes y pescados de capricho, quesos y pasta fresca ----
+  {id:'solomillovacuno', nombre:'Solomillo de vacuno',       seccion:'Carne', unidad:'g', envase:300, formato:'Bandeja 2 piezas, 300 g', precio:9.90, tipo:'carne'},
+  {id:'presa',     nombre:'Presa ibérica',                   seccion:'Carne', unidad:'g', envase:400, formato:'Bandeja 400 g', precio:6.50, tipo:'carne'},
+  {id:'secreto',   nombre:'Secreto ibérico',                 seccion:'Carne', unidad:'g', envase:400, formato:'Bandeja 400 g', precio:5.90, tipo:'carne'},
+  {id:'magret',    nombre:'Magret de pato',                  seccion:'Carne', unidad:'g', envase:350, formato:'Pieza ~350 g', precio:7.50, tipo:'carne'},
+  {id:'paletilla', nombre:'Paletilla de cordero lechal',     seccion:'Carne', unidad:'g', envase:600, formato:'Pieza ~600 g', precio:13.90, tipo:'carne'},
+  {id:'jamonbellota', nombre:'Jamón ibérico de bellota loncheado', seccion:'Charcutería', unidad:'g', envase:80, formato:'Sobre 80 g', precio:7.50, tipo:'carne'},
+  {id:'atunrojo',  nombre:'Lomo de atún rojo',               seccion:'Pescado y marisco', unidad:'g', envase:250, formato:'Bandeja 250 g', precio:6.50, alergenos:['pescado'], tipo:'pescado'},
+  {id:'pulpo',     nombre:'Pata de pulpo cocida',            seccion:'Pescado y marisco', unidad:'g', envase:250, formato:'Envase 250 g', precio:7.95, alergenos:['marisco'], tipo:'pescado'},
+  {id:'rape',      nombre:'Rape en rodajas congelado',       seccion:'Congelados', unidad:'g', envase:400, formato:'Bolsa 400 g', precio:7.50, alergenos:['pescado'], tipo:'pescado'},
+  {id:'gambon',    nombre:'Gambón congelado',                seccion:'Congelados', unidad:'g', envase:800, formato:'Caja 800 g', precio:9.50, alergenos:['marisco'], tipo:'pescado'},
+  {id:'bonito',    nombre:'Bonito del norte en aceite de oliva', seccion:'Conservas, caldos y cremas', unidad:'g', envase:220, formato:'Tarro 220 g', precio:5.50, alergenos:['pescado'], tipo:'pescado'},
+  {id:'anchoas',   nombre:'Anchoas del Cantábrico',          seccion:'Conservas, caldos y cremas', unidad:'ud', envase:1, formato:'Lata 8 filetes', precio:3.50, alergenos:['pescado'], tipo:'pescado', ud:'latas'},
+  {id:'burrata',   nombre:'Burrata',                         seccion:'Queso', unidad:'ud', envase:2, formato:'Pack 2 ud de 125 g', precio:3.20, alergenos:['lacteos'], ud:'burratas'},
+  {id:'gorgonzola',nombre:'Queso gorgonzola',                seccion:'Queso', unidad:'g', envase:150, formato:'Cuña 150 g', precio:2.10, alergenos:['lacteos']},
+  {id:'brie',      nombre:'Queso brie',                      seccion:'Queso', unidad:'g', envase:200, formato:'Pieza 200 g', precio:2.65, alergenos:['lacteos']},
+  {id:'halloumi',  nombre:'Queso halloumi',                  seccion:'Queso', unidad:'g', envase:200, formato:'Pieza 200 g', precio:3.20, alergenos:['lacteos']},
+  {id:'pinones',   nombre:'Piñones',                         seccion:'Aperitivos', unidad:'g', envase:100, formato:'Bolsa 100 g', precio:4.25},
+  {id:'nueces',    nombre:'Nueces peladas',                  seccion:'Aperitivos', unidad:'g', envase:200, formato:'Bolsa 200 g', precio:2.75},
+  {id:'boletus',   nombre:'Boletus y setas silvestres',      seccion:'Congelados', unidad:'g', envase:300, formato:'Bolsa 300 g', precio:3.95},
+  {id:'tortellini',nombre:'Tortellini frescos de queso',     seccion:'Arroz, legumbres y pasta', unidad:'g', envase:250, formato:'Bandeja 250 g', precio:2.20, alergenos:['gluten','huevo','lacteos']},
+  {id:'raviolis',  nombre:'Raviolis frescos de setas',       seccion:'Arroz, legumbres y pasta', unidad:'g', envase:250, formato:'Bandeja 250 g', precio:2.40, alergenos:['gluten','huevo','lacteos']},
+  {id:'gnocchi',   nombre:'Ñoquis de patata',                seccion:'Arroz, legumbres y pasta', unidad:'g', envase:500, formato:'Paquete 500 g', precio:1.75, alergenos:['gluten']},
+  {id:'aceitetrufa', nombre:'Aceite de oliva con trufa',     seccion:'Aceite, especias y salsas', unidad:'ml', envase:250, formato:'Botella 250 ml', precio:3.95},
   // ---- Catálogo ampliado: para añadir a la lista o a la despensa ----
   {id:'aguacate', nombre:"Aguacate", seccion:'Fruta y verdura', unidad:'ud', envase:2, formato:"Malla 2 ud", precio:2.40, ud:'aguacates'},
   {id:'platano', nombre:"Plátano de Canarias", seccion:'Fruta y verdura', unidad:'ud', envase:1, formato:"Granel · 1 kg", precio:2.15},
@@ -1371,6 +1395,113 @@ const RECETAS = [
    pasos:["Bate la harina, la leche y el huevo y deja reposar 10 minutos.", "Haz las crepes en una sartén con un poco de mantequilla.", "Rellénalas con jamón y queso y dóblalas."]},
   {id:'bowl-pollo', nombre:"Bowl de pollo, arroz y verduras", momentos:['comida', 'cena'], min:25, ing:[['arroz', 70], ['pechuga', 120], ['brocoli', 80], ['zanahoria', 50], ['aguacate', 0.25], ['soja', 0.067]],
    pasos:["Cuece el arroz y el brócoli.", "Haz el pollo a la plancha y córtalo en tiras; ralla la zanahoria.", "Monta el bol por zonas y aliña con soja."]},
+  // ---- Platos especiales: para cuando el presupuesto da para más (sobre todo en casas de 1 o 2 personas) ----
+  {id:'solomillo-vacuno-trigueros', img:'solomillo-pimienta', premium:true, nombre:'Solomillo de vacuno con trigueros', momentos:['comida','cena'], min:25, ing:[['solomillovacuno',150],['esparragos',0.5],['patata',150],['aceite',12]],
+   pasos:['Corta la patata en gajos y hornéala 25 minutos a 200 °C con un poco de aceite y sal.','Saltea los espárragos trigueros 5 minutos.','Sella el solomillo a fuego muy fuerte 3 minutos por cada lado y déjalo reposar 2 minutos antes de cortarlo.']},
+  {id:'presa-iberica', img:'lomo-pimientos', nombre:'Presa ibérica con patatas panaderas', momentos:['comida'], min:40, ing:[['presa',180],['patata',200],['cebolla',50],['pimiento',0.25],['aceite',15]],
+   pasos:['Hornea la patata y la cebolla en láminas con el pimiento y el aceite, 30 minutos a 190 °C.','Haz la presa a la plancha bien caliente, 4 minutos por cada lado.','Córtala en tiras y sírvela sobre las patatas.']},
+  {id:'secreto-iberico', img:'entrecot-pimientos', nombre:'Secreto ibérico con ensalada', momentos:['comida','cena'], min:20, ing:[['secreto',170],['lechuga',0.25],['tomate',100],['cebolla',20],['aceite',10]],
+   pasos:['Haz el secreto a la plancha muy caliente, sin aceite, 4 o 5 minutos por cada lado.','Prepara la ensalada con la lechuga, el tomate y la cebolla.','Corta el secreto en tiras y sírvelo con la ensalada aliñada.']},
+  {id:'magret-pato', img:'lomo-naranja', premium:true, nombre:'Magret de pato con salsa de naranja', momentos:['comida','cena'], min:30, ing:[['magret',175],['naranja',0.15],['miel',0.02],['patata',150],['aceite',5]],
+   pasos:['Haz unos cortes en la grasa del magret y ponlo con la piel hacia abajo en la sartén fría; cocina 8 minutos a fuego medio y dale la vuelta 4 minutos más.','Con un poco de su grasa, reduce el zumo de naranja con la miel hasta que espese.','Sírvelo en láminas con la salsa y las patatas asadas o salteadas.']},
+  {id:'paletilla-cordero', img:'cordero-horno', premium:true, nombre:'Paletilla de cordero al horno', momentos:['comida'], min:100, ing:[['paletilla',300],['patata',200],['cebolla',50],['ajo',0.1],['vinoblanco',0.1],['aceite',15]],
+   pasos:['Pon la patata y la cebolla en rodajas en una bandeja y la paletilla encima, con ajo, sal y aceite.','Añade el vino y un vaso de agua y hornea 1 hora y media a 170 °C, dándole la vuelta a mitad.','Sube a 210 °C los últimos 10 minutos para que se dore la piel.']},
+  {id:'tabla-ibericos', img:'tosta-jamon', premium:true, nombre:'Tabla de ibéricos y queso con pan con tomate', momentos:['cena'], min:10, ing:[['jamonbellota',40],['lomoembuchado',0.3],['manchego',50],['pan',0.5],['tomate',80],['aceite',8]],
+   pasos:['Saca el jamón y el lomo un rato antes para que estén a temperatura ambiente.','Corta el queso en cuñas finas.','Tuesta el pan y úntalo con tomate rallado, aceite y sal.']},
+  {id:'huevos-rotos-bellota', img:'huevos-rotos', premium:true, nombre:'Huevos rotos con jamón de bellota', momentos:['comida','cena'], min:25, ing:[['huevos',2],['patata',250],['jamonbellota',40],['aceite',25]],
+   pasos:['Fríe la patata cortada fina a fuego medio hasta que esté tierna y dorada.','Fríe los huevos con la yema poco hecha.','Pon los huevos sobre las patatas con el jamón por encima y rompe las yemas al servir.']},
+  {id:'tataki-atun', img:'salmon-teriyaki', premium:true, nombre:'Tataki de atún rojo con arroz', momentos:['comida','cena'], min:20, ing:[['atunrojo',150],['basmati',0.08],['aguacate',0.5],['soja',0.1],['aceite',5]],
+   pasos:['Cuece el arroz.','Marca el lomo de atún 30 segundos por cada lado en una sartén muy caliente; por dentro debe quedar rojo.','Córtalo en lonchas y sírvelo con el arroz, el aguacate en láminas y la salsa de soja.']},
+  {id:'atun-rojo-encebollado', img:'atun-encebollado', premium:true, nombre:'Atún rojo encebollado', momentos:['comida'], min:35, ing:[['atunrojo',180],['cebolla',150],['vinoblanco',0.05],['patata',150],['aceite',15]],
+   pasos:['Pocha la cebolla en juliana con el aceite a fuego lento 20 minutos.','Añade el vino y deja que se evapore.','Incorpora el atún en tacos solo 2 minutos para que no se seque. Sirve con patata cocida.']},
+  {id:'pulpo-gallega', img:'calamares-plancha', premium:true, nombre:'Pulpo a la gallega', momentos:['comida','cena'], min:20, ing:[['pulpo',150],['patata',200],['pimenton',2],['aceite',15]],
+   pasos:['Cuece la patata en rodajas gruesas 15 minutos en agua con sal.','Calienta el pulpo un minuto en el agua de las patatas y córtalo en rodajas.','Sírvelo sobre las patatas con aceite, pimentón y sal gorda.']},
+  {id:'ensalada-pulpo', img:'ensalada-griega', premium:true, nombre:'Ensalada de pulpo', momentos:['cena'], min:15, ing:[['pulpo',100],['pimiento',0.25],['cebollaroja',30],['tomate',80],['aceite',10],['vinagre',0.01]],
+   pasos:['Corta el pulpo en rodajas.','Pica el pimiento, la cebolla y el tomate en dados pequeños.','Mézclalo todo y aliña con aceite, vinagre y sal. Mejor si reposa 10 minutos en la nevera.']},
+  {id:'gambones-plancha', img:'gambas-ajillo', premium:true, nombre:'Gambones a la plancha', momentos:['cena'], min:15, ing:[['gambon',250],['ajo',0.05],['perejil',0.2],['limon',0.5],['aceite',10]],
+   pasos:['Descongela los gambones en la nevera la noche anterior.','Hazlos a la plancha muy caliente 2 minutos por cada lado con sal gorda.','Riégalos con un majado de ajo, perejil y aceite y sirve con limón.']},
+  {id:'rape-gambones', img:'merluza-verde', premium:true, nombre:'Rape con gambones en salsa verde', momentos:['comida','cena'], min:30, ing:[['rape',200],['gambon',60],['ajo',0.05],['perejil',0.25],['harina',0.01],['vinoblanco',0.05],['aceite',15]],
+   pasos:['Dora el ajo picado en el aceite, añade la harina y remueve un minuto.','Agrega el vino y un vaso de agua y deja que espese.','Pon el rape y los gambones pelados, cocina 6 minutos moviendo la cazuela y termina con perejil picado.']},
+  {id:'arroz-rape-gambones', img:'arroz-banda', premium:true, nombre:'Arroz caldoso de rape y gambones', momentos:['comida'], min:45, ing:[['arroz',80],['rape',100],['gambon',100],['tomatetri',50],['pimiento',0.25],['ajo',0.05],['aceite',15]],
+   pasos:['Pela los gambones y haz un caldo hirviendo las cabezas y las cáscaras 15 minutos.','Sofríe el pimiento, el ajo y el tomate; añade el arroz y el caldo colado (cuatro veces el volumen del arroz).','A los 12 minutos añade el rape y los gambones y cuece 5 minutos más.']},
+  {id:'tallarines-gambones', img:'pasta-gambas', nombre:'Tallarines con gambones y tomate cherry', momentos:['comida','cena'], min:20, ing:[['tallarines',0.18],['gambon',120],['cherry',80],['ajo',0.05],['perejil',0.1],['aceite',10]],
+   pasos:['Cuece la pasta.','Saltea el ajo, añade los gambones pelados y los tomates cherry partidos por la mitad, 3 minutos.','Mezcla con la pasta y un poco de su agua de cocción; termina con perejil.']},
+  {id:'merluza-gambones', img:'merluza-gallega', nombre:'Merluza en salsa verde con gambones', momentos:['comida','cena'], min:25, ing:[['merluza',180],['gambon',60],['ajo',0.05],['perejil',0.2],['harina',0.01],['aceite',15]],
+   pasos:['Dora el ajo en el aceite y añade la harina.','Incorpora poco a poco un vaso de agua hasta tener una salsa ligera.','Cuece la merluza y los gambones 6 minutos en la salsa y espolvorea perejil.']},
+  {id:'ensalada-bonito', img:'ensalada-atun', nombre:'Ensalada de tomate con bonito del norte', momentos:['comida','cena'], min:10, ing:[['bonito',70],['tomate',200],['cebollaroja',30],['aceite',10]],
+   pasos:['Corta el tomate en rodajas gruesas y la cebolla en juliana fina.','Pon el bonito en lascas por encima.','Aliña con aceite de oliva y sal en escamas.']},
+  {id:'tosta-anchoas', img:'tostadas-tomate', premium:true, nombre:'Tostas de anchoas del Cantábrico', momentos:['cena'], min:10, ing:[['anchoas',0.5],['pan',0.5],['tomate',80],['aceite',8]],
+   pasos:['Tuesta el pan.','Úntalo con tomate rallado, aceite y sal.','Pon las anchoas encima justo antes de servir.']},
+  // ---- Platos especiales vegetarianos ----
+  {id:'burrata-tomate', img:'ensalada-caprese', premium:true, nombre:'Burrata con tomate, pesto y rúcula', momentos:['cena','comida'], min:10, ing:[['burrata',1],['tomate',150],['pesto',20],['rucula',20],['pan',0.25],['aceite',8]],
+   pasos:['Saca la burrata de la nevera 15 minutos antes.','Corta el tomate en gajos y ponlo con la rúcula en el plato.','Coloca la burrata en el centro, aliña con el pesto, aceite y sal, y acompaña con pan tostado.']},
+  {id:'pizza-burrata', img:'pizza-vegetal', premium:true, nombre:'Pizza de burrata y rúcula', momentos:['cena'], min:25, ing:[['masapizza',0.5],['tomatefrito',0.1],['burrata',0.5],['rucula',20],['pesto',10]],
+   pasos:['Extiende la masa, cubre con el tomate y hornea 12 minutos a 220 °C.','Al sacarla, reparte la burrata a trozos y la rúcula.','Termina con unas gotas de pesto.']},
+  {id:'noquis-gorgonzola', img:'pasta-cuatro-quesos', nombre:'Ñoquis con gorgonzola y nueces', momentos:['comida','cena'], min:15, ing:[['gnocchi',200],['gorgonzola',50],['nata',50],['nueces',15]],
+   pasos:['Cuece los ñoquis hasta que suban a la superficie.','Funde el gorgonzola con la nata a fuego bajo.','Mezcla los ñoquis con la salsa y reparte las nueces troceadas por encima.']},
+  {id:'tortellini-setas', img:'pasta-setas', nombre:'Tortellini de queso con boletus', momentos:['comida','cena'], min:15, ing:[['tortellini',125],['boletus',75],['nata',60],['parmesano',0.075],['ajo',0.03]],
+   pasos:['Saltea el ajo y las setas 5 minutos.','Añade la nata y deja que espese 2 minutos.','Cuece los tortellini, mézclalos con la salsa y sirve con parmesano rallado.']},
+  {id:'risotto-boletus', img:'arroz-meloso-setas', premium:true, nombre:'Risotto de boletus y parmesano', momentos:['comida','cena'], min:35, ing:[['arroz',80],['boletus',100],['cebolla',40],['parmesano',0.1],['mantequilla',0.04],['vinoblanco',0.1],['caldoverduras',0.25],['aceite',5]],
+   pasos:['Sofríe la cebolla picada y las setas en el aceite.','Añade el arroz, nácaralo un minuto y moja con el vino.','Ve añadiendo el caldo caliente poco a poco durante 18 minutos sin dejar de remover.','Fuera del fuego, mezcla con la mantequilla y el parmesano rallado.']},
+  {id:'raviolis-pinones', img:'pasta-alfredo', nombre:'Raviolis de setas con mantequilla y piñones', momentos:['comida','cena'], min:15, ing:[['raviolis',125],['mantequilla',0.06],['pinones',15],['parmesano',0.06]],
+   pasos:['Tuesta los piñones en una sartén sin aceite.','Cuece los raviolis según el paquete.','Saltéalos con la mantequilla derretida y sirve con los piñones y el parmesano.']},
+  {id:'pasta-trufa', img:'espaguetis-nata', nombre:'Tallarines con setas y aceite de trufa', momentos:['comida','cena'], min:20, ing:[['tallarines',0.18],['setas',0.4],['nata',50],['parmesano',0.08],['aceitetrufa',10]],
+   pasos:['Cuece la pasta.','Saltea las setas troceadas y añade la nata.','Mezcla con la pasta, el parmesano y, fuera del fuego, el aceite de trufa.']},
+  {id:'huevos-rotos-boletus', img:'huevos-rotos', nombre:'Huevos rotos con boletus y trufa', momentos:['comida','cena'], min:25, ing:[['huevos',2],['patata',250],['boletus',80],['aceitetrufa',8],['aceite',25]],
+   pasos:['Fríe la patata cortada fina hasta que esté dorada.','Saltea las setas con un poco de sal.','Fríe los huevos, ponlos sobre las patatas y las setas y termina con unas gotas de aceite de trufa.']},
+  {id:'halloumi-cuscus', img:'ensalada-cuscus', nombre:'Halloumi a la plancha con cuscús', momentos:['comida','cena'], min:20, ing:[['halloumi',80],['cuscus',0.12],['cherry',80],['pepino',0.25],['limon',0.25],['aceite',10]],
+   pasos:['Hidrata el cuscús con el mismo volumen de agua hirviendo y sal, 5 minutos.','Mézclalo con el tomate cherry y el pepino en dados, aceite y limón.','Dora el halloumi en lonchas en una sartén sin aceite, 2 minutos por cada lado.']},
+  {id:'ensalada-brie', img:'ensalada-cabra', nombre:'Ensalada templada de brie, pera y nueces', momentos:['cena'], min:15, ing:[['brie',60],['pera',0.15],['nueces',20],['canonigos',0.3],['miel',0.02],['aceite',10]],
+   pasos:['Corta el brie en cuñas y caliéntalo 3 minutos en el horno.','Reparte los canónigos, la pera en láminas y las nueces.','Pon el queso encima y aliña con aceite y un hilo de miel.']},
+  {id:'ensalada-rucula-parmesano', img:'ensalada-espinacas', nombre:'Ensalada de rúcula, parmesano y piñones', momentos:['cena'], min:10, ing:[['rucula',40],['cherry',80],['parmesano',0.1],['pinones',15],['aceite',10],['vinagre',0.01]],
+   pasos:['Tuesta los piñones en una sartén sin aceite.','Mezcla la rúcula con los tomates cherry partidos.','Añade lascas de parmesano y los piñones y aliña.']},
+  {id:'parmigiana', img:'berenjenas-gratinadas', nombre:'Parmigiana de berenjena', momentos:['comida','cena'], min:45, ing:[['berenjena',0.75],['tomatetri',150],['mozzarella',80],['parmesano',0.08],['harina',0.01],['aceite',20]],
+   pasos:['Corta la berenjena en láminas, enharínala y dórala en el aceite.','Haz capas en una fuente: tomate, berenjena, mozzarella y parmesano.','Hornea 25 minutos a 190 °C.']},
+  {id:'tosta-burrata', img:'tostas-aguacate', nombre:'Tostas de aguacate y burrata', momentos:['cena'], min:10, ing:[['pan',0.5],['aguacate',0.5],['burrata',0.5],['cherry',50],['aceite',5]],
+   pasos:['Tuesta el pan.','Úntalo con el aguacate machacado con sal y unas gotas de aceite.','Pon encima la burrata a trozos y los tomates cherry partidos.']},
+  {id:'noquis-pesto', img:'pasta-pesto', nombre:'Ñoquis al pesto con piñones', momentos:['comida','cena'], min:15, ing:[['gnocchi',200],['pesto',40],['pinones',15],['parmesano',0.05]],
+   pasos:['Tuesta los piñones en una sartén sin aceite.','Cuece los ñoquis hasta que suban a la superficie.','Mézclalos con el pesto y sirve con los piñones y el parmesano.']},
+  {id:'revuelto-boletus', img:'revuelto-setas', nombre:'Revuelto de boletus y trigueros', momentos:['cena'], min:15, ing:[['huevos',2],['boletus',80],['esparragos',0.4],['pan',0.25],['aceite',10]],
+   pasos:['Saltea los trigueros troceados 4 minutos y añade las setas otros 4.','Baja el fuego, echa los huevos batidos con sal y remueve hasta que estén cremosos.','Sirve con pan tostado.']},
+  {id:'brie-horno', img:'quiche-verduras', nombre:'Brie al horno con nueces y miel', momentos:['cena'], min:15, ing:[['brie',100],['nueces',20],['miel',0.03],['pan',0.5],['canonigos',0.2]],
+   pasos:['Haz unos cortes en la corteza del brie y hornéalo 10 minutos a 180 °C.','Pon por encima las nueces troceadas y un hilo de miel.','Sírvelo con pan tostado para mojar y una ensalada de canónigos.']},
+  {id:'halloumi-verduras', img:'verduras-horno', nombre:'Halloumi con verduras asadas', momentos:['comida','cena'], min:35, ing:[['halloumi',100],['calabacin',150],['pimiento',0.33],['berenjena',0.25],['aceite',15]],
+   pasos:['Asa las verduras en trozos con el aceite y sal, 25 minutos a 200 °C.','Dora el halloumi en lonchas en una sartén sin aceite, 2 minutos por cada lado.','Sírvelo sobre las verduras.']},
+  {id:'lasana-boletus', img:'lasana-verduras', nombre:'Lasaña de boletus y espinacas', momentos:['comida'], min:45, ing:[['lasana',60],['boletus',100],['espinacas',100],['nata',80],['parmesano',0.08],['queso',30]],
+   pasos:['Saltea las setas y las espinacas y mézclalas con la mitad de la nata.','Haz capas con las placas cocidas y el relleno.','Cubre con el resto de la nata y los quesos y hornea 20 minutos a 200 °C.']},
+  {id:'trigueros-huevo', img:'esparragos-plancha', nombre:'Trigueros con huevo y parmesano', momentos:['cena'], min:15, ing:[['esparragos',0.75],['huevos',1],['parmesano',0.06],['pan',0.25],['aceite',10]],
+   pasos:['Haz los espárragos a la plancha con aceite y sal, 6 minutos.','Escalfa o fríe el huevo con la yema blanda.','Pon el huevo sobre los espárragos con lascas de parmesano y sirve con pan.']},
+  {id:'ensalada-tortellini', img:'ensalada-pasta', nombre:'Ensalada de tortellini con pesto', momentos:['cena','comida'], min:15, ing:[['tortellini',125],['pesto',30],['cherry',80],['parmesano',0.05]],
+   pasos:['Cuece los tortellini y enfríalos con agua fría.','Mézclalos con el pesto y los tomates cherry partidos.','Sirve con parmesano en lascas.']},
+  {id:'piquillos-cabra', img:'pimientos-rellenos', nombre:'Piquillos rellenos de queso de cabra', momentos:['cena'], min:15, ing:[['piquillo',0.5],['quesocabra',0.4],['nueces',10],['canonigos',0.2],['aceite',8]],
+   pasos:['Rellena los pimientos con el queso de cabra desmenuzado.','Caliéntalos 8 minutos en el horno a 180 °C.','Sírvelos sobre canónigos con las nueces y un chorrito de aceite.']},
+  // ---- Platos muy económicos: para presupuestos justos ----
+  {id:'lentejas-arroz', img:'lentejas-verduras', nombre:'Lentejas con arroz', momentos:['comida'], min:40, ing:[['lentejas',60],['arroz',40],['cebolla',40],['zanahoria',40],['ajo',0.03],['pimenton',2],['aceite',8]],
+   pasos:['Sofríe la cebolla, la zanahoria y el ajo picados.','Añade el pimentón, las lentejas y agua para cubrir de sobra; cuece 25 minutos.','Incorpora el arroz y cuece 15 minutos más, añadiendo agua si hace falta.']},
+  {id:'macarrones-tomate', img:'pasta-atun', nombre:'Macarrones con tomate', momentos:['comida','cena'], min:20, ing:[['macarrones',90],['tomatetri',120],['cebolla',30],['oregano',0.02],['aceite',8]],
+   pasos:['Cuece los macarrones.','Pocha la cebolla, añade el tomate y el orégano y cocina 10 minutos.','Mezcla la salsa con la pasta.']},
+  {id:'pasta-garbanzos', img:'pasta-arrabiata', nombre:'Pasta con garbanzos y tomate', momentos:['comida'], min:20, ing:[['macarrones',60],['garbanzos',100],['tomatetri',80],['ajo',0.03],['aceite',8]],
+   pasos:['Dora el ajo en el aceite y añade el tomate; cocina 5 minutos.','Incorpora los garbanzos escurridos y un vaso de agua.','Añade la pasta cocida, mezcla y deja que espese 2 minutos.']},
+  {id:'fideos-tomate-huevo', img:'fideos-cazuela', nombre:'Fideos con tomate y huevo', momentos:['comida','cena'], min:20, ing:[['fideosg',80],['tomatetri',100],['huevos',0.5],['cebolla',30],['aceite',8]],
+   pasos:['Sofríe la cebolla y añade el tomate.','Agrega los fideos y agua hasta cubrir; cuece 10 minutos.','Cuaja los huevos encima con la tapa puesta, 3 minutos.']},
+  {id:'alubias-arroz', img:'alubias-verduras', nombre:'Alubias con arroz', momentos:['comida'], min:30, ing:[['alubias',100],['arroz',50],['tomatetri',50],['cebolla',40],['pimenton',2],['aceite',8]],
+   pasos:['Sofríe la cebolla y el pimentón, añade el tomate.','Incorpora el arroz y el triple de agua; cuece 15 minutos.','Añade las alubias escurridas y cuece 3 minutos más.']},
+  {id:'patatas-guisadas', img:'patatas-riojana', nombre:'Patatas guisadas con guisantes', momentos:['comida'], min:35, ing:[['patata',200],['guisantes',50],['zanahoria',50],['cebolla',40],['pimenton',2],['aceite',8]],
+   pasos:['Sofríe la cebolla y la zanahoria picadas con el pimentón.','Añade la patata cascada y agua hasta cubrir; cuece 20 minutos.','Incorpora los guisantes y cuece 5 minutos más.']},
+  {id:'pure-patata-zanahoria', img:'pure-verduras', nombre:'Puré de patata y zanahoria', momentos:['cena'], min:25, ing:[['patata',200],['zanahoria',100],['aceite',8]],
+   pasos:['Cuece la patata y la zanahoria troceadas en agua con sal 20 minutos.','Tritura con un poco del agua de cocción y el aceite hasta que quede fino.']},
+  {id:'judias-patata', img:'judias-jamon', nombre:'Judías verdes con patata', momentos:['comida','cena'], min:25, ing:[['judias',150],['patata',120],['ajo',0.03],['aceite',10]],
+   pasos:['Cuece las judías y la patata troceada en agua con sal 15 minutos.','Dora el ajo laminado en el aceite.','Escurre la verdura y riégala con el ajo y el aceite.']},
+  {id:'lombarda-patata', img:'menestra', nombre:'Lombarda rehogada con patata', momentos:['cena','comida'], min:30, ing:[['lombarda',0.2],['patata',120],['ajo',0.03],['vinagre',0.01],['aceite',10]],
+   pasos:['Cuece la lombarda en tiras y la patata en dados 20 minutos con un chorrito de vinagre.','Escúrrelas bien.','Rehógalas con el ajo laminado y el aceite 5 minutos.']},
+  {id:'coliflor-ajillo', img:'coliflor-gratinada', nombre:'Coliflor al ajillo con patata', momentos:['cena','comida'], min:25, ing:[['coliflor',0.25],['patata',100],['ajo',0.05],['pimenton',2],['aceite',12]],
+   pasos:['Cuece la coliflor en ramilletes y la patata en dados 12 minutos.','Dora el ajo laminado en el aceite y, fuera del fuego, añade el pimentón.','Saltea la verdura escurrida con el ajo un par de minutos.']},
+  {id:'patatas-pobre', img:'patatas-bravas', nombre:'Patatas a lo pobre', momentos:['comida','cena'], min:30, ing:[['patata',220],['cebolla',50],['pimiento',0.2],['aceite',15]],
+   pasos:['Corta la patata en láminas, la cebolla en juliana y el pimiento en tiras.','Pocha todo a fuego medio-bajo con el aceite y sal, tapado, 20 minutos.','Destapa y sube el fuego al final para que se doren un poco.']},
+  {id:'tortilla-francesa-tomate', img:'tortilla-francesa-jamon', nombre:'Tortilla francesa con tomate', momentos:['cena'], min:10, ing:[['huevos',2],['tomatetri',60],['aceite',8]],
+   pasos:['Calienta el tomate con una pizca de sal y de azúcar.','Bate los huevos y cuaja la tortilla en una sartén con el aceite.','Sírvela con el tomate.']},
+  {id:'arroz-tomate-huevo', img:'arroz-cubana', nombre:'Arroz con tomate y huevo', momentos:['comida','cena'], min:25, ing:[['arroz',80],['tomatetri',100],['huevos',1],['aceite',10]],
+   pasos:['Cuece el arroz 16 minutos en agua con sal y escúrrelo.','Calienta el tomate con una pizca de sal y azúcar.','Sirve el arroz con el tomate y un huevo frito.']},
 ];
 
 const DIAS = ['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo'];
@@ -1467,12 +1598,17 @@ const ALT = {
   pimiento:  [{formato:'Pimiento suelto', envase:1, precio:0.75, granel:true}],
   champi:    [{formato:'Bandeja 500 g', envase:500, precio:2.30}],
   nata:      [{formato:'Pack 3 bricks de 200 ml', envase:600, precio:1.85}],
+  presa:     [{formato:'Bandeja 200 g', envase:200, precio:3.40}],
+  secreto:   [{formato:'Bandeja 200 g', envase:200, precio:3.10}],
+  atunrojo:  [{formato:'Bandeja 150 g', envase:150, precio:4.10}],
+  solomillovacuno: [{formato:'Pieza 150 g', envase:150, precio:5.20}],
 };
 // Frescos: lo que sobra se estropea en pocos días. El resto (seco, latas, congelado, aceite,
 // huevos, embutido curado...) se guarda y pasa a la despensa para la semana siguiente.
 const CORTA = new Set(['pechuga','muslos','picada','lomo','pavo','salchichas','hamburguesas','solomillo','entrecot','salmon','langostinos',
   'tomate','calabacin','pimiento','lechuga','pepino','champi','berenjena','pan','nata','mozzarella','jamon','bacon','york','calabaza','puerro','aguacate','cherry','rucula','alitas','dorada','quesofresco',
-  'ternera','costillas','cordero','picadavacuno','pollo','sardinas','boquerones','mejillones','lubina','setas','esparragos','espinacafresca','canonigos','cilantro','cebolleta','salmonahumado','fresas']);
+  'ternera','costillas','cordero','picadavacuno','pollo','sardinas','boquerones','mejillones','lubina','setas','esparragos','espinacafresca','canonigos','cilantro','cebolleta','salmonahumado','fresas',
+  'solomillovacuno','presa','secreto','magret','paletilla','jamonbellota','atunrojo','burrata']);
 const perecedero = p => CORTA.has(p.id);
 const opcionesDe = p => [{formato:p.formato, envase:p.envase, precio:p.precio}, ...(ALT[p.id]||[])];
 
@@ -1524,10 +1660,12 @@ const PAPEL_APROV = {
   calabacin:['veg',150], pimiento:['veg',0.5], champi:['veg',100], berenjena:['veg',0.5], tomate:['veg',120], nata:['veg',50], mozzarella:['veg',40],
   lechuga:['ens',0.3], pepino:['ens',0.3],
   pan:['pan',0.5], bacon:['prot',40], york:['prot',60], calabaza:['veg',150], puerro:['veg',0.5], cherry:['veg',80], rucula:['ens',30], alitas:['prot',150],
+  solomillovacuno:['prot',120], presa:['prot',150], secreto:['prot',150], magret:['prot',150], paletilla:['prot',200], jamonbellota:['prot',40], atunrojo:['prot',120], burrata:['veg',0.5],
 };
 const CORTO = {pechuga:'pollo', muslos:'pollo', picada:'carne picada', lomo:'lomo', pavo:'pavo', salchichas:'salchichas', hamburguesas:'hamburguesa',
   solomillo:'solomillo', entrecot:'entrecot', salmon:'salmón', langostinos:'langostinos', jamon:'jamón', calabacin:'calabacín', pimiento:'pimiento',
-  champi:'champiñón', berenjena:'berenjena', tomate:'tomate', nata:'nata', mozzarella:'mozzarella', lechuga:'lechuga', pepino:'pepino', pan:'pan', bacon:'bacon', york:'jamón york', calabaza:'calabaza', puerro:'puerro', cherry:'tomate cherry', rucula:'rúcula', alitas:'alitas'};
+  champi:'champiñón', berenjena:'berenjena', tomate:'tomate', nata:'nata', mozzarella:'mozzarella', lechuga:'lechuga', pepino:'pepino', pan:'pan', bacon:'bacon', york:'jamón york', calabaza:'calabaza', puerro:'puerro', cherry:'tomate cherry', rucula:'rúcula', alitas:'alitas',
+  solomillovacuno:'solomillo', presa:'presa ibérica', secreto:'secreto ibérico', magret:'pato', paletilla:'cordero', jamonbellota:'jamón', atunrojo:'atún', burrata:'burrata'};
 function calcularCesta(menu=state.menu, h=state.hogar, despensa=state.despensa){
   const necesario={}, usos={};
   const add=(pid,q,nombre)=>{ necesario[pid]=(necesario[pid]||0)+q; (usos[pid]||(usos[pid]=new Set())).add(nombre); };
@@ -1674,7 +1812,7 @@ function sugerenciasCalc(){
     if(esDiaReciclaje(i)||!enCompra(i)) return;
     const ops=[];
     for(const r of RECETAS){
-      if(r.aprov||r.premium||r.id===d[m]||!r.momentos.includes(m)||!compatible(r)||vecesEnMenu(r.id)>=1) continue;
+      if(r.aprov||r.premium||r.id===d[m]||!r.momentos.includes(m)||!compatible(r)||vecesEnMenu(r.id)>=1||!encaja(i,m,r.id)) continue;
       const delta=r2(calcularCesta(menuCon(i,m,r.id)).total-base);
       if(delta<-0.01) ops.push({dia:i,momento:m,de:d[m],a:r.id,delta});
     }
@@ -1696,7 +1834,7 @@ function mejorasCalc(){
     if(!r.premium||!compatible(r)||vecesEnMenu(r.id)>=1) continue;
     let best=null;
     state.menu.forEach((d,i)=>MOMENTOS.forEach(m=>{
-      if(esDiaReciclaje(i)||!enCompra(i)||!r.momentos.includes(m)||REC[d[m]]?.premium) return;
+      if(esDiaReciclaje(i)||!enCompra(i)||!r.momentos.includes(m)||REC[d[m]]?.premium||!encaja(i,m,r.id)) return;
       const delta=r2(calcularCesta(menuCon(i,m,r.id)).total-base);
       if(!best||delta<best.delta) best={dia:i,momento:m,de:d[m],a:r.id,delta};
     }));
@@ -1736,9 +1874,9 @@ function aprovechar(){
   const m='comida', fuera=rid=>vecesEnMenu(rid)-(state.menu[d][m]===rid?1:0);
   let best=null;
   const antes=new Set(state.anteriores||[]);
-  for(const evitar of [true,false]){
+  for(const [evitar,variar] of [[true,true],[false,true],[false,false]]){
     for(const r of RECETAS){
-      if(r.premium||r.aprov||!r.momentos.includes(m)||!compatible(r)||fuera(r.id)>0||(evitar&&antes.has(r.id))) continue;
+      if(r.premium||r.aprov||!r.momentos.includes(m)||!compatible(r)||fuera(r.id)>0||(evitar&&antes.has(r.id))||(variar&&!encaja(d,m,r.id))) continue;
       const sc=puntuacion(calcularCesta(menuCon(d,m,r.id)));
       if(!best||sc<best.sc-1e-6) best={r,sc};
     }
@@ -1752,9 +1890,9 @@ function rellenarHuecos(){
   state.menu.forEach((d,i)=>MOMENTOS.forEach(m=>{
     if(d[m]||!enCompra(i)) return;
     let best=null; const antes=new Set(state.anteriores||[]);
-    for(const evitar of [true,false]){
+    for(const [evitar,variar] of [[true,true],[false,true],[false,false]]){
       for(const r of RECETAS){
-        if(r.premium||r.aprov||!r.momentos.includes(m)||!compatible(r)||vecesEnMenu(r.id)>=1||(evitar&&antes.has(r.id))) continue;
+        if(r.premium||r.aprov||!r.momentos.includes(m)||!compatible(r)||vecesEnMenu(r.id)>=1||(evitar&&antes.has(r.id))||(variar&&!encaja(i,m,r.id))) continue;
         const sc=puntuacion(calcularCesta(menuCon(i,m,r.id)));
         if(!best||sc<best.sc) best={r,sc};
       }
@@ -1770,6 +1908,55 @@ function ingredientesAprovechados(dia,momento){
   const otros=new Set();
   state.menu.forEach((dd,i)=>MOMENTOS.forEach(m=>{ if(i===dia&&m===momento) return; const x=REC[dd[m]]; if(x) x.ing.forEach(([pid])=>otros.add(pid)); }));
   return r.ing.map(([pid])=>pid).filter(pid=>otros.has(pid));
+}
+
+/* ---------- Variedad en la semana ----------
+   Ningún plato se repite en la misma compra. Además:
+   - comida y cena del mismo día no comparten estilo (dos arroces, dos pastas…) ni proteína (pescado y pescado);
+   - dos comidas seguidas (la cena y la comida del día siguiente) tampoco son del mismo estilo;
+   - cada estilo sale como mucho ~3 veces a la semana y cada proteína ~5 (menos si la compra es de pocos días). */
+const PROT_GRUPO = {pechuga:'ave', muslos:'ave', pavo:'ave', alitas:'ave', pollo:'ave', magret:'ave', pavofiambre:'ave',
+  ternera:'vacuno', entrecot:'vacuno', picadavacuno:'vacuno', solomillovacuno:'vacuno', hamburguesas:'vacuno', picada:'vacuno', cordero:'cordero', paletilla:'cordero'};
+function estiloDe(r){
+  if(r._e!==undefined) return r._e;
+  const n=sinAcentos(r.nombre);
+  const e = /sopa|crema|pure|gazpacho|salmorejo|vichyssoise|porrusalda|minestrone/.test(n) ? 'sopa'
+    : /arroz|paella|risotto/.test(n) ? 'arroz'
+    : /espagueti|macarr|pasta|lasa|fideu|fideo|tortellini|tallarin|canelon|noquis|raviolis|carbonara/.test(n) ? 'pasta'
+    : /lenteja|garbanzo|alubia|cocido|fabada|potaje|chili/.test(n) ? 'legumbre'
+    : /ensalad|poke|bowl/.test(n) ? 'ensalada'
+    : /pizza|tosta|bocadillo|sandwich|hamburguesa|wrap|fajita|burrito|taco|quesadilla|kebab|crepe|empanada|nachos|tabla/.test(n) ? 'pan'
+    : /tortilla|revuelto|huevo|shakshuka/.test(n) ? 'huevo'
+    : '';   // plato de carne, pescado o verdura: lo diferencia la proteína
+  return r._e=e;
+}
+function proteinaDe(r){
+  if(r._p!==undefined) return r._p;
+  const g={};
+  for(const [pid,q] of r.ing){ const p=PROD[pid]; if(!p||!p.tipo) continue;
+    const k = p.tipo==='pescado' ? 'pescado' : (PROT_GRUPO[pid]||'cerdo'); g[k]=(g[k]||0)+gramosDe(pid,q); }
+  let k=Object.keys(g).sort((a,b)=>g[b]-g[a])[0]||'';
+  if(!k){ const q=pid=>r.ing.filter(x=>x[0]===pid).reduce((s,x)=>s+gramosDe(pid,x[1]),0);
+    if(q('lentejas')+q('garbanzos')+q('alubias')>=60) k='legumbre'; else if(q('huevos')>=60) k='huevo'; }
+  return r._p=k;
+}
+function encaja(i,m,rid,menu=state.menu){
+  const r=REC[rid]; if(!r||r.aprov) return true;
+  const e=estiloDe(r), p=proteinaDe(r), otro=m==='comida'?'cena':'comida';
+  const o=REC[menu[i]?.[otro]];
+  if(o&&!o.aprov&&((e&&estiloDe(o)===e)||(p&&proteinaDe(o)===p))) return false;
+  const vecino = m==='comida' ? menu[(i+6)%7]?.cena : menu[(i+1)%7]?.comida, dv = m==='comida' ? (i+6)%7 : (i+1)%7;
+  if(e&&enCompra(dv)&&REC[vecino]&&estiloDe(REC[vecino])===e) return false;
+  let ne=0, np=0, huecos=0;
+  menu.forEach((d,j)=>{ if(!enCompra(j)) return; MOMENTOS.forEach(mm=>{
+    const x=REC[d[mm]]; if(x?.aprov) return; huecos++;
+    if(!x||(j===i&&mm===m)) return;
+    if(e&&estiloDe(x)===e) ne++; if(p&&proteinaDe(x)===p) np++; }); });
+  return !(e&&ne>=Math.max(1,Math.ceil(huecos/5))) && !(p&&np>=Math.max(1,Math.ceil(huecos/3)));
+}
+// Cuántas reglas de variedad incumple el menú (para elegir entre intentos y para las pruebas)
+function faltasVariedad(menu=state.menu){
+  let n=0; menu.forEach((d,i)=>{ if(enCompra(i)) MOMENTOS.forEach(m=>{ if(d[m]&&!encaja(i,m,d[m],menu)) n++; }); }); return n;
 }
 
 function ajustarAlPresupuesto(){
@@ -1789,9 +1976,9 @@ function proponerMenu(){
   for(let k=0;k<4&&(k<2||Date.now()-t0<1500);k++){   // como mucho ~1,5 s: si no cabe, no hay que hacer esperar
     if(k){ state.menu=JSON.parse(JSON.stringify(menu0)); state.anteriores=ant0; }
     intentoMenu(k===1);   // el 2.º intento parte del menú más barato posible
-    const t=calcularCesta().total, sc=t<=L ? L-t : 1000+t-L;   // mejor el que más se acerca sin pasarse
+    const t=calcularCesta().total, sc=(t<=L ? L-t : 1000+t-L)+100*faltasVariedad();   // mejor el que varía y más se acerca sin pasarse
     if(!mejor||sc<mejor.sc) mejor={sc,menu:JSON.parse(JSON.stringify(state.menu)),ant:state.anteriores,fij:state.fijados};
-    if(t<=L) break;
+    if(t<=L&&!faltasVariedad()) break;
   }
   state.menu=mejor.menu; state.anteriores=mejor.ant; state.fijados=mejor.fij;
 }
@@ -1808,13 +1995,14 @@ function intentoMenu(barato){
   const antes=new Set(state.anteriores);
   const usados=new Set(state.menu.flatMap((d,i)=>enCompra(i)?[]:[d.comida,d.cena]).filter(Boolean));
   const usosDesp={};   // cada cosa de la despensa da ventaja a 2 platos como mucho, para no repetir ingrediente toda la semana
-  const elegir=m=>{
-    const c=ordenarPorGusto(pool(m),h,usosDesp);
-    const r=c.find(r=>!usados.has(r.id)&&!antes.has(r.id))||c.find(r=>!usados.has(r.id));
+  const elegir=(i,m)=>{
+    const c=ordenarPorGusto(pool(m),h,usosDesp), ok=r=>!usados.has(r.id)&&encaja(i,m,r.id);
+    const r=c.find(r=>ok(r)&&!antes.has(r.id))||c.find(ok)||c.find(r=>!usados.has(r.id));
     if(!r) return null; usados.add(r.id); despensaUsada(r).forEach(p=>usosDesp[p]=(usosDesp[p]||0)+1); return r.id;
   };
   state.fijados={};
-  state.menu=DIAS.map((_,i)=>enCompra(i)?(barato?{comida:null,cena:null}:{comida:elegir('comida'),cena:elegir('cena')}):(state.menu[i]||{comida:null,cena:null}));
+  state.menu=DIAS.map((_,i)=>enCompra(i)?{comida:null,cena:null}:(state.menu[i]||{comida:null,cena:null}));
+  if(!barato) for(const i of diasCompra()) for(const m of MOMENTOS) state.menu[i][m]=elegir(i,m);
   aprovechar();   // rellena los huecos vacíos con lo que menos sube la cesta
   // Repaso: en cada hueco prueba unas cuantas recetas al azar y se queda la que menos desperdicia
   if(!barato) for(let i=0;i<7;i++) for(const m of MOMENTOS){
@@ -1822,7 +2010,7 @@ function intentoMenu(barato){
     const base=puntuacion(calcularCesta()), otro=MOMENTOS.find(x=>x!==m);
     let best=null;
     for(const r of ordenarPorGusto(pool(m),h,usosDesp).slice(0,8)){
-      if(r.id===state.menu[i][m]||state.menu[i][otro]===r.id||vecesEnMenu(r.id)>=1||antes.has(r.id)) continue;
+      if(r.id===state.menu[i][m]||state.menu[i][otro]===r.id||vecesEnMenu(r.id)>=1||antes.has(r.id)||!encaja(i,m,r.id)) continue;
       const sc=puntuacion(calcularCesta(menuCon(i,m,r.id)));
       if(sc<base-0.3&&(!best||sc<best.sc)) best={r,sc};
     }
@@ -1843,8 +2031,9 @@ function acercarAlPresupuesto(){
   const huecos=[];
   state.menu.forEach((d,i)=>MOMENTOS.forEach(m=>{ if(enCompra(i)&&!esDiaReciclaje(i)&&d[m]&&!(state.fijados||{})[i+'-'+m]) huecos.push([i,m]); }));
   let cambios=0;
-  // pasadas: primero sin tirar más comida; si no basta, se admite algo de desperdicio a cambio de platos mejores
-  for(const holgura of [0,0,0,0.15,0.15,0.3,0.3]){
+  // pasadas: primero sin tirar más comida; si no basta, se admite algo de desperdicio a cambio de platos mejores.
+  // Las dos últimas, solo si aún no llega, permiten repetir algún plato de la compra anterior.
+  for(const [holgura,repite] of [[0,0],[0,0],[0,0],[0.15,0],[0.15,0],[0.3,0],[0.3,0],[0,1],[0.15,1]]){
     for(let k=huecos.length-1;k>0;k--){ const j=Math.floor(Math.random()*(k+1)); [huecos[k],huecos[j]]=[huecos[j],huecos[k]]; }
     let enPasada=0;
     for(let n=0;n<huecos.length;n++){
@@ -1853,7 +2042,7 @@ function acercarAlPresupuesto(){
       const porHueco=(meta-c.total)/(huecos.length-n);
       let best=null;
       for(const r of RECETAS){
-        if(r.aprov||r.id===state.menu[i][m]||!r.momentos.includes(m)||!compatible(r)||vecesEnMenu(r.id)>=1||antes.has(r.id)) continue;
+        if(r.aprov||r.id===state.menu[i][m]||!r.momentos.includes(m)||!compatible(r)||vecesEnMenu(r.id)>=1||(!repite&&antes.has(r.id))||!encaja(i,m,r.id)) continue;
         if(h.rapido&&r.min>30) continue;
         const nc=calcularCesta(menuCon(i,m,r.id)), delta=nc.total-c.total;
         if(delta<0.3||nc.total>meta||nc.desperdicio>c.desperdicio+Math.max(0.5,delta*holgura)) continue;
@@ -2115,7 +2304,7 @@ const DEFS_PLATOS=`<svg width="0" height="0" style="position:absolute" aria-hidd
 </defs></svg>`;
 const RADIO_COMIDA={paella:37,bowl:35,crema:35,pisto:35,salad:35,rice:28,pasta:27,balls:28,tortilla:29.5,sausage:26,bigpizza:31};
 // Imagen de cada plato (ilustraciones en platos/*.webp). Si una imagen no carga, se pinta el dibujo sencillo.
-function idImagen(id){ if(id==='aprovechar') return (DISH.aprovechar&&DISH.aprovechar.k==='tortilla')?'aprovechar-tortilla':'aprovechar-salteado'; return id; }
+function idImagen(id){ if(id==='aprovechar') return (DISH.aprovechar&&DISH.aprovechar.k==='tortilla')?'aprovechar-tortilla':'aprovechar-salteado'; return REC[id]?.img||id; }   // algunos platos usan la ilustración de otro muy parecido
 function dishSVG(id,rico=false){
   if(!REC[id]&&id!=='aprovechar') return svgPlato(id,rico);
   return `<img class="dish" src="platos/${idImagen(id)}.webp" alt="${esc(REC[id]?.nombre||'Plato')}" loading="lazy" decoding="async" data-id="${id}" data-rico="${rico?1:0}">`;
@@ -2259,7 +2448,7 @@ function render(){
 
 const aviso=`<p class="aviso">Precios orientativos de demostración. App independiente, sin relación con ningún supermercado.</p>`;
 
-const VERSION_APP='25 · 1 dic';  // súbela en cada cambio: sirve para saber qué versión tiene cada móvil
+const VERSION_APP='26 · 1 dic';  // súbela en cada cambio: sirve para saber qué versión tiene cada móvil
 const PRESU_MIN=20, PRESU_MAX=400;
 const FRECUENCIAS=[[7,'Toda la semana','De lunes a domingo'],[4,'4 días','Desde hoy'],[3,'3 días','Desde hoy'],[2,'2 días','Desde hoy']];
 function vHogar(){
@@ -3122,7 +3311,7 @@ if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostn
     return navigator.serviceWorker.ready;
   }).then(()=>{
     if(navigator.connection&&navigator.connection.saveData) return;
-    const ids=[...RECETAS.filter(r=>!r.aprov).map(r=>r.id),'aprovechar-salteado','aprovechar-tortilla'];
+    const ids=[...new Set([...RECETAS.filter(r=>!r.aprov).map(r=>idImagen(r.id)),'aprovechar-salteado','aprovechar-tortilla'])];
     let i=0; const sig=()=>{ if(i>=ids.length||!navigator.onLine) return; fetch('platos/'+ids[i++]+'.webp').catch(()=>{}).finally(sig); };
     setTimeout(()=>{ for(let k=0;k<4;k++) sig(); },1500);
   }).catch(()=>{}));
