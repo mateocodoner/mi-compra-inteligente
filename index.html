@@ -1674,7 +1674,7 @@ function sugerenciasCalc(){
     if(esDiaReciclaje(i)||!enCompra(i)) return;
     const ops=[];
     for(const r of RECETAS){
-      if(r.aprov||r.premium||r.id===d[m]||!r.momentos.includes(m)||!compatible(r)||vecesEnMenu(r.id)>=1) continue;
+      if(r.aprov||r.premium||r.id===d[m]||!r.momentos.includes(m)||!compatible(r)||vecesEnMenu(r.id)>=1||!encaja(r.id,i,m)) continue;
       const delta=r2(calcularCesta(menuCon(i,m,r.id)).total-base);
       if(delta<-0.01) ops.push({dia:i,momento:m,de:d[m],a:r.id,delta});
     }
@@ -1738,7 +1738,7 @@ function aprovechar(){
   const antes=new Set(state.anteriores||[]);
   for(const evitar of [true,false]){
     for(const r of RECETAS){
-      if(r.premium||r.aprov||!r.momentos.includes(m)||!compatible(r)||fuera(r.id)>0||(evitar&&antes.has(r.id))) continue;
+      if(r.premium||r.aprov||!r.momentos.includes(m)||!compatible(r)||fuera(r.id)>0||(evitar&&antes.has(r.id))||!encaja(r.id,d,m)) continue;
       const sc=puntuacion(calcularCesta(menuCon(d,m,r.id)));
       if(!best||sc<best.sc-1e-6) best={r,sc};
     }
@@ -1781,6 +1781,50 @@ function ajustarAlPresupuesto(){
   return pasos;
 }
 
+/* Variedad: nunca el mismo plato dos veces, ni la misma base (pasta, arroz, pizza, legumbres…) el mismo día ni dos días seguidos */
+const BASES_RX={pasta:/^(espaguetis|macarrones|tallarines|lasana|fideos|fideosg|pasta)$/,arroz:/^(arroz|basmati)$/,pizza:/^(masapizza|pizzacong)$/,legumbre:/^(garbanzos|garbanzossecos|lentejas|alubias)$/,cuscus:/^(cuscus|quinoa)$/,bocata:/^(panhamb|tortillas)$/};
+function basesDe(r){
+  if(!r||r.aprov||!r.ing) return [];
+  if(r._b) return r._b;
+  const b=new Set();
+  for(const [pid,q] of r.ing){ if(gramosDe(pid,q)<40) continue; for(const k in BASES_RX) if(BASES_RX[k].test(pid)) b.add(k); }
+  for(const [pid,q] of r.ing){ const p=PROD[pid]; if(p&&p.seccion==='Fruta y verdura'&&!/^(cebolla|cebollaroja|cebolleta|ajo|tomate|tomatetri|cherry|limon|perejil|cilantro|jengibre|naranja|naranjazumo|mandarina|patata|zanahoria|platano|manzana|pera|kiwi|fresas|uvas|arandanos|frambuesas|melon|sandia|pina|mango|melocoton|aguacate)$/.test(pid)&&gramosDe(pid,q)>=100) b.add('v:'+pid); }
+  if(/pasta|espagueti|macarron|tallarin|lasa[ñn]a|canel[oó]n|fideu/i.test(r.nombre)) b.add('pasta');
+  if(/arroz|paella|risotto/i.test(r.nombre)) b.add('arroz');
+  if(/pizza/i.test(r.nombre)) b.add('pizza');
+  return (r._b=[...b]);
+}
+// ¿Se puede poner la receta rid en (dia,momento) del menú dado sin repetir plato ni base?
+function encaja(rid,dia,momento,menu=state.menu){
+  const r=REC[rid]; if(!r||r.aprov) return true;
+  const mias=basesDe(r);
+  for(let i=Math.max(0,dia-1);i<=Math.min(6,dia+1);i++) for(const m of MOMENTOS){
+    if(i===dia&&m===momento) continue;
+    const o=menu[i]&&menu[i][m]; if(!o) continue;
+    if(o===rid) return false;
+    if(mias.length&&basesDe(REC[o]).some(x=>mias.includes(x))) return false;
+  }
+  for(let i=0;i<7;i++) for(const m of MOMENTOS){ if(!(i===dia&&m===momento)&&menu[i]&&menu[i][m]===rid) return false; }
+  return true;
+}
+// Repaso final: cambia cualquier plato que repita plato o base por otro del mismo hueco que sí encaje
+function quitarRepetidos(){
+  const h=state.hogar;
+  for(let pasada=0;pasada<3;pasada++){
+    let cambios=0;
+    for(let i=0;i<7;i++){ if(!enCompra(i)) continue;
+      for(const m of MOMENTOS){
+        const id=state.menu[i][m]; if(!id||id==='aprovechar'||(state.fijados||{})[i+'-'+m]) continue;
+        if(encaja(id,i,m)) continue;
+        let c=ordenarPorGusto(RECETAS.filter(r=>!r.premium&&!r.aprov&&r.momentos.includes(m)&&compatible(r)&&(!h.rapido||r.min<=30)),h,{});
+        const r=c.find(r=>encaja(r.id,i,m)); if(r){ state.menu[i][m]=r.id; cambios++; }
+      }
+    }
+    if(!cambios) break;
+  }
+  aprovechar();
+}
+
 function proponerMenu(){
   const h=state.hogar;
   const pool=m=>{
@@ -1794,13 +1838,16 @@ function proponerMenu(){
   const antes=new Set(state.anteriores);
   const usados=new Set(state.menu.flatMap((d,i)=>enCompra(i)?[]:[d.comida,d.cena]).filter(Boolean));
   const usosDesp={};   // cada cosa de la despensa da ventaja a 2 platos como mucho, para no repetir ingrediente toda la semana
-  const elegir=m=>{
+  const elegir=(m,dia,menuP)=>{
     const c=ordenarPorGusto(pool(m),h,usosDesp);
-    const r=c.find(r=>!usados.has(r.id)&&!antes.has(r.id))||c.find(r=>!usados.has(r.id));
+    const ok=r=>!usados.has(r.id)&&encaja(r.id,dia,m,menuP);
+    const r=c.find(r=>ok(r)&&!antes.has(r.id))||c.find(ok)||c.find(r=>!usados.has(r.id));
     if(!r) return null; usados.add(r.id); despensaUsada(r).forEach(p=>usosDesp[p]=(usosDesp[p]||0)+1); return r.id;
   };
   state.fijados={};
-  state.menu=DIAS.map((_,i)=>enCompra(i)?{comida:elegir('comida'),cena:elegir('cena')}:(state.menu[i]||{comida:null,cena:null}));
+  const nuevo=DIAS.map((_,i)=>state.menu[i]||{comida:null,cena:null});
+  DIAS.forEach((_,i)=>{ if(!enCompra(i)) return; nuevo[i]={comida:null,cena:null}; nuevo[i].comida=elegir('comida',i,nuevo); nuevo[i].cena=elegir('cena',i,nuevo); });
+  state.menu=nuevo;
   aprovechar();
   // Repaso: en cada hueco prueba unas cuantas recetas al azar y se queda la que menos desperdicia
   for(let i=0;i<7;i++) for(const m of MOMENTOS){
@@ -1808,7 +1855,7 @@ function proponerMenu(){
     const base=puntuacion(calcularCesta()), otro=MOMENTOS.find(x=>x!==m);
     let best=null;
     for(const r of ordenarPorGusto(pool(m),h,usosDesp).slice(0,8)){
-      if(r.id===state.menu[i][m]||state.menu[i][otro]===r.id||vecesEnMenu(r.id)>=1||antes.has(r.id)) continue;
+      if(r.id===state.menu[i][m]||state.menu[i][otro]===r.id||vecesEnMenu(r.id)>=1||antes.has(r.id)||!encaja(r.id,i,m)) continue;
       const sc=puntuacion(calcularCesta(menuCon(i,m,r.id)));
       if(sc<base-0.3&&(!best||sc<best.sc)) best={r,sc};
     }
@@ -1817,6 +1864,7 @@ function proponerMenu(){
   ajustarAlPresupuesto();
   for(let v=0;v<3&&acercarAlPresupuesto();v++);   // varias pasadas hasta quedarse cerca del presupuesto
   ajustarAlPresupuesto(); aprovechar();
+  quitarRepetidos();
 }
 
 // Si el menú sale muy por debajo del presupuesto, cambia platos por otros mejores (más carne, pescado,
@@ -1835,7 +1883,7 @@ function acercarAlPresupuesto(){
     const porHueco=(meta-c.total)/(huecos.length-n);   // lo que falta, repartido entre los huecos que quedan
     let best=null;
     for(const r of RECETAS){
-      if(r.aprov||r.id===state.menu[i][m]||!r.momentos.includes(m)||!compatible(r)||vecesEnMenu(r.id)>=1||antes.has(r.id)) continue;
+      if(r.aprov||r.id===state.menu[i][m]||!r.momentos.includes(m)||!compatible(r)||vecesEnMenu(r.id)>=1||antes.has(r.id)||!encaja(r.id,i,m)) continue;
       if(h.rapido&&r.min>30) continue;
       const nc=calcularCesta(menuCon(i,m,r.id)), delta=nc.total-c.total;
       if(delta<0.3||nc.total>meta||nc.desperdicio>c.desperdicio+0.5) continue;
@@ -2239,7 +2287,7 @@ function render(){
 
 const aviso=`<p class="aviso">Precios orientativos de demostración. App independiente, sin relación con ningún supermercado.</p>`;
 
-const VERSION_APP='29 · 1 dic';  // súbela en cada cambio: sirve para saber qué versión tiene cada móvil
+const VERSION_APP='30 · 1 dic';  // súbela en cada cambio: sirve para saber qué versión tiene cada móvil
 const PRESU_MIN=20, PRESU_MAX=400;
 const FRECUENCIAS=[[7,'Toda la semana','De lunes a domingo'],[4,'4 días','Desde hoy'],[3,'3 días','Desde hoy'],[2,'2 días','Desde hoy']];
 function vHogar(){
