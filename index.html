@@ -1648,14 +1648,28 @@ function ingredientesAprovechados(dia,momento){
 
 function ajustarAlPresupuesto(){
   let pasos=0;
-  while(calcularCesta().total>limite() && pasos<14){
+  while(calcularCesta().total>limite() && pasos<40){
     const s=sugerencias()[0]; if(!s) break;
     state.menu[s.dia][s.momento]=s.a; aprovechar(); pasos++;
   }
   return pasos;
 }
 
+// Crea el menú de la semana. Si con presupuestos bajos el primer intento se queda atascado por encima
+// del límite, se prueba otra vez desde cero (cada intento sale distinto) y se queda el mejor.
 function proponerMenu(){
+  const L=limite(), menu0=JSON.parse(JSON.stringify(state.menu)), ant0=state.anteriores;
+  let mejor=null; const t0=Date.now();
+  for(let k=0;k<4&&(k<2||Date.now()-t0<1500);k++){   // como mucho ~1,5 s: si no cabe, no hay que hacer esperar
+    if(k){ state.menu=JSON.parse(JSON.stringify(menu0)); state.anteriores=ant0; }
+    intentoMenu(k===1);   // el 2.º intento parte del menú más barato posible
+    const t=calcularCesta().total, sc=t<=L ? L-t : 1000+t-L;   // mejor el que más se acerca sin pasarse
+    if(!mejor||sc<mejor.sc) mejor={sc,menu:JSON.parse(JSON.stringify(state.menu)),ant:state.anteriores,fij:state.fijados};
+    if(t<=L) break;
+  }
+  state.menu=mejor.menu; state.anteriores=mejor.ant; state.fijados=mejor.fij;
+}
+function intentoMenu(barato){
   const h=state.hogar;
   const pool=m=>{
     let c=RECETAS.filter(r=>!r.premium&&!r.aprov&&r.momentos.includes(m)&&compatible(r));
@@ -1674,10 +1688,10 @@ function proponerMenu(){
     if(!r) return null; usados.add(r.id); despensaUsada(r).forEach(p=>usosDesp[p]=(usosDesp[p]||0)+1); return r.id;
   };
   state.fijados={};
-  state.menu=DIAS.map((_,i)=>enCompra(i)?{comida:elegir('comida'),cena:elegir('cena')}:(state.menu[i]||{comida:null,cena:null}));
-  aprovechar();
+  state.menu=DIAS.map((_,i)=>enCompra(i)?(barato?{comida:null,cena:null}:{comida:elegir('comida'),cena:elegir('cena')}):(state.menu[i]||{comida:null,cena:null}));
+  aprovechar();   // rellena los huecos vacíos con lo que menos sube la cesta
   // Repaso: en cada hueco prueba unas cuantas recetas al azar y se queda la que menos desperdicia
-  for(let i=0;i<7;i++) for(const m of MOMENTOS){
+  if(!barato) for(let i=0;i<7;i++) for(const m of MOMENTOS){
     if(esDiaReciclaje(i)||!enCompra(i)) continue;
     const base=puntuacion(calcularCesta()), otro=MOMENTOS.find(x=>x!==m);
     let best=null;
@@ -1689,36 +1703,42 @@ function proponerMenu(){
     if(best){ state.menu[i][m]=best.r.id; aprovechar(); }
   }
   ajustarAlPresupuesto();
-  for(let v=0;v<3&&acercarAlPresupuesto();v++);   // varias pasadas hasta quedarse cerca del presupuesto
+  acercarAlPresupuesto();   // varias pasadas hasta quedarse cerca del presupuesto, sin pasarse
   ajustarAlPresupuesto(); aprovechar();
 }
 
 // Si el menú sale muy por debajo del presupuesto, cambia platos por otros mejores (más carne, pescado,
-// caprichos…) hasta acercarse a lo que se quiere gastar, sin pasarse y sin tirar más comida.
+// caprichos…) hasta quedarse entre el 92 % y el 97 % de lo que se quiere gastar, sin pasarse nunca.
+// Primero sin tirar más comida; solo si no llega, se admite un poco más de sobra a cambio de mejores platos.
 function acercarAlPresupuesto(){
-  const h=state.hogar, L=limite(), meta=L*0.98;
-  if(calcularCesta().total>=L*0.94) return 0;
+  const h=state.hogar, L=limite(), meta=L*0.97, suelo=L*0.92;
+  if(calcularCesta().total>=suelo) return 0;
   const antes=new Set(state.anteriores||[]);
   const huecos=[];
   state.menu.forEach((d,i)=>MOMENTOS.forEach(m=>{ if(enCompra(i)&&!esDiaReciclaje(i)&&d[m]&&!(state.fijados||{})[i+'-'+m]) huecos.push([i,m]); }));
-  for(let k=huecos.length-1;k>0;k--){ const j=Math.floor(Math.random()*(k+1)); [huecos[k],huecos[j]]=[huecos[j],huecos[k]]; }
   let cambios=0;
-  for(let n=0;n<huecos.length;n++){
-    const [i,m]=huecos[n], c=calcularCesta();
-    if(c.total>=L*0.94) break;
-    const porHueco=(meta-c.total)/(huecos.length-n);   // lo que falta, repartido entre los huecos que quedan
-    let best=null;
-    for(const r of RECETAS){
-      if(r.aprov||r.id===state.menu[i][m]||!r.momentos.includes(m)||!compatible(r)||vecesEnMenu(r.id)>=1||antes.has(r.id)) continue;
-      if(h.rapido&&r.min>30) continue;
-      const nc=calcularCesta(menuCon(i,m,r.id)), delta=nc.total-c.total;
-      if(delta<0.3||nc.total>meta||nc.desperdicio>c.desperdicio+0.5) continue;
-      const sc=Math.abs(delta-porHueco);
-      if(!best||sc<best.sc) best={r,sc};
+  // pasadas: primero sin tirar más comida; si no basta, se admite algo de desperdicio a cambio de platos mejores
+  for(const holgura of [0,0,0,0.15,0.15,0.3,0.3]){
+    for(let k=huecos.length-1;k>0;k--){ const j=Math.floor(Math.random()*(k+1)); [huecos[k],huecos[j]]=[huecos[j],huecos[k]]; }
+    let enPasada=0;
+    for(let n=0;n<huecos.length;n++){
+      const [i,m]=huecos[n], c=calcularCesta();
+      if(c.total>=suelo) break;
+      const porHueco=(meta-c.total)/(huecos.length-n);
+      let best=null;
+      for(const r of RECETAS){
+        if(r.aprov||r.id===state.menu[i][m]||!r.momentos.includes(m)||!compatible(r)||vecesEnMenu(r.id)>=1||antes.has(r.id)) continue;
+        if(h.rapido&&r.min>30) continue;
+        const nc=calcularCesta(menuCon(i,m,r.id)), delta=nc.total-c.total;
+        if(delta<0.3||nc.total>meta||nc.desperdicio>c.desperdicio+Math.max(0.5,delta*holgura)) continue;
+        const sc=Math.abs(delta-porHueco)+2*Math.max(0,nc.desperdicio-c.desperdicio);
+        if(!best||sc<best.sc) best={r,sc};
+      }
+      if(best){ state.menu[i][m]=best.r.id; cambios++; enPasada++; }
     }
-    if(best){ state.menu[i][m]=best.r.id; cambios++; }
+    if(enPasada) aprovechar();
+    if(calcularCesta().total>=suelo) break;
   }
-  if(cambios) aprovechar();
   return cambios;
 }
 
