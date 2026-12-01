@@ -6,7 +6,7 @@ App para organizar el menú de la semana y la lista de la compra en Mercadona, d
 
 ## Qué hace
 
-- **Bienvenida:** la primera vez pregunta cuántos sois, cuánto queréis gastar y las alergias, y crea vuestro menú.
+- **Bienvenida:** la primera vez hace unas preguntas paso a paso, con dibujos y fotos: cuántos sois y cuánto queréis gastar, súper, días, cómo os gusta comer, alergias y con qué cocináis.
 - **Menú semanal** de comidas y cenas con 74 recetas. Nunca se repite un plato, y un menú nuevo evita los platos del anterior.
 - **Recetas:** buscador y categorías (pasta, sopas y cremas, arroces, legumbres…). Eliges un plato y el día, y se pone en el menú.
 - **Lista de la compra** sumada, en el formato que menos sobra y ordenada por pasillos.
@@ -33,6 +33,10 @@ Sube **dos números** en el mismo commit, o los móviles no se enterarán del ca
 
 1. `VERSION` en `sw.js` (por ejemplo `mci-v24-2026-12-02`).
 2. `VERSION_APP` en `index.html` (por ejemplo `'24 · 2 dic'`).
+
+## Estilo
+
+Papel crema, verde bosque, terracota y mostaza. Titulares en Young Serif y texto en Onest. Ilustraciones propias en SVG (la mesa del inicio y la cesta del presupuesto).
 
 ## Archivos
 
