@@ -1,0 +1,4513 @@
+[
+ {
+  "slug": "spaghetti-carbonara",
+  "nombre": "Spaghetti carbonara",
+  "estado": "ok",
+  "kb": 76.7,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "risotto-alla-milanese",
+  "nombre": "Risotto alla milanese",
+  "estado": "ok",
+  "kb": 79.5,
+  "ancho": 900,
+  "calidad": 68,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "ratatouille",
+  "nombre": "Ratatouille",
+  "estado": "ok",
+  "kb": 78.1,
+  "ancho": 900,
+  "calidad": 75,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "french-onion-soup",
+  "nombre": "French onion soup",
+  "estado": "ok",
+  "kb": 44.7,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "borscht",
+  "nombre": "Borscht",
+  "estado": "ok",
+  "kb": 75.1,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "khachapuri-imeruli",
+  "nombre": "Imeretian khachapuri",
+  "estado": "ok",
+  "kb": 76.1,
+  "ancho": 900,
+  "calidad": 83,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "miso-soup",
+  "nombre": "Miso soup",
+  "estado": "ok",
+  "kb": 47.9,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "guacamole",
+  "nombre": "Guacamole",
+  "estado": "ok",
+  "kb": 78.0,
+  "ancho": 900,
+  "calidad": 80,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "tom-yum-goong",
+  "nombre": "Tom yum goong",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "dal-tadka",
+  "nombre": "Dal tadka",
+  "estado": "ok",
+  "kb": 78.4,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "paella-valenciana",
+  "nombre": "Paella valenciana",
+  "estado": "ok",
+  "kb": 79.9,
+  "ancho": 900,
+  "calidad": 63,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "tortilla-espanola",
+  "nombre": "Spanish tortilla",
+  "estado": "ok",
+  "kb": 74.9,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "moussaka",
+  "nombre": "Moussaka",
+  "estado": "ok",
+  "kb": 79.7,
+  "ancho": 900,
+  "calidad": 32,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "horiatiki-salata",
+  "nombre": "Horiatiki salad",
+  "estado": "ok",
+  "kb": 77.5,
+  "ancho": 900,
+  "calidad": 81,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pho-bo",
+  "nombre": "Phở bò",
+  "estado": "ok",
+  "kb": 38.6,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "banh-mi",
+  "nombre": "Bánh mì",
+  "estado": "ok",
+  "kb": 77.5,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pesto-alla-genovese",
+  "nombre": "Pesto alla genovese",
+  "estado": "ok",
+  "kb": 59.0,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "tacos-al-pastor",
+  "nombre": "Tacos al pastor",
+  "estado": "ok",
+  "kb": 79.8,
+  "ancho": 900,
+  "calidad": 74,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "menemen",
+  "nombre": "Menemen",
+  "estado": "ok",
+  "kb": 79.5,
+  "ancho": 900,
+  "calidad": 79,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "mercimek-corbasi",
+  "nombre": "Mercimek çorbası",
+  "estado": "ok",
+  "kb": 77.0,
+  "ancho": 900,
+  "calidad": 83,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "khinkali",
+  "nombre": "Khinkali",
+  "estado": "ok",
+  "kb": 76.5,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "murgh-makhani",
+  "nombre": "Butter chicken",
+  "estado": "ok",
+  "kb": 75.8,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "katsudon",
+  "nombre": "Katsudon",
+  "estado": "ok",
+  "kb": 77.8,
+  "ancho": 900,
+  "calidad": 83,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "syrniki",
+  "nombre": "Syrniki",
+  "estado": "ok",
+  "kb": 77.8,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pad-thai",
+  "nombre": "Pad thai",
+  "estado": "ok",
+  "kb": 78.9,
+  "ancho": 900,
+  "calidad": 71,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "tiramisu",
+  "nombre": "Tiramisu",
+  "estado": "ok",
+  "kb": 78.2,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "gazpacho",
+  "nombre": "Gazpacho",
+  "estado": "ok",
+  "kb": 31.4,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "croquetas-de-jamon",
+  "nombre": "Ham croquetas",
+  "estado": "ok",
+  "kb": 79.8,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "ceviche",
+  "nombre": "Ceviche",
+  "estado": "ok",
+  "kb": 79.0,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "lomo-saltado",
+  "nombre": "Lomo saltado",
+  "estado": "ok",
+  "kb": 71.2,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "mapo-tofu",
+  "nombre": "Mapo tofu",
+  "estado": "ok",
+  "kb": 78.6,
+  "ancho": 900,
+  "calidad": 78,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "gong-bao-chicken",
+  "nombre": "Gong bao chicken",
+  "estado": "ok",
+  "kb": 65.0,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "coq-au-vin",
+  "nombre": "Coq au vin",
+  "estado": "ok",
+  "kb": 79.3,
+  "ancho": 900,
+  "calidad": 76,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "creme-brulee",
+  "nombre": "Crème brûlée",
+  "estado": "ok",
+  "kb": 78.6,
+  "ancho": 900,
+  "calidad": 82,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kaesespaetzle",
+  "nombre": "Käsespätzle",
+  "estado": "ok",
+  "kb": 75.6,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "rinderrouladen",
+  "nombre": "Rinderrouladen",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "bibimbap",
+  "nombre": "Bibimbap",
+  "estado": "ok",
+  "kb": 78.0,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kimchi-jjigae",
+  "nombre": "Kimchi jjigae",
+  "estado": "ok",
+  "kb": 79.8,
+  "ancho": 900,
+  "calidad": 63,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "souvlaki",
+  "nombre": "Souvlaki",
+  "estado": "ok",
+  "kb": 78.5,
+  "ancho": 900,
+  "calidad": 55,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "chicken-biryani",
+  "nombre": "Chicken biryani",
+  "estado": "ok",
+  "kb": 77.5,
+  "ancho": 900,
+  "calidad": 83,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "shoyu-ramen",
+  "nombre": "Shoyu ramen",
+  "estado": "ok",
+  "kb": 77.6,
+  "ancho": 900,
+  "calidad": 86,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pierogi-ruskie",
+  "nombre": "Pierogi ruskie",
+  "estado": "ok",
+  "kb": 59.7,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "zurek",
+  "nombre": "Żurek",
+  "estado": "ok",
+  "kb": 77.8,
+  "ancho": 900,
+  "calidad": 68,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "sauerbraten",
+  "nombre": "Sauerbraten",
+  "estado": "ok",
+  "kb": 74.7,
+  "ancho": 900,
+  "calidad": 86,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "schwaebischer-kartoffelsalat",
+  "nombre": "Swabian potato salad",
+  "estado": "ok",
+  "kb": 76.5,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "bucatini-all-amatriciana",
+  "nombre": "Bucatini all'amatriciana",
+  "estado": "ok",
+  "kb": 77.1,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "shakshuka",
+  "nombre": "Shakshuka",
+  "estado": "ok",
+  "kb": 76.7,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "hummus",
+  "nombre": "Hummus",
+  "estado": "ok",
+  "kb": 51.9,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "feijoada",
+  "nombre": "Feijoada",
+  "estado": "ok",
+  "kb": 48.2,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pao-de-queijo",
+  "nombre": "Pão de queijo",
+  "estado": "ok",
+  "kb": 74.8,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pad-krapow-moo",
+  "nombre": "Pad krapow",
+  "estado": "ok",
+  "kb": 78.3,
+  "ancho": 900,
+  "calidad": 79,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "gyudon",
+  "nombre": "Gyudon",
+  "estado": "ok",
+  "kb": 75.7,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "solyanka",
+  "nombre": "Meat solyanka",
+  "estado": "ok",
+  "kb": 75.6,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "tagine-de-poulet",
+  "nombre": "Chicken tagine with preserved lemon",
+  "estado": "ok",
+  "kb": 78.9,
+  "ancho": 900,
+  "calidad": 62,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "harira",
+  "nombre": "Harira",
+  "estado": "ok",
+  "kb": 79.3,
+  "ancho": 900,
+  "calidad": 81,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "goulash",
+  "nombre": "Goulash",
+  "estado": "ok",
+  "kb": 54.5,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "langos",
+  "nombre": "Lángos",
+  "estado": "ok",
+  "kb": 80.0,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "fish-and-chips",
+  "nombre": "Fish and chips",
+  "estado": "ok",
+  "kb": 77.9,
+  "ancho": 900,
+  "calidad": 86,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "shepherds-pie",
+  "nombre": "Shepherd's pie",
+  "estado": "ok",
+  "kb": 65.7,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "wiener-schnitzel",
+  "nombre": "Wiener Schnitzel",
+  "estado": "ok",
+  "kb": 77.1,
+  "ancho": 900,
+  "calidad": 82,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "apfelstrudel",
+  "nombre": "Apfelstrudel",
+  "estado": "ok",
+  "kb": 77.2,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "bacalhau-a-bras",
+  "nombre": "Bacalhau à brás",
+  "estado": "ok",
+  "kb": 78.6,
+  "ancho": 900,
+  "calidad": 80,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pastel-de-nata",
+  "nombre": "Pastel de nata",
+  "estado": "ok",
+  "kb": 76.6,
+  "ancho": 900,
+  "calidad": 77,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "empanadas-argentinas",
+  "nombre": "Argentinian empanadas",
+  "estado": "ok",
+  "kb": 78.8,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "chimichurri",
+  "nombre": "Chimichurri",
+  "estado": "ok",
+  "kb": 75.3,
+  "ancho": 900,
+  "calidad": 86,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "nasi-goreng",
+  "nombre": "Nasi goreng",
+  "estado": "ok",
+  "kb": 79.8,
+  "ancho": 900,
+  "calidad": 81,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "rendang",
+  "nombre": "Rendang",
+  "estado": "ok",
+  "kb": 76.1,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "adobo",
+  "nombre": "Chicken adobo",
+  "estado": "ok",
+  "kb": 78.9,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "sinigang",
+  "nombre": "Sinigang",
+  "estado": "ok",
+  "kb": 79.4,
+  "ancho": 900,
+  "calidad": 68,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "borshch-ukrainskyi",
+  "nombre": "Ukrainian borscht with pampushky",
+  "estado": "ok",
+  "kb": 76.8,
+  "ancho": 900,
+  "calidad": 81,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "varenyky-z-vyshnyamy",
+  "nombre": "Cherry varenyky",
+  "estado": "ok",
+  "kb": 45.1,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "svickova",
+  "nombre": "Svíčková na smetaně",
+  "estado": "ok",
+  "kb": 75.9,
+  "ancho": 900,
+  "calidad": 83,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "trdelnik",
+  "nombre": "Trdelník",
+  "estado": "ok",
+  "kb": 78.0,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "koettbullar",
+  "nombre": "Köttbullar",
+  "estado": "ok",
+  "kb": 78.9,
+  "ancho": 900,
+  "calidad": 63,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kanelbullar",
+  "nombre": "Kanelbullar",
+  "estado": "ok",
+  "kb": 79.7,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "koshari",
+  "nombre": "Koshari",
+  "estado": "ok",
+  "kb": 79.9,
+  "ancho": 900,
+  "calidad": 81,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "ful-medames",
+  "nombre": "Ful medames",
+  "estado": "ok",
+  "kb": 56.7,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "tabbouleh",
+  "nombre": "Tabbouleh",
+  "estado": "ok",
+  "kb": 77.4,
+  "ancho": 900,
+  "calidad": 81,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kibbeh-nayyeh",
+  "nombre": "Kibbeh nayyeh",
+  "estado": "ok",
+  "kb": 78.9,
+  "ancho": 900,
+  "calidad": 78,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "ghormeh-sabzi",
+  "nombre": "Ghormeh sabzi",
+  "estado": "ok",
+  "kb": 79.0,
+  "ancho": 900,
+  "calidad": 79,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "tahdig",
+  "nombre": "Tahdig",
+  "estado": "ok",
+  "kb": 79.0,
+  "ancho": 900,
+  "calidad": 76,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "plov-uzbekskiy",
+  "nombre": "Uzbek plov",
+  "estado": "ok",
+  "kb": 79.5,
+  "ancho": 900,
+  "calidad": 80,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "samsa",
+  "nombre": "Samsa",
+  "estado": "ok",
+  "kb": 79.9,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "clam-chowder",
+  "nombre": "New England clam chowder",
+  "estado": "ok",
+  "kb": 34.2,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "buffalo-wings",
+  "nombre": "Buffalo wings",
+  "estado": "ok",
+  "kb": 79.0,
+  "ancho": 900,
+  "calidad": 76,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pizza-margherita",
+  "nombre": "Pizza margherita",
+  "estado": "ok",
+  "kb": 79.8,
+  "ancho": 900,
+  "calidad": 76,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "lasagne-alla-bolognese",
+  "nombre": "Lasagne alla bolognese",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "palak-paneer",
+  "nombre": "Palak paneer",
+  "estado": "ok",
+  "kb": 79.0,
+  "ancho": 900,
+  "calidad": 80,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "samosa",
+  "nombre": "Samosa",
+  "estado": "ok",
+  "kb": 78.1,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "jiaozi",
+  "nombre": "Jiaozi dumplings",
+  "estado": "ok",
+  "kb": 69.0,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "yangzhou-fried-rice",
+  "nombre": "Yangzhou fried rice",
+  "estado": "ok",
+  "kb": 75.0,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "chiles-en-nogada",
+  "nombre": "Chiles rellenos",
+  "estado": "ok",
+  "kb": 78.5,
+  "ancho": 900,
+  "calidad": 77,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pozole-rojo",
+  "nombre": "Pozole rojo",
+  "estado": "ok",
+  "kb": 77.6,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "nihari",
+  "nombre": "Nihari",
+  "estado": "ok",
+  "kb": 79.9,
+  "ancho": 900,
+  "calidad": 65,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "chapli-kebab",
+  "nombre": "Chapli kebab",
+  "estado": "ok",
+  "kb": 76.6,
+  "ancho": 900,
+  "calidad": 81,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "laksa-lemak",
+  "nombre": "Laksa lemak",
+  "estado": "ok",
+  "kb": 78.1,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "roti-canai",
+  "nombre": "Roti canai",
+  "estado": "revisar_licencia",
+  "licencia": "GFDL",
+  "autor": "Yosri at ms.wikipedia",
+  "url": "https://theunitools.com/recipes/roti-canai.jpg"
+ },
+ {
+  "slug": "stamppot",
+  "nombre": "Stamppot",
+  "estado": "ok",
+  "kb": 77.8,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "poffertjes",
+  "nombre": "Poffertjes",
+  "estado": "ok",
+  "kb": 75.9,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "doro-wat",
+  "nombre": "Doro wat",
+  "estado": "ok",
+  "kb": 79.4,
+  "ancho": 900,
+  "calidad": 46,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "misir-wat",
+  "nombre": "Misir wat",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "ropa-vieja",
+  "nombre": "Ropa vieja",
+  "estado": "ok",
+  "kb": 79.3,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "moros-y-cristianos",
+  "nombre": "Moros y cristianos",
+  "estado": "ok",
+  "kb": 78.9,
+  "ancho": 900,
+  "calidad": 83,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "jerk-chicken",
+  "nombre": "Jerk chicken",
+  "estado": "ok",
+  "kb": 78.2,
+  "ancho": 900,
+  "calidad": 79,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "ackee-and-saltfish",
+  "nombre": "Ackee and saltfish",
+  "estado": "ok",
+  "kb": 77.1,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "jollof-rice",
+  "nombre": "Jollof rice",
+  "estado": "ok",
+  "kb": 76.4,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "suya",
+  "nombre": "Suya",
+  "estado": "ok",
+  "kb": 77.5,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "arepas",
+  "nombre": "Arepas",
+  "estado": "ok",
+  "kb": 77.7,
+  "ancho": 900,
+  "calidad": 82,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "ajiaco-bogotano",
+  "nombre": "Ajiaco bogotano",
+  "estado": "ok",
+  "kb": 69.2,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "quiche-lorraine",
+  "nombre": "Quiche lorraine",
+  "estado": "ok",
+  "kb": 76.1,
+  "ancho": 900,
+  "calidad": 83,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "croissant",
+  "nombre": "Croissant",
+  "estado": "ok",
+  "kb": 77.3,
+  "ancho": 900,
+  "calidad": 83,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "tempura",
+  "nombre": "Tempura",
+  "estado": "ok",
+  "kb": 50.8,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "okonomiyaki",
+  "nombre": "Okonomiyaki",
+  "estado": "ok",
+  "kb": 78.6,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "lahmacun",
+  "nombre": "Lahmacun",
+  "estado": "ok",
+  "kb": 77.5,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "baklava",
+  "nombre": "Baklava",
+  "estado": "ok",
+  "kb": 65.9,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "spanakopita",
+  "nombre": "Spanakopita",
+  "estado": "ok",
+  "kb": 73.7,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "patatas-bravas",
+  "nombre": "Patatas bravas",
+  "estado": "ok",
+  "kb": 61.9,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "momo",
+  "nombre": "Momo",
+  "estado": "ok",
+  "kb": 79.7,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "dal-bhat",
+  "nombre": "Dal bhat",
+  "estado": "ok",
+  "kb": 76.8,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kottu-roti",
+  "nombre": "Kottu roti",
+  "estado": "ok",
+  "kb": 79.9,
+  "ancho": 900,
+  "calidad": 73,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pol-sambol",
+  "nombre": "Pol sambol",
+  "estado": "ok",
+  "kb": 79.7,
+  "ancho": 900,
+  "calidad": 73,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "cevapi",
+  "nombre": "Ćevapi",
+  "estado": "ok",
+  "kb": 76.3,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "ajvar",
+  "nombre": "Ajvar",
+  "estado": "ok",
+  "kb": 77.2,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "frikadeller",
+  "nombre": "Frikadeller",
+  "estado": "ok",
+  "kb": 74.2,
+  "ancho": 900,
+  "calidad": 82,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "smorrebrod",
+  "nombre": "Smørrebrød",
+  "estado": "ok",
+  "kb": 44.4,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "sarmale",
+  "nombre": "Sarmale",
+  "estado": "ok",
+  "kb": 42.5,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "mamaliga",
+  "nombre": "Mămăligă",
+  "estado": "ok",
+  "kb": 78.9,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "shopska-salata",
+  "nombre": "Shopska salad",
+  "estado": "ok",
+  "kb": 77.4,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "banitsa",
+  "nombre": "Banitsa",
+  "estado": "ok",
+  "kb": 75.6,
+  "ancho": 900,
+  "calidad": 86,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "lohikeitto",
+  "nombre": "Lohikeitto",
+  "estado": "ok",
+  "kb": 55.4,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "karjalanpiirakka",
+  "nombre": "Karelian pies",
+  "estado": "revisar_licencia",
+  "licencia": "GFDL 1.2",
+  "autor": "Ralf Roletschek",
+  "url": "https://theunitools.com/recipes/karjalanpiirakka.jpg"
+ },
+ {
+  "slug": "irish-stew",
+  "nombre": "Irish stew",
+  "estado": "ok",
+  "kb": 69.1,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "soda-bread",
+  "nombre": "Soda bread",
+  "estado": "ok",
+  "kb": 79.6,
+  "ancho": 900,
+  "calidad": 80,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "crni-rizot",
+  "nombre": "Black risotto",
+  "estado": "ok",
+  "kb": 79.7,
+  "ancho": 900,
+  "calidad": 77,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "zagorski-strukli",
+  "nombre": "Zagorje štrukli",
+  "estado": "ok",
+  "kb": 64.2,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "gravlaks",
+  "nombre": "Gravlaks",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "farikal",
+  "nombre": "Fårikål",
+  "estado": "ok",
+  "kb": 64.8,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "moules-marinieres",
+  "nombre": "Moules marinières",
+  "estado": "ok",
+  "kb": 76.8,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "carbonade-flamande",
+  "nombre": "Carbonade flamande",
+  "estado": "ok",
+  "kb": 79.6,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "fondue-moitie-moitie",
+  "nombre": "Cheese fondue",
+  "estado": "ok",
+  "kb": 74.1,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "roesti",
+  "nombre": "Rösti",
+  "estado": "ok",
+  "kb": 78.8,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "ghapama",
+  "nombre": "Ghapama",
+  "estado": "ok",
+  "kb": 76.5,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "spas",
+  "nombre": "Spas",
+  "estado": "ok",
+  "kb": 76.6,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "shah-plov",
+  "nombre": "Shah plov",
+  "estado": "ok",
+  "kb": 77.6,
+  "ancho": 900,
+  "calidad": 82,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kufta-bozbash",
+  "nombre": "Kufta bozbash",
+  "estado": "ok",
+  "kb": 79.7,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "beshbarmak",
+  "nombre": "Beshbarmak",
+  "estado": "ok",
+  "kb": 79.2,
+  "ancho": 900,
+  "calidad": 38,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "baursaki",
+  "nombre": "Baursak",
+  "estado": "ok",
+  "kb": 77.6,
+  "ancho": 900,
+  "calidad": 76,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "bryndzove-halusky",
+  "nombre": "Bryndzové halušky",
+  "estado": "ok",
+  "kb": 76.0,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kapustnica",
+  "nombre": "Kapustnica",
+  "estado": "ok",
+  "kb": 77.3,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pastel-de-choclo",
+  "nombre": "Pastel de choclo",
+  "estado": "ok",
+  "kb": 79.3,
+  "ancho": 900,
+  "calidad": 79,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "empanadas-de-pino",
+  "nombre": "Empanadas de pino",
+  "estado": "ok",
+  "kb": 61.7,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pabellon-criollo",
+  "nombre": "Pabellón criollo",
+  "estado": "ok",
+  "kb": 77.4,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "cachapas",
+  "nombre": "Cachapas",
+  "estado": "ok",
+  "kb": 77.7,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "saltenas",
+  "nombre": "Salteñas",
+  "estado": "ok",
+  "kb": 76.6,
+  "ancho": 900,
+  "calidad": 82,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "silpancho",
+  "nombre": "Silpancho",
+  "estado": "ok",
+  "kb": 54.0,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "encebollado",
+  "nombre": "Encebollado",
+  "estado": "ok",
+  "kb": 51.4,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "llapingachos",
+  "nombre": "Llapingachos",
+  "estado": "ok",
+  "kb": 75.1,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "masgouf",
+  "nombre": "Masgouf",
+  "estado": "ok",
+  "kb": 78.8,
+  "ancho": 900,
+  "calidad": 78,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "dolma-iraqi",
+  "nombre": "Iraqi dolma",
+  "estado": "ok",
+  "kb": 78.9,
+  "ancho": 900,
+  "calidad": 70,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "mansaf",
+  "nombre": "Mansaf",
+  "estado": "ok",
+  "kb": 79.0,
+  "ancho": 900,
+  "calidad": 71,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "maqluba",
+  "nombre": "Maqluba",
+  "estado": "ok",
+  "kb": 79.4,
+  "ancho": 900,
+  "calidad": 80,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "brik",
+  "nombre": "Brik",
+  "estado": "ok",
+  "kb": 76.6,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "shakshuka-tunisienne",
+  "nombre": "Tunisian lablabi",
+  "estado": "ok",
+  "kb": 75.9,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "couscous-algerien",
+  "nombre": "Algerian couscous",
+  "estado": "ok",
+  "kb": 78.9,
+  "ancho": 900,
+  "calidad": 79,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "chorba-frik",
+  "nombre": "Chorba frik",
+  "estado": "ok",
+  "kb": 76.5,
+  "ancho": 900,
+  "calidad": 86,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "cepelinai",
+  "nombre": "Cepelinai",
+  "estado": "ok",
+  "kb": 38.5,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "saltibarsciai",
+  "nombre": "Šaltibarščiai",
+  "estado": "ok",
+  "kb": 77.7,
+  "ancho": 900,
+  "calidad": 79,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pelekie-zirni-ar-speki",
+  "nombre": "Grey peas with speck",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "rupjmaizes-kartojums",
+  "nombre": "Rye bread layer dessert",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "mulgipuder",
+  "nombre": "Mulgipuder",
+  "estado": "ok",
+  "kb": 55.9,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kama",
+  "nombre": "Kama",
+  "estado": "ok",
+  "kb": 79.1,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "draniki",
+  "nombre": "Draniki",
+  "estado": "ok",
+  "kb": 79.2,
+  "ancho": 900,
+  "calidad": 73,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "machanka",
+  "nombre": "Machanka",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "mohinga",
+  "nombre": "Mohinga",
+  "estado": "ok",
+  "kb": 61.2,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "lahpet-thoke",
+  "nombre": "Lahpet thoke",
+  "estado": "ok",
+  "kb": 79.8,
+  "ancho": 900,
+  "calidad": 81,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "fish-amok",
+  "nombre": "Fish amok",
+  "estado": "ok",
+  "kb": 66.3,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "lok-lak",
+  "nombre": "Lok lak",
+  "estado": "ok",
+  "kb": 75.6,
+  "ancho": 900,
+  "calidad": 77,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "hainanese-chicken-rice",
+  "nombre": "Hainanese chicken rice",
+  "estado": "ok",
+  "kb": 67.5,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "chilli-crab",
+  "nombre": "Chilli crab",
+  "estado": "ok",
+  "kb": 77.9,
+  "ancho": 900,
+  "calidad": 86,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "lu-rou-fan",
+  "nombre": "Lu rou fan",
+  "estado": "ok",
+  "kb": 77.0,
+  "ancho": 900,
+  "calidad": 79,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "beef-noodle-soup-taiwan",
+  "nombre": "Taiwanese beef noodle soup",
+  "estado": "ok",
+  "kb": 79.6,
+  "ancho": 900,
+  "calidad": 64,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "nyama-choma",
+  "nombre": "Nyama choma",
+  "estado": "ok",
+  "kb": 79.2,
+  "ancho": 900,
+  "calidad": 41,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "sukuma-wiki",
+  "nombre": "Sukuma wiki",
+  "estado": "ok",
+  "kb": 77.9,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "waakye",
+  "nombre": "Waakye",
+  "estado": "ok",
+  "kb": 79.9,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "banku-with-tilapia",
+  "nombre": "Banku with tilapia",
+  "estado": "ok",
+  "kb": 78.1,
+  "ancho": 900,
+  "calidad": 80,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "thieboudienne",
+  "nombre": "Thieboudienne",
+  "estado": "ok",
+  "kb": 79.9,
+  "ancho": 900,
+  "calidad": 62,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "yassa-poulet",
+  "nombre": "Chicken yassa",
+  "estado": "ok",
+  "kb": 78.3,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "bobotie",
+  "nombre": "Bobotie",
+  "estado": "ok",
+  "kb": 77.1,
+  "ancho": 900,
+  "calidad": 86,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "chakalaka",
+  "nombre": "Chakalaka",
+  "estado": "ok",
+  "kb": 74.3,
+  "ancho": 900,
+  "calidad": 86,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "plokkfiskur",
+  "nombre": "Plokkfiskur",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "kjotsupa",
+  "nombre": "Kjötsúpa",
+  "estado": "ok",
+  "kb": 45.2,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "potica",
+  "nombre": "Potica",
+  "estado": "ok",
+  "kb": 76.1,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "jota",
+  "nombre": "Jota",
+  "estado": "ok",
+  "kb": 62.8,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "bosanski-lonac",
+  "nombre": "Bosanski lonac",
+  "estado": "ok",
+  "kb": 69.3,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "burek-bosanski",
+  "nombre": "Bosnian burek",
+  "estado": "ok",
+  "kb": 75.4,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "tavce-gravce",
+  "nombre": "Tavče gravče",
+  "estado": "ok",
+  "kb": 79.1,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "selsko-meso",
+  "nombre": "Selsko meso",
+  "estado": "ok",
+  "kb": 79.9,
+  "ancho": 900,
+  "calidad": 69,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "lamingtons",
+  "nombre": "Lamingtons",
+  "estado": "ok",
+  "kb": 79.9,
+  "ancho": 900,
+  "calidad": 46,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "meat-pie-australian",
+  "nombre": "Australian meat pie",
+  "estado": "revisar_licencia",
+  "licencia": "GFDL 1.2",
+  "autor": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Canon 17-40mm f/4 L",
+  "url": "https://theunitools.com/recipes/meat-pie-australian.jpg"
+ },
+ {
+  "slug": "pavlova",
+  "nombre": "Pavlova",
+  "estado": "ok",
+  "kb": 77.3,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "hangi-style-chicken",
+  "nombre": "Hāngī-style chicken",
+  "estado": "ok",
+  "kb": 78.5,
+  "ancho": 900,
+  "calidad": 83,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "poutine",
+  "nombre": "Poutine",
+  "estado": "ok",
+  "kb": 69.7,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "tourtiere",
+  "nombre": "Tourtière",
+  "estado": "ok",
+  "kb": 79.8,
+  "ancho": 900,
+  "calidad": 83,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "gallo-pinto",
+  "nombre": "Gallo pinto",
+  "estado": "ok",
+  "kb": 73.2,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "casado",
+  "nombre": "Casado",
+  "estado": "ok",
+  "kb": 77.0,
+  "ancho": 900,
+  "calidad": 82,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "buuz",
+  "nombre": "Buuz",
+  "estado": "ok",
+  "kb": 79.5,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "tsuivan",
+  "nombre": "Tsuivan",
+  "estado": "ok",
+  "kb": 79.7,
+  "ancho": 900,
+  "calidad": 60,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "beshbarmak-kyrgyz",
+  "nombre": "Kyrgyz beshbarmak",
+  "estado": "ok",
+  "kb": 76.0,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "lagman",
+  "nombre": "Lagman",
+  "estado": "ok",
+  "kb": 77.1,
+  "ancho": 900,
+  "calidad": 79,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kurutob",
+  "nombre": "Qurutob",
+  "estado": "ok",
+  "kb": 79.7,
+  "ancho": 900,
+  "calidad": 72,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "oshi-plov-tajik",
+  "nombre": "Tajik oshi palav",
+  "estado": "ok",
+  "kb": 79.0,
+  "ancho": 900,
+  "calidad": 65,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kabuli-pulao",
+  "nombre": "Kabuli pulao",
+  "estado": "ok",
+  "kb": 79.6,
+  "ancho": 900,
+  "calidad": 86,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "mantu-afghan",
+  "nombre": "Afghan mantu",
+  "estado": "ok",
+  "kb": 78.3,
+  "ancho": 900,
+  "calidad": 77,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "fattoush",
+  "nombre": "Fattoush",
+  "estado": "ok",
+  "kb": 79.8,
+  "ancho": 900,
+  "calidad": 79,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kibbeh-bil-sanieh",
+  "nombre": "Kibbeh bil sanieh",
+  "estado": "error",
+  "error": "repetida de kibbeh-nayyeh",
+  "url": "https://theunitools.com/recipes/kibbeh-bil-sanieh.jpg"
+ },
+ {
+  "slug": "shuwa",
+  "nombre": "Shuwa",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "omani-mishkak",
+  "nombre": "Mishkak",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "ful-sudani",
+  "nombre": "Sudanese ful",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "asida-sudanese",
+  "nombre": "Asida with mulah",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "zanzibar-pilau",
+  "nombre": "Zanzibar pilau",
+  "estado": "ok",
+  "kb": 76.3,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "ndizi-nyama",
+  "nombre": "Ndizi na nyama",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "shorshe-ilish",
+  "nombre": "Shorshe ilish",
+  "estado": "ok",
+  "kb": 78.8,
+  "ancho": 900,
+  "calidad": 73,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "bhuna-khichuri",
+  "nombre": "Bhuna khichuri",
+  "estado": "ok",
+  "kb": 77.7,
+  "ancho": 900,
+  "calidad": 75,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "larb-lao",
+  "nombre": "Larb",
+  "estado": "ok",
+  "kb": 66.3,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "tam-mak-hoong",
+  "nombre": "Tam mak hoong",
+  "estado": "ok",
+  "kb": 78.1,
+  "ancho": 900,
+  "calidad": 80,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "souvla",
+  "nombre": "Souvla",
+  "estado": "ok",
+  "kb": 80.0,
+  "ancho": 900,
+  "calidad": 62,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "halloumi-grilled",
+  "nombre": "Grilled halloumi with watermelon",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "maltese-rabbit-stew",
+  "nombre": "Maltese rabbit stew",
+  "estado": "ok",
+  "kb": 73.2,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pastizzi",
+  "nombre": "Pastizzi",
+  "estado": "ok",
+  "kb": 77.7,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "chivito",
+  "nombre": "Chivito",
+  "estado": "ok",
+  "kb": 66.7,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "milanesa-a-la-napolitana",
+  "nombre": "Milanesa a la napolitana",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "pepian",
+  "nombre": "Pepián",
+  "estado": "ok",
+  "kb": 76.2,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "tamales-guatemaltecos",
+  "nombre": "Guatemalan tamales",
+  "estado": "ok",
+  "kb": 75.7,
+  "ancho": 900,
+  "calidad": 79,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "sancocho-dominicano",
+  "nombre": "Dominican sancocho",
+  "estado": "ok",
+  "kb": 78.4,
+  "ancho": 900,
+  "calidad": 79,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "mangu",
+  "nombre": "Mangú",
+  "estado": "revisar_licencia",
+  "licencia": "(vacía)",
+  "autor": "",
+  "url": "https://theunitools.com/recipes/mangu.jpg"
+ },
+ {
+  "slug": "doubles",
+  "nombre": "Doubles",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "callaloo",
+  "nombre": "Callaloo",
+  "estado": "ok",
+  "kb": 66.9,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "tave-kosi",
+  "nombre": "Tavë kosi",
+  "estado": "ok",
+  "kb": 56.1,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "byrek-me-spinaq",
+  "nombre": "Byrek me spinaq",
+  "estado": "ok",
+  "kb": 76.4,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "placinta",
+  "nombre": "Plăcintă",
+  "estado": "ok",
+  "kb": 78.1,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "zeama",
+  "nombre": "Zeamă",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "judd-mat-gaardebounen",
+  "nombre": "Judd mat Gaardebounen",
+  "estado": "ok",
+  "kb": 78.0,
+  "ancho": 900,
+  "calidad": 81,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "gromperekichelcher",
+  "nombre": "Gromperekichelcher",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "dograma",
+  "nombre": "Dograma",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "ichlekli",
+  "nombre": "Ichlekli",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "kabsa",
+  "nombre": "Kabsa",
+  "estado": "ok",
+  "kb": 79.1,
+  "ancho": 900,
+  "calidad": 83,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "jareesh",
+  "nombre": "Jareesh",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "saltah",
+  "nombre": "Saltah",
+  "estado": "ok",
+  "kb": 35.0,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "bint-al-sahn",
+  "nombre": "Bint al-sahn",
+  "estado": "ok",
+  "kb": 74.4,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "machboos",
+  "nombre": "Machboos",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "luqaimat",
+  "nombre": "Luqaimat",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "murabyan",
+  "nombre": "Murabyan",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "harees",
+  "nombre": "Harees",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "ndole",
+  "nombre": "Ndolé",
+  "estado": "ok",
+  "kb": 79.8,
+  "ancho": 900,
+  "calidad": 86,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "poulet-dg",
+  "nombre": "Poulet DG",
+  "estado": "ok",
+  "kb": 77.7,
+  "ancho": 900,
+  "calidad": 79,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "attieke-poisson",
+  "nombre": "Attiéké with fish",
+  "estado": "ok",
+  "kb": 77.0,
+  "ancho": 900,
+  "calidad": 76,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kedjenou",
+  "nombre": "Kedjenou",
+  "estado": "ok",
+  "kb": 79.1,
+  "ancho": 900,
+  "calidad": 82,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "matapa",
+  "nombre": "Matapa",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "frango-piri-piri",
+  "nombre": "Piri-piri chicken",
+  "estado": "ok",
+  "kb": 79.1,
+  "ancho": 900,
+  "calidad": 66,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "romazava",
+  "nombre": "Romazava",
+  "estado": "ok",
+  "kb": 77.8,
+  "ancho": 900,
+  "calidad": 76,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "ravitoto",
+  "nombre": "Ravitoto",
+  "estado": "ok",
+  "kb": 78.4,
+  "ancho": 900,
+  "calidad": 86,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "baleadas",
+  "nombre": "Baleadas",
+  "estado": "ok",
+  "kb": 61.0,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "sopa-de-caracol",
+  "nombre": "Conch soup",
+  "estado": "ok",
+  "kb": 79.2,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "gallo-pinto-nicaraguense",
+  "nombre": "Nicaraguan gallo pinto",
+  "estado": "ok",
+  "kb": 78.8,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "nacatamal",
+  "nombre": "Nacatamal",
+  "estado": "ok",
+  "kb": 79.4,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "sancocho-panameno",
+  "nombre": "Panamanian sancocho",
+  "estado": "error",
+  "error": "repetida de sancocho-dominicano",
+  "url": "https://theunitools.com/recipes/sancocho-panameno.jpg"
+ },
+ {
+  "slug": "ropa-vieja-panamena",
+  "nombre": "Panamanian ropa vieja",
+  "estado": "ok",
+  "kb": 78.0,
+  "ancho": 900,
+  "calidad": 78,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "sopa-paraguaya",
+  "nombre": "Sopa paraguaya",
+  "estado": "ok",
+  "kb": 78.4,
+  "ancho": 900,
+  "calidad": 82,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "chipa",
+  "nombre": "Chipa",
+  "estado": "ok",
+  "kb": 48.7,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "flia",
+  "nombre": "Flia",
+  "estado": "ok",
+  "kb": 79.8,
+  "ancho": 900,
+  "calidad": 71,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "tave-elbasani",
+  "nombre": "Tavë Elbasani",
+  "estado": "ok",
+  "kb": 77.3,
+  "ancho": 900,
+  "calidad": 83,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "njeguski-steak",
+  "nombre": "Njeguški steak",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "kacamak",
+  "nombre": "Kačamak",
+  "estado": "ok",
+  "kb": 61.7,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "ema-datshi",
+  "nombre": "Ema datshi",
+  "estado": "ok",
+  "kb": 49.2,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "jasha-maroo",
+  "nombre": "Jasha maroo",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "mas-huni",
+  "nombre": "Mas huni",
+  "estado": "ok",
+  "kb": 75.6,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "garudhiya",
+  "nombre": "Garudhiya",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "matoke",
+  "nombre": "Matoke",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "rolex-uganda",
+  "nombre": "Rolex",
+  "estado": "ok",
+  "kb": 67.8,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "sadza-ne-nyama",
+  "nombre": "Sadza ne nyama",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "muriwo-unedovi",
+  "nombre": "Muriwo unedovi",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "poulet-moambe",
+  "nombre": "Poulet moambé",
+  "estado": "ok",
+  "kb": 53.3,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "liboke-de-poisson",
+  "nombre": "Liboke de poisson",
+  "estado": "ok",
+  "kb": 69.6,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "tigadegena",
+  "nombre": "Tigadegena",
+  "estado": "ok",
+  "kb": 64.6,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "capitaine-braise",
+  "nombre": "Grilled capitaine",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "osso-buco-alla-milanese",
+  "nombre": "Osso buco alla milanese",
+  "estado": "ok",
+  "kb": 79.2,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "melanzane-alla-parmigiana",
+  "nombre": "Melanzane alla parmigiana",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "hong-shao-rou",
+  "nombre": "Hong shao rou",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "qingzheng-yu",
+  "nombre": "Cantonese steamed fish",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "rogan-josh",
+  "nombre": "Rogan josh",
+  "estado": "ok",
+  "kb": 79.4,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "masala-dosa",
+  "nombre": "Masala dosa",
+  "estado": "ok",
+  "kb": 76.7,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "bouillabaisse",
+  "nombre": "Bouillabaisse",
+  "estado": "ok",
+  "kb": 70.4,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "tarte-tatin",
+  "nombre": "Tarte Tatin",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "nikujaga",
+  "nombre": "Nikujaga",
+  "estado": "ok",
+  "kb": 78.6,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "chawanmushi",
+  "nombre": "Chawanmushi",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "mole-poblano",
+  "nombre": "Mole poblano",
+  "estado": "ok",
+  "kb": 70.8,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "cochinita-pibil",
+  "nombre": "Cochinita pibil",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "iskender-kebab",
+  "nombre": "İskender kebab",
+  "estado": "ok",
+  "kb": 79.9,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "manti-turkish",
+  "nombre": "Turkish mantı",
+  "estado": "ok",
+  "kb": 77.7,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "fabada-asturiana",
+  "nombre": "Fabada asturiana",
+  "estado": "ok",
+  "kb": 76.6,
+  "ancho": 900,
+  "calidad": 83,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pulpo-a-feira",
+  "nombre": "Pulpo a feira",
+  "estado": "ok",
+  "kb": 75.9,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "khao-soi",
+  "nombre": "Khao soi",
+  "estado": "ok",
+  "kb": 79.5,
+  "ancho": 900,
+  "calidad": 86,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "massaman-curry",
+  "nombre": "Massaman curry",
+  "estado": "ok",
+  "kb": 59.5,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "gemista",
+  "nombre": "Gemista",
+  "estado": "ok",
+  "kb": 77.6,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "avgolemono",
+  "nombre": "Avgolemono",
+  "estado": "ok",
+  "kb": 53.4,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pelmeni",
+  "nombre": "Pelmeni",
+  "estado": "ok",
+  "kb": 65.9,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "beef-stroganoff",
+  "nombre": "Beef Stroganoff",
+  "estado": "ok",
+  "kb": 74.6,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "schweinshaxe",
+  "nombre": "Schweinshaxe",
+  "estado": "ok",
+  "kb": 78.9,
+  "ancho": 900,
+  "calidad": 79,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "schwarzwaelder-kirschtorte",
+  "nombre": "Black Forest gateau",
+  "estado": "ok",
+  "kb": 78.7,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pulled-pork",
+  "nombre": "Pulled pork",
+  "estado": "ok",
+  "kb": 78.6,
+  "ancho": 900,
+  "calidad": 78,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "key-lime-pie",
+  "nombre": "Key lime pie",
+  "estado": "ok",
+  "kb": 65.0,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "bun-cha",
+  "nombre": "Bún chả",
+  "estado": "ok",
+  "kb": 70.6,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "goi-cuon",
+  "nombre": "Gỏi cuốn",
+  "estado": "ok",
+  "kb": 51.9,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "galbijjim",
+  "nombre": "Galbijjim",
+  "estado": "ok",
+  "kb": 75.3,
+  "ancho": 900,
+  "calidad": 81,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "samgyetang",
+  "nombre": "Samgyetang",
+  "estado": "ok",
+  "kb": 77.3,
+  "ancho": 900,
+  "calidad": 83,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "roast-beef-yorkshire",
+  "nombre": "Roast beef with Yorkshire pudding",
+  "estado": "ok",
+  "kb": 79.0,
+  "ancho": 900,
+  "calidad": 80,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "sticky-toffee-pudding",
+  "nombre": "Sticky toffee pudding",
+  "estado": "ok",
+  "kb": 51.9,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "bigos",
+  "nombre": "Bigos",
+  "estado": "ok",
+  "kb": 78.6,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "sernik",
+  "nombre": "Sernik",
+  "estado": "ok",
+  "kb": 50.6,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "moqueca-baiana",
+  "nombre": "Moqueca baiana",
+  "estado": "ok",
+  "kb": 78.9,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "coxinha",
+  "nombre": "Coxinha",
+  "estado": "ok",
+  "kb": 55.9,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "aji-de-gallina",
+  "nombre": "Ají de gallina",
+  "estado": "ok",
+  "kb": 63.2,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "causa-limena",
+  "nombre": "Causa limeña",
+  "estado": "ok",
+  "kb": 29.6,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": true
+ },
+ {
+  "slug": "fesenjan",
+  "nombre": "Fesenjan",
+  "estado": "ok",
+  "kb": 77.5,
+  "ancho": 900,
+  "calidad": 86,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "joojeh-kabab",
+  "nombre": "Joojeh kabab",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "caldo-verde",
+  "nombre": "Caldo verde",
+  "estado": "ok",
+  "kb": 57.8,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "sardinhas-assadas",
+  "nombre": "Sardinhas assadas",
+  "estado": "ok",
+  "kb": 79.7,
+  "ancho": 900,
+  "calidad": 73,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "sate-ayam",
+  "nombre": "Sate ayam",
+  "estado": "ok",
+  "kb": 77.6,
+  "ancho": 900,
+  "calidad": 83,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "soto-ayam",
+  "nombre": "Soto ayam",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "salo-po-ukrainski",
+  "nombre": "Home-cured salo",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "kyivskyi-tort",
+  "nombre": "Kyiv cake",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "chakhokhbili",
+  "nombre": "Chakhokhbili",
+  "estado": "ok",
+  "kb": 77.8,
+  "ancho": 900,
+  "calidad": 76,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "satsivi",
+  "nombre": "Satsivi",
+  "estado": "ok",
+  "kb": 65.1,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "sabich",
+  "nombre": "Sabich",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "malabi",
+  "nombre": "Malabi",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "fattet-hummus",
+  "nombre": "Fattet hummus",
+  "estado": "ok",
+  "kb": 79.0,
+  "ancho": 900,
+  "calidad": 61,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "sfiha",
+  "nombre": "Sfiha",
+  "estado": "ok",
+  "kb": 78.7,
+  "ancho": 900,
+  "calidad": 78,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pastilla",
+  "nombre": "Pastilla",
+  "estado": "ok",
+  "kb": 79.8,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "chebakia",
+  "nombre": "Chebakia",
+  "estado": "ok",
+  "kb": 76.5,
+  "ancho": 900,
+  "calidad": 86,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "molokhia",
+  "nombre": "Molokhia",
+  "estado": "ok",
+  "kb": 79.4,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kunafa",
+  "nombre": "Kunafa",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "asado-argentino",
+  "nombre": "Asado",
+  "estado": "revisar_licencia",
+  "licencia": "Attribution",
+  "autor": "",
+  "url": "https://theunitools.com/recipes/asado-argentino.jpg"
+ },
+ {
+  "slug": "alfajores",
+  "nombre": "Alfajores",
+  "estado": "ok",
+  "kb": 79.7,
+  "ancho": 900,
+  "calidad": 34,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "tafelspitz",
+  "nombre": "Tafelspitz",
+  "estado": "ok",
+  "kb": 78.6,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "sachertorte",
+  "nombre": "Sachertorte",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "halaszle",
+  "nombre": "Halászlé",
+  "estado": "ok",
+  "kb": 79.3,
+  "ancho": 900,
+  "calidad": 86,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "dobos-torta",
+  "nombre": "Dobos torte",
+  "estado": "ok",
+  "kb": 76.1,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "vepro-knedlo-zelo",
+  "nombre": "Pork with dumplings and cabbage",
+  "estado": "ok",
+  "kb": 76.6,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kulajda",
+  "nombre": "Kulajda",
+  "estado": "ok",
+  "kb": 36.9,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "toast-skagen",
+  "nombre": "Toast Skagen",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "appelkaka",
+  "nombre": "Swedish apple cake",
+  "estado": "ok",
+  "kb": 39.3,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "stegt-flaesk",
+  "nombre": "Stegt flæsk",
+  "estado": "ok",
+  "kb": 73.2,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "risalamande",
+  "nombre": "Risalamande",
+  "estado": "ok",
+  "kb": 76.6,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "erwtensoep",
+  "nombre": "Erwtensoep",
+  "estado": "ok",
+  "kb": 62.9,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "bitterballen",
+  "nombre": "Bitterballen",
+  "estado": "ok",
+  "kb": 75.6,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "colcannon",
+  "nombre": "Colcannon",
+  "estado": "ok",
+  "kb": 78.8,
+  "ancho": 900,
+  "calidad": 79,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "guinness-beef-stew",
+  "nombre": "Beef and stout stew",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "shurpa",
+  "nombre": "Shurpa",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "chuchvara",
+  "nombre": "Chuchvara",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "armenian-tolma",
+  "nombre": "Pasuts tolma",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "gata",
+  "nombre": "Gata",
+  "estado": "ok",
+  "kb": 79.6,
+  "ancho": 900,
+  "calidad": 58,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "nasi-lemak",
+  "nombre": "Nasi lemak",
+  "estado": "ok",
+  "kb": 77.1,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "char-kway-teow",
+  "nombre": "Char kway teow",
+  "estado": "ok",
+  "kb": 79.5,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kare-kare",
+  "nombre": "Kare-kare",
+  "estado": "ok",
+  "kb": 79.5,
+  "ancho": 900,
+  "calidad": 65,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "leche-flan",
+  "nombre": "Leche flan",
+  "estado": "ok",
+  "kb": 79.8,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "injera",
+  "nombre": "Injera",
+  "estado": "ok",
+  "kb": 79.1,
+  "ancho": 900,
+  "calidad": 36,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kitfo",
+  "nombre": "Kitfo",
+  "estado": "ok",
+  "kb": 79.1,
+  "ancho": 900,
+  "calidad": 82,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "egusi-soup",
+  "nombre": "Egusi soup",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "puff-puff",
+  "nombre": "Puff puff",
+  "estado": "ok",
+  "kb": 76.4,
+  "ancho": 900,
+  "calidad": 82,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "arroz-con-pollo-cubano",
+  "nombre": "Arroz con pollo",
+  "estado": "ok",
+  "kb": 77.6,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "tostones",
+  "nombre": "Tostones",
+  "estado": "ok",
+  "kb": 78.0,
+  "ancho": 900,
+  "calidad": 75,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "jamaican-patty",
+  "nombre": "Jamaican patties",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "rice-and-peas",
+  "nombre": "Rice and peas",
+  "estado": "ok",
+  "kb": 79.3,
+  "ancho": 900,
+  "calidad": 38,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "ruisleipa",
+  "nombre": "Ruisleipä",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "poronkaristys",
+  "nombre": "Poronkäristys",
+  "estado": "ok",
+  "kb": 77.4,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kjottkaker",
+  "nombre": "Kjøttkaker",
+  "estado": "ok",
+  "kb": 74.4,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "skolebrod",
+  "nombre": "Skolebrød",
+  "estado": "ok",
+  "kb": 74.8,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "waterzooi",
+  "nombre": "Waterzooi",
+  "estado": "ok",
+  "kb": 78.9,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "belgian-waffles",
+  "nombre": "Liège waffles",
+  "estado": "ok",
+  "kb": 78.8,
+  "ancho": 900,
+  "calidad": 80,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "zuercher-geschnetzeltes",
+  "nombre": "Zürcher Geschnetzeltes",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "birchermuesli",
+  "nombre": "Bircher muesli",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "peka",
+  "nombre": "Peka",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "fritule",
+  "nombre": "Fritule",
+  "estado": "ok",
+  "kb": 76.7,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "sarma-serbian",
+  "nombre": "Sarma",
+  "estado": "ok",
+  "kb": 73.7,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "gibanica",
+  "nombre": "Gibanica",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "ciorba-de-burta",
+  "nombre": "Ciorbă de burtă",
+  "estado": "ok",
+  "kb": 78.2,
+  "ancho": 900,
+  "calidad": 79,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "papanasi",
+  "nombre": "Papanași",
+  "estado": "revisar_licencia",
+  "licencia": "(vacía)",
+  "autor": "",
+  "url": "https://theunitools.com/recipes/papanasi.jpg"
+ },
+ {
+  "slug": "tarator",
+  "nombre": "Tarator",
+  "estado": "ok",
+  "kb": 76.9,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kavarma",
+  "nombre": "Kavarma",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "hoppers",
+  "nombre": "Hoppers",
+  "estado": "ok",
+  "kb": 77.6,
+  "ancho": 900,
+  "calidad": 76,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "sri-lankan-fish-curry",
+  "nombre": "Sri Lankan fish curry",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "sel-roti",
+  "nombre": "Sel roti",
+  "estado": "ok",
+  "kb": 76.9,
+  "ancho": 900,
+  "calidad": 77,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "gundruk-soup",
+  "nombre": "Gundruk soup",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "haleem",
+  "nombre": "Haleem",
+  "estado": "ok",
+  "kb": 76.2,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "seekh-kebab",
+  "nombre": "Seekh kebab",
+  "estado": "ok",
+  "kb": 65.6,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "chapati-kenyan",
+  "nombre": "Kenyan chapati",
+  "estado": "ok",
+  "kb": 58.5,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "mandazi",
+  "nombre": "Mandazi",
+  "estado": "ok",
+  "kb": 74.4,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "bunny-chow",
+  "nombre": "Bunny chow",
+  "estado": "ok",
+  "kb": 76.3,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "melktert",
+  "nombre": "Melktert",
+  "estado": "ok",
+  "kb": 75.3,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "bandeja-paisa",
+  "nombre": "Bandeja paisa",
+  "estado": "ok",
+  "kb": 79.5,
+  "ancho": 900,
+  "calidad": 64,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "sancocho-colombiano",
+  "nombre": "Colombian sancocho",
+  "estado": "error",
+  "error": "repetida de sancocho-dominicano",
+  "url": "https://theunitools.com/recipes/sancocho-colombiano.jpg"
+ },
+ {
+  "slug": "curanto-en-olla",
+  "nombre": "Curanto en olla",
+  "estado": "ok",
+  "kb": 61.1,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "completo-italiano",
+  "nombre": "Completo",
+  "estado": "ok",
+  "kb": 38.3,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kuyrdak",
+  "nombre": "Kuyrdak",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "shelpek",
+  "nombre": "Shelpek",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "dolma-azerbaijani",
+  "nombre": "Azerbaijani dolma",
+  "estado": "error",
+  "error": "repetida de dolma-iraqi",
+  "url": "https://theunitools.com/recipes/dolma-azerbaijani.jpg"
+ },
+ {
+  "slug": "pakhlava-baku",
+  "nombre": "Baku pakhlava",
+  "estado": "ok",
+  "kb": 78.9,
+  "ancho": 900,
+  "calidad": 40,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "iraqi-biryani",
+  "nombre": "Iraqi biryani",
+  "estado": "ok",
+  "kb": 78.7,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kleicha",
+  "nombre": "Kleicha",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "shakshuka-tunisian",
+  "nombre": "Tunisian chakchouka",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "ojja-merguez",
+  "nombre": "Ojja with merguez",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "muhammara",
+  "nombre": "Muhammara",
+  "estado": "ok",
+  "kb": 75.6,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "shish-barak",
+  "nombre": "Shish barak",
+  "estado": "ok",
+  "kb": 76.2,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "anzac-biscuits",
+  "nombre": "Anzac biscuits",
+  "estado": "ok",
+  "kb": 73.7,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "barramundi-on-the-barbie",
+  "nombre": "Grilled barramundi",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "afghan-biscuits",
+  "nombre": "Afghan biscuits",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "whitebait-fritters",
+  "nombre": "Whitebait fritters",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "butter-tarts",
+  "nombre": "Butter tarts",
+  "estado": "ok",
+  "kb": 77.8,
+  "ancho": 900,
+  "calidad": 79,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "montreal-bagels",
+  "nombre": "Montreal bagels",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "skyr-with-berries",
+  "nombre": "Skyr with berries",
+  "estado": "ok",
+  "kb": 21.1,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": true
+ },
+ {
+  "slug": "rugbraud",
+  "nombre": "Icelandic rye bread",
+  "estado": "ok",
+  "kb": 79.5,
+  "ancho": 900,
+  "calidad": 83,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "laksa-singapore",
+  "nombre": "Katong laksa",
+  "estado": "ok",
+  "kb": 77.1,
+  "ancho": 900,
+  "calidad": 75,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kaya-toast",
+  "nombre": "Kaya toast",
+  "estado": "ok",
+  "kb": 78.2,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "gua-bao",
+  "nombre": "Gua bao",
+  "estado": "ok",
+  "kb": 48.8,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pineapple-cake",
+  "nombre": "Pineapple cake",
+  "estado": "ok",
+  "kb": 46.5,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "shan-noodles",
+  "nombre": "Shan noodles",
+  "estado": "ok",
+  "kb": 77.6,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "ohn-no-khao-swe",
+  "nombre": "Ohn no khao swe",
+  "estado": "ok",
+  "kb": 78.1,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "num-banh-chok",
+  "nombre": "Num banh chok",
+  "estado": "ok",
+  "kb": 76.2,
+  "ancho": 900,
+  "calidad": 83,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "samlor-korko",
+  "nombre": "Samlor korko",
+  "estado": "ok",
+  "kb": 78.0,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "torta-frita",
+  "nombre": "Torta frita",
+  "estado": "ok",
+  "kb": 79.5,
+  "ancho": 900,
+  "calidad": 83,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "buseca",
+  "nombre": "Buseca",
+  "estado": "ok",
+  "kb": 79.3,
+  "ancho": 900,
+  "calidad": 82,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kak-ik",
+  "nombre": "Kak'ik",
+  "estado": "ok",
+  "kb": 77.5,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "rellenitos",
+  "nombre": "Rellenitos",
+  "estado": "ok",
+  "kb": 77.4,
+  "ancho": 900,
+  "calidad": 82,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pollo-guisado-dominicano",
+  "nombre": "Pollo guisado",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "habichuelas-con-dulce",
+  "nombre": "Sweet cream of beans",
+  "estado": "ok",
+  "kb": 78.2,
+  "ancho": 900,
+  "calidad": 76,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "trinidad-roti",
+  "nombre": "Trinidad roti",
+  "estado": "ok",
+  "kb": 77.4,
+  "ancho": 900,
+  "calidad": 86,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pelau",
+  "nombre": "Pelau",
+  "estado": "ok",
+  "kb": 77.5,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "hallaca",
+  "nombre": "Hallaca",
+  "estado": "ok",
+  "kb": 77.1,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "asado-negro",
+  "nombre": "Asado negro",
+  "estado": "ok",
+  "kb": 76.9,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pique-macho",
+  "nombre": "Pique macho",
+  "estado": "ok",
+  "kb": 75.4,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "api-morado",
+  "nombre": "Api morado",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "ceviche-ecuatoriano",
+  "nombre": "Ecuadorian ceviche",
+  "estado": "ok",
+  "kb": 76.0,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "fanesca",
+  "nombre": "Fanesca",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "carimanola",
+  "nombre": "Carimañola",
+  "estado": "ok",
+  "kb": 72.3,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "arroz-con-coco",
+  "nombre": "Coconut rice",
+  "estado": "ok",
+  "kb": 77.4,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kugelis",
+  "nombre": "Kugelis",
+  "estado": "ok",
+  "kb": 78.6,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "sakotis",
+  "nombre": "Šakotis",
+  "estado": "ok",
+  "kb": 77.6,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "sklandrausis",
+  "nombre": "Sklandrausis",
+  "estado": "ok",
+  "kb": 78.1,
+  "ancho": 900,
+  "calidad": 79,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "skabu-putra",
+  "nombre": "Skābputra",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "verivorst",
+  "nombre": "Verivorst",
+  "estado": "ok",
+  "kb": 79.0,
+  "ancho": 900,
+  "calidad": 75,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kohuke",
+  "nombre": "Kohuke",
+  "estado": "ok",
+  "kb": 41.2,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kolduny",
+  "nombre": "Kalduny",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "kholodnik",
+  "nombre": "Kholodnik",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "zemiakove-placky",
+  "nombre": "Zemiakové placky",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "sladke-buchty",
+  "nombre": "Buchty",
+  "estado": "ok",
+  "kb": 79.6,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "struklji",
+  "nombre": "Štruklji",
+  "estado": "ok",
+  "kb": 57.8,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kranjska-klobasa",
+  "nombre": "Carniolan sausage",
+  "estado": "ok",
+  "kb": 78.1,
+  "ancho": 900,
+  "calidad": 86,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "begova-corba",
+  "nombre": "Begova čorba",
+  "estado": "ok",
+  "kb": 75.1,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "tufahije",
+  "nombre": "Tufahije",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "ohridska-pastrmka",
+  "nombre": "Ohrid trout",
+  "estado": "ok",
+  "kb": 79.9,
+  "ancho": 900,
+  "calidad": 57,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "pastrmajlija",
+  "nombre": "Pastrmajlija",
+  "estado": "ok",
+  "kb": 77.4,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "olla-de-carne",
+  "nombre": "Olla de carne",
+  "estado": "ok",
+  "kb": 77.5,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "chorreadas",
+  "nombre": "Chorreadas",
+  "estado": "ok",
+  "kb": 73.4,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "montucas",
+  "nombre": "Montucas",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "pastelitos-hondurenos",
+  "nombre": "Pastelitos",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "vigoron",
+  "nombre": "Vigorón",
+  "estado": "ok",
+  "kb": 61.8,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "indio-viejo",
+  "nombre": "Indio viejo",
+  "estado": "ok",
+  "kb": 77.9,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "vori-vori",
+  "nombre": "Vori vori",
+  "estado": "ok",
+  "kb": 53.6,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "mbeju",
+  "nombre": "Mbejú",
+  "estado": "ok",
+  "kb": 67.9,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "musakhan",
+  "nombre": "Musakhan",
+  "estado": "ok",
+  "kb": 79.7,
+  "ancho": 900,
+  "calidad": 73,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "galayet-bandora",
+  "nombre": "Galayet bandora",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "omani-halwa",
+  "nombre": "Omani halwa",
+  "estado": "ok",
+  "kb": 79.2,
+  "ancho": 900,
+  "calidad": 63,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "maqdeed",
+  "nombre": "Maqdeed",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "zurbian",
+  "nombre": "Zurbian",
+  "estado": "ok",
+  "kb": 79.0,
+  "ancho": 900,
+  "calidad": 35,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "fahsa",
+  "nombre": "Fahsa",
+  "estado": "ok",
+  "kb": 77.3,
+  "ancho": 900,
+  "calidad": 80,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kuwaiti-jireesh",
+  "nombre": "Kuwaiti gereesh",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "kuwaiti-darabeel",
+  "nombre": "Darabeel",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "rechta",
+  "nombre": "Rechta",
+  "estado": "ok",
+  "kb": 79.8,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "makroud",
+  "nombre": "Makroud",
+  "estado": "ok",
+  "kb": 76.6,
+  "ancho": 900,
+  "calidad": 82,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "gurasa",
+  "nombre": "Gurasa",
+  "estado": "ok",
+  "kb": 79.3,
+  "ancho": 900,
+  "calidad": 69,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "salata-aswad",
+  "nombre": "Salata aswad",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "mchuzi-wa-samaki",
+  "nombre": "Mchuzi wa samaki",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "vitumbua",
+  "nombre": "Vitumbua",
+  "estado": "ok",
+  "kb": 77.3,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "eru",
+  "nombre": "Eru",
+  "estado": "ok",
+  "kb": 79.0,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "koki-corn",
+  "nombre": "Koki",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "kleftiko",
+  "nombre": "Kleftiko",
+  "estado": "ok",
+  "kb": 79.4,
+  "ancho": 900,
+  "calidad": 80,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "koupepia",
+  "nombre": "Koupepia",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "lampuki-pie",
+  "nombre": "Lampuki pie",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "imqaret",
+  "nombre": "Imqaret",
+  "estado": "ok",
+  "kb": 75.3,
+  "ancho": 900,
+  "calidad": 83,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "fergese",
+  "nombre": "Fërgesë",
+  "estado": "ok",
+  "kb": 77.1,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "ballokume",
+  "nombre": "Ballokume",
+  "estado": "ok",
+  "kb": 80.0,
+  "ancho": 900,
+  "calidad": 61,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "sarmale-moldovenesti",
+  "nombre": "Moldovan sarmale",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "mucenici",
+  "nombre": "Mucenici",
+  "estado": "ok",
+  "kb": 75.6,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "kuurdak",
+  "nombre": "Kuurdak",
+  "estado": "ok",
+  "kb": 78.6,
+  "ancho": 900,
+  "calidad": 69,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "boorsok",
+  "nombre": "Boorsok",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "tushbera",
+  "nombre": "Tushbera",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "chakka",
+  "nombre": "Chakka",
+  "estado": "ok",
+  "kb": 77.0,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "khuushuur",
+  "nombre": "Khuushuur",
+  "estado": "ok",
+  "kb": 63.4,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "suutei-tsai",
+  "nombre": "Suutei tsai",
+  "estado": "ok",
+  "kb": 75.7,
+  "ancho": 900,
+  "calidad": 82,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ },
+ {
+  "slug": "ashak",
+  "nombre": "Ashak",
+  "estado": "sin_foto_origen"
+ },
+ {
+  "slug": "bolani",
+  "nombre": "Bolani",
+  "estado": "ok",
+  "kb": 78.6,
+  "ancho": 900,
+  "calidad": 83,
+  "original": "1200x800",
+  "fuera_de_rango": false
+ }
+]
