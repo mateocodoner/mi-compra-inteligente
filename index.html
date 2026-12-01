@@ -1490,6 +1490,16 @@ const RECETAS = [
    pasos:['Sofríe la cebolla y la zanahoria picadas con el pimentón.','Añade la patata cascada y agua hasta cubrir; cuece 20 minutos.','Incorpora los guisantes y cuece 5 minutos más.']},
   {id:'pure-patata-zanahoria', img:'pure-verduras', nombre:'Puré de patata y zanahoria', momentos:['cena'], min:25, ing:[['patata',200],['zanahoria',100],['aceite',8]],
    pasos:['Cuece la patata y la zanahoria troceadas en agua con sal 20 minutos.','Tritura con un poco del agua de cocción y el aceite hasta que quede fino.']},
+  {id:'judias-patata', img:'judias-jamon', nombre:'Judías verdes con patata', momentos:['comida','cena'], min:25, ing:[['judias',150],['patata',120],['ajo',0.03],['aceite',10]],
+   pasos:['Cuece las judías y la patata troceada en agua con sal 15 minutos.','Dora el ajo laminado en el aceite.','Escurre la verdura y riégala con el ajo y el aceite.']},
+  {id:'lombarda-patata', img:'menestra', nombre:'Lombarda rehogada con patata', momentos:['cena','comida'], min:30, ing:[['lombarda',0.2],['patata',120],['ajo',0.03],['vinagre',0.01],['aceite',10]],
+   pasos:['Cuece la lombarda en tiras y la patata en dados 20 minutos con un chorrito de vinagre.','Escúrrelas bien.','Rehógalas con el ajo laminado y el aceite 5 minutos.']},
+  {id:'coliflor-ajillo', img:'coliflor-gratinada', nombre:'Coliflor al ajillo con patata', momentos:['cena','comida'], min:25, ing:[['coliflor',0.25],['patata',100],['ajo',0.05],['pimenton',2],['aceite',12]],
+   pasos:['Cuece la coliflor en ramilletes y la patata en dados 12 minutos.','Dora el ajo laminado en el aceite y, fuera del fuego, añade el pimentón.','Saltea la verdura escurrida con el ajo un par de minutos.']},
+  {id:'patatas-pobre', img:'patatas-bravas', nombre:'Patatas a lo pobre', momentos:['comida','cena'], min:30, ing:[['patata',220],['cebolla',50],['pimiento',0.2],['aceite',15]],
+   pasos:['Corta la patata en láminas, la cebolla en juliana y el pimiento en tiras.','Pocha todo a fuego medio-bajo con el aceite y sal, tapado, 20 minutos.','Destapa y sube el fuego al final para que se doren un poco.']},
+  {id:'tortilla-francesa-tomate', img:'tortilla-francesa-jamon', nombre:'Tortilla francesa con tomate', momentos:['cena'], min:10, ing:[['huevos',2],['tomatetri',60],['aceite',8]],
+   pasos:['Calienta el tomate con una pizca de sal y de azúcar.','Bate los huevos y cuaja la tortilla en una sartén con el aceite.','Sírvela con el tomate.']},
   {id:'arroz-tomate-huevo', img:'arroz-cubana', nombre:'Arroz con tomate y huevo', momentos:['comida','cena'], min:25, ing:[['arroz',80],['tomatetri',100],['huevos',1],['aceite',10]],
    pasos:['Cuece el arroz 16 minutos en agua con sal y escúrrelo.','Calienta el tomate con una pizca de sal y azúcar.','Sirve el arroz con el tomate y un huevo frito.']},
 ];
@@ -1802,7 +1812,7 @@ function sugerenciasCalc(){
     if(esDiaReciclaje(i)||!enCompra(i)) return;
     const ops=[];
     for(const r of RECETAS){
-      if(r.aprov||r.premium||r.id===d[m]||!r.momentos.includes(m)||!compatible(r)||vecesEnMenu(r.id)>=1) continue;
+      if(r.aprov||r.premium||r.id===d[m]||!r.momentos.includes(m)||!compatible(r)||vecesEnMenu(r.id)>=1||!encaja(i,m,r.id)) continue;
       const delta=r2(calcularCesta(menuCon(i,m,r.id)).total-base);
       if(delta<-0.01) ops.push({dia:i,momento:m,de:d[m],a:r.id,delta});
     }
@@ -1824,7 +1834,7 @@ function mejorasCalc(){
     if(!r.premium||!compatible(r)||vecesEnMenu(r.id)>=1) continue;
     let best=null;
     state.menu.forEach((d,i)=>MOMENTOS.forEach(m=>{
-      if(esDiaReciclaje(i)||!enCompra(i)||!r.momentos.includes(m)||REC[d[m]]?.premium) return;
+      if(esDiaReciclaje(i)||!enCompra(i)||!r.momentos.includes(m)||REC[d[m]]?.premium||!encaja(i,m,r.id)) return;
       const delta=r2(calcularCesta(menuCon(i,m,r.id)).total-base);
       if(!best||delta<best.delta) best={dia:i,momento:m,de:d[m],a:r.id,delta};
     }));
@@ -1864,9 +1874,9 @@ function aprovechar(){
   const m='comida', fuera=rid=>vecesEnMenu(rid)-(state.menu[d][m]===rid?1:0);
   let best=null;
   const antes=new Set(state.anteriores||[]);
-  for(const evitar of [true,false]){
+  for(const [evitar,variar] of [[true,true],[false,true],[false,false]]){
     for(const r of RECETAS){
-      if(r.premium||r.aprov||!r.momentos.includes(m)||!compatible(r)||fuera(r.id)>0||(evitar&&antes.has(r.id))) continue;
+      if(r.premium||r.aprov||!r.momentos.includes(m)||!compatible(r)||fuera(r.id)>0||(evitar&&antes.has(r.id))||(variar&&!encaja(d,m,r.id))) continue;
       const sc=puntuacion(calcularCesta(menuCon(d,m,r.id)));
       if(!best||sc<best.sc-1e-6) best={r,sc};
     }
@@ -1880,9 +1890,9 @@ function rellenarHuecos(){
   state.menu.forEach((d,i)=>MOMENTOS.forEach(m=>{
     if(d[m]||!enCompra(i)) return;
     let best=null; const antes=new Set(state.anteriores||[]);
-    for(const evitar of [true,false]){
+    for(const [evitar,variar] of [[true,true],[false,true],[false,false]]){
       for(const r of RECETAS){
-        if(r.premium||r.aprov||!r.momentos.includes(m)||!compatible(r)||vecesEnMenu(r.id)>=1||(evitar&&antes.has(r.id))) continue;
+        if(r.premium||r.aprov||!r.momentos.includes(m)||!compatible(r)||vecesEnMenu(r.id)>=1||(evitar&&antes.has(r.id))||(variar&&!encaja(i,m,r.id))) continue;
         const sc=puntuacion(calcularCesta(menuCon(i,m,r.id)));
         if(!best||sc<best.sc) best={r,sc};
       }
@@ -1898,6 +1908,55 @@ function ingredientesAprovechados(dia,momento){
   const otros=new Set();
   state.menu.forEach((dd,i)=>MOMENTOS.forEach(m=>{ if(i===dia&&m===momento) return; const x=REC[dd[m]]; if(x) x.ing.forEach(([pid])=>otros.add(pid)); }));
   return r.ing.map(([pid])=>pid).filter(pid=>otros.has(pid));
+}
+
+/* ---------- Variedad en la semana ----------
+   Ningún plato se repite en la misma compra. Además:
+   - comida y cena del mismo día no comparten estilo (dos arroces, dos pastas…) ni proteína (pescado y pescado);
+   - dos comidas seguidas (la cena y la comida del día siguiente) tampoco son del mismo estilo;
+   - cada estilo sale como mucho ~3 veces a la semana y cada proteína ~5 (menos si la compra es de pocos días). */
+const PROT_GRUPO = {pechuga:'ave', muslos:'ave', pavo:'ave', alitas:'ave', pollo:'ave', magret:'ave', pavofiambre:'ave',
+  ternera:'vacuno', entrecot:'vacuno', picadavacuno:'vacuno', solomillovacuno:'vacuno', hamburguesas:'vacuno', picada:'vacuno', cordero:'cordero', paletilla:'cordero'};
+function estiloDe(r){
+  if(r._e!==undefined) return r._e;
+  const n=sinAcentos(r.nombre);
+  const e = /sopa|crema|pure|gazpacho|salmorejo|vichyssoise|porrusalda|minestrone/.test(n) ? 'sopa'
+    : /arroz|paella|risotto/.test(n) ? 'arroz'
+    : /espagueti|macarr|pasta|lasa|fideu|fideo|tortellini|tallarin|canelon|noquis|raviolis|carbonara/.test(n) ? 'pasta'
+    : /lenteja|garbanzo|alubia|cocido|fabada|potaje|chili/.test(n) ? 'legumbre'
+    : /ensalad|poke|bowl/.test(n) ? 'ensalada'
+    : /pizza|tosta|bocadillo|sandwich|hamburguesa|wrap|fajita|burrito|taco|quesadilla|kebab|crepe|empanada|nachos|tabla/.test(n) ? 'pan'
+    : /tortilla|revuelto|huevo|shakshuka/.test(n) ? 'huevo'
+    : '';   // plato de carne, pescado o verdura: lo diferencia la proteína
+  return r._e=e;
+}
+function proteinaDe(r){
+  if(r._p!==undefined) return r._p;
+  const g={};
+  for(const [pid,q] of r.ing){ const p=PROD[pid]; if(!p||!p.tipo) continue;
+    const k = p.tipo==='pescado' ? 'pescado' : (PROT_GRUPO[pid]||'cerdo'); g[k]=(g[k]||0)+gramosDe(pid,q); }
+  let k=Object.keys(g).sort((a,b)=>g[b]-g[a])[0]||'';
+  if(!k){ const q=pid=>r.ing.filter(x=>x[0]===pid).reduce((s,x)=>s+gramosDe(pid,x[1]),0);
+    if(q('lentejas')+q('garbanzos')+q('alubias')>=60) k='legumbre'; else if(q('huevos')>=60) k='huevo'; }
+  return r._p=k;
+}
+function encaja(i,m,rid,menu=state.menu){
+  const r=REC[rid]; if(!r||r.aprov) return true;
+  const e=estiloDe(r), p=proteinaDe(r), otro=m==='comida'?'cena':'comida';
+  const o=REC[menu[i]?.[otro]];
+  if(o&&!o.aprov&&((e&&estiloDe(o)===e)||(p&&proteinaDe(o)===p))) return false;
+  const vecino = m==='comida' ? menu[(i+6)%7]?.cena : menu[(i+1)%7]?.comida, dv = m==='comida' ? (i+6)%7 : (i+1)%7;
+  if(e&&enCompra(dv)&&REC[vecino]&&estiloDe(REC[vecino])===e) return false;
+  let ne=0, np=0, huecos=0;
+  menu.forEach((d,j)=>{ if(!enCompra(j)) return; MOMENTOS.forEach(mm=>{
+    const x=REC[d[mm]]; if(x?.aprov) return; huecos++;
+    if(!x||(j===i&&mm===m)) return;
+    if(e&&estiloDe(x)===e) ne++; if(p&&proteinaDe(x)===p) np++; }); });
+  return !(e&&ne>=Math.max(1,Math.ceil(huecos/5))) && !(p&&np>=Math.max(1,Math.ceil(huecos/3)));
+}
+// Cuántas reglas de variedad incumple el menú (para elegir entre intentos y para las pruebas)
+function faltasVariedad(menu=state.menu){
+  let n=0; menu.forEach((d,i)=>{ if(enCompra(i)) MOMENTOS.forEach(m=>{ if(d[m]&&!encaja(i,m,d[m],menu)) n++; }); }); return n;
 }
 
 function ajustarAlPresupuesto(){
@@ -1917,9 +1976,9 @@ function proponerMenu(){
   for(let k=0;k<4&&(k<2||Date.now()-t0<1500);k++){   // como mucho ~1,5 s: si no cabe, no hay que hacer esperar
     if(k){ state.menu=JSON.parse(JSON.stringify(menu0)); state.anteriores=ant0; }
     intentoMenu(k===1);   // el 2.º intento parte del menú más barato posible
-    const t=calcularCesta().total, sc=t<=L ? L-t : 1000+t-L;   // mejor el que más se acerca sin pasarse
+    const t=calcularCesta().total, sc=(t<=L ? L-t : 1000+t-L)+100*faltasVariedad();   // mejor el que varía y más se acerca sin pasarse
     if(!mejor||sc<mejor.sc) mejor={sc,menu:JSON.parse(JSON.stringify(state.menu)),ant:state.anteriores,fij:state.fijados};
-    if(t<=L) break;
+    if(t<=L&&!faltasVariedad()) break;
   }
   state.menu=mejor.menu; state.anteriores=mejor.ant; state.fijados=mejor.fij;
 }
@@ -1936,13 +1995,14 @@ function intentoMenu(barato){
   const antes=new Set(state.anteriores);
   const usados=new Set(state.menu.flatMap((d,i)=>enCompra(i)?[]:[d.comida,d.cena]).filter(Boolean));
   const usosDesp={};   // cada cosa de la despensa da ventaja a 2 platos como mucho, para no repetir ingrediente toda la semana
-  const elegir=m=>{
-    const c=ordenarPorGusto(pool(m),h,usosDesp);
-    const r=c.find(r=>!usados.has(r.id)&&!antes.has(r.id))||c.find(r=>!usados.has(r.id));
+  const elegir=(i,m)=>{
+    const c=ordenarPorGusto(pool(m),h,usosDesp), ok=r=>!usados.has(r.id)&&encaja(i,m,r.id);
+    const r=c.find(r=>ok(r)&&!antes.has(r.id))||c.find(ok)||c.find(r=>!usados.has(r.id));
     if(!r) return null; usados.add(r.id); despensaUsada(r).forEach(p=>usosDesp[p]=(usosDesp[p]||0)+1); return r.id;
   };
   state.fijados={};
-  state.menu=DIAS.map((_,i)=>enCompra(i)?(barato?{comida:null,cena:null}:{comida:elegir('comida'),cena:elegir('cena')}):(state.menu[i]||{comida:null,cena:null}));
+  state.menu=DIAS.map((_,i)=>enCompra(i)?{comida:null,cena:null}:(state.menu[i]||{comida:null,cena:null}));
+  if(!barato) for(const i of diasCompra()) for(const m of MOMENTOS) state.menu[i][m]=elegir(i,m);
   aprovechar();   // rellena los huecos vacíos con lo que menos sube la cesta
   // Repaso: en cada hueco prueba unas cuantas recetas al azar y se queda la que menos desperdicia
   if(!barato) for(let i=0;i<7;i++) for(const m of MOMENTOS){
@@ -1950,7 +2010,7 @@ function intentoMenu(barato){
     const base=puntuacion(calcularCesta()), otro=MOMENTOS.find(x=>x!==m);
     let best=null;
     for(const r of ordenarPorGusto(pool(m),h,usosDesp).slice(0,8)){
-      if(r.id===state.menu[i][m]||state.menu[i][otro]===r.id||vecesEnMenu(r.id)>=1||antes.has(r.id)) continue;
+      if(r.id===state.menu[i][m]||state.menu[i][otro]===r.id||vecesEnMenu(r.id)>=1||antes.has(r.id)||!encaja(i,m,r.id)) continue;
       const sc=puntuacion(calcularCesta(menuCon(i,m,r.id)));
       if(sc<base-0.3&&(!best||sc<best.sc)) best={r,sc};
     }
@@ -1982,7 +2042,7 @@ function acercarAlPresupuesto(){
       const porHueco=(meta-c.total)/(huecos.length-n);
       let best=null;
       for(const r of RECETAS){
-        if(r.aprov||r.id===state.menu[i][m]||!r.momentos.includes(m)||!compatible(r)||vecesEnMenu(r.id)>=1||(!repite&&antes.has(r.id))) continue;
+        if(r.aprov||r.id===state.menu[i][m]||!r.momentos.includes(m)||!compatible(r)||vecesEnMenu(r.id)>=1||(!repite&&antes.has(r.id))||!encaja(i,m,r.id)) continue;
         if(h.rapido&&r.min>30) continue;
         const nc=calcularCesta(menuCon(i,m,r.id)), delta=nc.total-c.total;
         if(delta<0.3||nc.total>meta||nc.desperdicio>c.desperdicio+Math.max(0.5,delta*holgura)) continue;
