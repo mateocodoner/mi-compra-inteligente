@@ -3,6 +3,7 @@
   "short_name": "Mi Compra",
   "description": "Menú de la semana y lista de la compra para Mercadona, dentro de tu presupuesto y sin tirar comida.",
   "lang": "es",
+  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

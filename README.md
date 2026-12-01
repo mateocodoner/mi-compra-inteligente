@@ -25,6 +25,15 @@ App para organizar el menú de la semana y la lista de la compra en Mercadona, d
 
 Una vez instalada funciona **sin internet** (por ejemplo, dentro del súper). Cada persona guarda sus datos en su propio móvil.
 
+**Se actualiza sola:** no hace falta reinstalarla ni volver a escanear el QR. Cuando hay una versión nueva, la app la descarga y enseña «Hay una versión nueva · Toca para actualizar». Si sales de la app sin tocarlo, al volver ya entra en la nueva.
+
+### Al publicar un cambio
+
+Sube **dos números** en el mismo commit, o los móviles no se enterarán del cambio:
+
+1. `VERSION` en `sw.js` (por ejemplo `mci-v24-2026-12-02`).
+2. `VERSION_APP` en `index.html` (por ejemplo `'24 · 2 dic'`).
+
 ## Archivos
 
 - `index.html` — la app completa.
