@@ -2689,16 +2689,6 @@
   "origen": "UniTools World Recipes (CC BY-SA 4.0)",
   "verificacion": "correcta"
  },
- "satsivi": {
-  "receta": "Satsivi",
-  "archivo": "satsivi.webp",
-  "autor": "Lesya Dolyk",
-  "licencia": "CC BY-SA 2.0",
-  "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
-  "fuente": "https://theunitools.com/recipes/satsivi.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
-  "verificacion": "dudosa"
- },
  "fattet-hummus": {
   "receta": "Fattet hummus",
   "archivo": "fattet-hummus.webp",
@@ -3658,16 +3648,6 @@
   "fuente": "https://theunitools.com/recipes/zurbian.jpg",
   "origen": "UniTools World Recipes (CC BY-SA 4.0)",
   "verificacion": "correcta"
- },
- "fahsa": {
-  "receta": "Fahsa",
-  "archivo": "fahsa.webp",
-  "autor": "SharabSalam",
-  "licencia": "CC BY-SA 4.0",
-  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "fuente": "https://theunitools.com/recipes/fahsa.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
-  "verificacion": "dudosa"
  },
  "rechta": {
   "receta": "Rechta",

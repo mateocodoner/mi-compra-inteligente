@@ -3580,7 +3580,7 @@
  {
   "slug": "satsivi",
   "nombre": "Satsivi",
-  "estado": "ok",
+  "estado": "rechazada_revision",
   "kb": 65.1,
   "ancho": 900,
   "calidad": 90,
@@ -5110,7 +5110,7 @@
  {
   "slug": "fahsa",
   "nombre": "Fahsa",
-  "estado": "ok",
+  "estado": "rechazada_revision",
   "kb": 77.3,
   "ancho": 900,
   "calidad": 80,
