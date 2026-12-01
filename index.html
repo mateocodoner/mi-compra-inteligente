@@ -2113,7 +2113,7 @@ function render(){
 
 const aviso=`<p class="aviso">Precios orientativos de demostración. App independiente, sin relación con ningún supermercado.</p>`;
 
-const VERSION_APP='22 · 1 dic';  // súbela en cada cambio: sirve para saber qué versión tiene cada móvil
+const VERSION_APP='23 · 1 dic';  // súbela en cada cambio: sirve para saber qué versión tiene cada móvil
 const PRESU_MIN=20, PRESU_MAX=400;
 const FRECUENCIAS=[[7,'Toda la semana','De lunes a domingo'],[4,'4 días','Desde hoy'],[3,'3 días','Desde hoy'],[2,'2 días','Desde hoy']];
 function vHogar(){
@@ -2297,7 +2297,7 @@ function vLista(c){
         <div style="min-width:0"><div class="name">${esc(l.p.nombre)}</div>
           <div class="qtybig">${partesCompra(l.partes,l.p).map(f=>`${f.n?f.n+' ':''}<span>${esc(f.txt)}</span>`).join(' + ')}</div>
           ${l.extra?`<div class="ext-row"><span class="pill premium">Añadido por ti</span><span class="mini-step"><button data-act="ext" data-v="${l.pid}" data-d="-1" aria-label="Uno menos">−</button><b class="num">${l.extra}</b><button data-act="ext" data-v="${l.pid}" data-d="1" aria-label="Uno más">+</button></span></div>`:''}
-          <div class="detail">${l.enCasa>0?`<span>Tienes ${fmtQty(l.enCasa,l.p)}</span>`:''}${l.aprovechado?`<span class="ok">${fmtQty(l.aprovechado,l.p)} para la cena de sobras</span>`:''}${l.tira>0?`<span class="bad">Sobran ${fmtQty(l.sobra,l.p)}</span>`:''}${!l.fresco&&l.sobra>0?`<span>Sobran ${fmtQty(l.sobra,l.p)} (se guardan)</span>`:''}<a class="store-link" href="https://tienda.mercadona.es/search-results?query=${encodeURIComponent(l.p.busqueda||l.p.nombre)}" target="_blank" rel="noopener">Ver en Mercadona ↗</a></div></div>
+          <div class="detail">${l.enCasa>0?`<span>Tienes ${fmtQty(l.enCasa,l.p)}</span>`:''}${l.aprovechado?`<span class="ok">${fmtQty(l.aprovechado,l.p)} para la cena de sobras</span>`:''}${l.tira>0?`<span class="bad">Sobran ${fmtQty(l.sobra,l.p)}</span>`:''}${!l.fresco&&l.sobra>0?`<span>Sobran ${fmtQty(l.sobra,l.p)} (se guardan)</span>`:''}<a class="store-link" href="${urlBuscar(l.p)}" target="_blank" rel="noopener">Ver en ${miSuper()} ↗</a></div></div>
         <div class="price num">${eur(l.coste)}<small>${precioUnit(l.p)}</small></div>
       </label>`).join('')}</div>`).join('')}
     ${cubiertos.length?`<details class="covered card"><summary>Ya lo tienes en casa (${cubiertos.length})</summary><ul>${cubiertos.map(l=>`<li>${emo(l.pid)} ${esc(l.p.nombre)}</li>`).join('')}</ul></details>`:''}
@@ -2470,16 +2470,36 @@ function pintarExtras(){
   </div></div>`;
 }
 
-/* ================= Comprar en la web de Mercadona ================= */
-function abrirTienda(){
-  document.getElementById('layer').innerHTML=`<div class="sheet-back" data-act="cerrar"><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="ttit">
-    <div class="row between"><span class="label">Comprar online</span><button class="icon-btn" data-act="cerrar" aria-label="Cerrar">${icon('x',20)}</button></div>
-    <h3 id="ttit">Se abre la web de ${miSuper()}</h3>
-    <ol class="steps"><li>Copiamos tu lista.</li><li>Se abre <b>${SUPER_WEB[miSuper()].replace(/^https:\/\/|\/$/g,'')}</b>.</li><li>Allí añades cada producto a tu carro.</li></ol>
-    <p class="small muted" style="margin:0">La app no está conectada con ${miSuper()}: no puede llenar el carro por ti.</p>
-    <a class="btn block xl" data-act="tiendacopia" href="${SUPER_WEB[miSuper()]}" target="_blank" rel="noopener">${ic('copiar',20)}Copiar la lista y abrir ${miSuper()}</a>
-    <a class="btn ghost block" data-act="tiendasolo" href="${SUPER_WEB[miSuper()]}" target="_blank" rel="noopener">Solo abrir la web</a>
-  </div></div>`;
+/* ================= Comprar en la web del súper ================= */
+// Los navegadores bloquean abrir muchas pestañas a la vez, así que vamos de uno en uno:
+// cada toque abre la búsqueda de ese producto en la web del súper y pasa al siguiente.
+let tiendaPaso=null, tiendaTotal=0;   // índice dentro de la lista pendiente (null: se ve el menú) y total al empezar
+const pendientesTienda=()=>{ const c=calcularCesta(); return SECCIONES.flatMap(s=>c.lineas.filter(l=>l.envases>0&&l.p.seccion===s&&!state.marcados[l.pid]).sort((a,b)=>a.p.nombre.localeCompare(b.p.nombre))); };
+function abrirTienda(){ tiendaPaso=null; pintarTienda(); }
+function pintarTienda(){
+  const sup=miSuper(), web=SUPER_WEB[sup], pend=pendientesTienda(), cab=`<div class="row between"><span class="label">Comprar online</span><button class="icon-btn" data-act="cerrar" aria-label="Cerrar">${icon('x',20)}</button></div>`;
+  let cuerpo;
+  if(tiendaPaso===null){
+    cuerpo=`<h3 id="ttit">Llena tu carro en ${sup}</h3>
+    <p style="margin:0"><b>Producto a producto:</b> te abrimos la búsqueda de cada cosa en la web de ${sup}; la añades al carro allí y vuelves para la siguiente.</p>
+    ${pend.length?`<button class="btn block xl" data-act="tpaso" data-v="0">${ic('carro',20)}Empezar (${pend.length} ${pend.length===1?'producto':'productos'})</button>`:`<p class="small muted" style="margin:0">No queda nada por comprar en tu lista.</p>`}
+    <a class="btn ghost block" data-act="tiendacopia" href="${web}" target="_blank" rel="noopener">${ic('copiar',18)}Copiar la lista y abrir ${sup}</a>
+    <p class="small muted" style="margin:0">La app no está conectada con ${sup}: no entra en tu cuenta ni llena el carro por ti. Inicia sesión en su web para que se guarde el carro.</p>`;
+  } else if(tiendaPaso>=pend.length){
+    cuerpo=`<h3 id="ttit">¡Lista recorrida!</h3><p style="margin:0">Revisa el carro en la web de ${sup} y termina el pedido allí.</p>
+    <a class="btn block xl" href="${web}" target="_blank" rel="noopener">Ir a ${sup} ↗</a><button class="btn ghost block" data-act="cerrar">Cerrar</button>`;
+  } else {
+    const l=pend[tiendaPaso];
+    const n=Math.max(tiendaTotal,pend.length), hecho=n-pend.length+tiendaPaso;
+    cuerpo=`<div class="row between"><span class="small muted">${hecho+1} de ${n}</span><span class="num muted">${eur(l.coste)}</span></div>
+    <div class="gauge"><i style="width:${Math.round(hecho/n*100)}%"></i></div>
+    <h3 id="ttit">${emo(l.pid)} ${esc(l.p.nombre)}</h3>
+    <p style="margin:0">Compra: <b>${esc(fmtPartes(l.partes,l.p))}</b></p>
+    <a class="btn block xl" data-act="tabrir" data-v="${tiendaPaso}" href="${urlBuscar(l.p)}" target="_blank" rel="noopener">Buscar en ${sup} ↗</a>
+    <div class="row" style="gap:8px"><button class="btn ghost sm grow" data-act="tpaso" data-v="${tiendaPaso-1}" ${tiendaPaso?'':'disabled'}>‹ Anterior</button><button class="btn ghost sm grow" data-act="tpaso" data-v="${tiendaPaso+1}">Saltar ›</button></div>
+    <p class="small muted" style="margin:0">Al abrirlo lo marcamos como cogido en tu lista. Vuelve a esta pestaña para el siguiente.</p>`;
+  }
+  document.getElementById('layer').innerHTML=`<div class="sheet-back" data-act="cerrar"><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="ttit">${cab}${cuerpo}</div></div>`;
 }
 
 /* ================= Bienvenida (primera vez) ================= */
@@ -2558,6 +2578,21 @@ let obPaso=0;
 const OB_PASOS=6;
 const SUPERS=['Mercadona','Lidl','Carrefour','Dia','Alcampo','Aldi','Consum','Eroski','Masymas','Hipercor','BM','Bonpreu'];
 const SUPER_WEB={Mercadona:'https://tienda.mercadona.es/',Lidl:'https://www.lidl.es/',Carrefour:'https://www.carrefour.es/',Dia:'https://www.dia.es/',Alcampo:'https://www.alcampo.es/',Aldi:'https://www.aldi.es/',Consum:'https://www.consum.es/',Eroski:'https://www.eroski.es/',Masymas:'https://www.supermercadosmasymas.com/',Hipercor:'https://www.hipercor.es/',BM:'https://www.bmsupermercados.es/',Bonpreu:'https://www.bonpreuesclat.cat/'};
+// Página de resultados de búsqueda de cada súper. Solo se abre la búsqueda pública (como si la escribieras tú):
+// la app no entra en tu cuenta ni toca el carro. Si un súper no tiene búsqueda conocida, se busca en su web con Google.
+const SUPER_BUSCAR={
+  Mercadona:q=>`https://tienda.mercadona.es/search-results?query=${q}`,
+  Carrefour:q=>`https://www.carrefour.es/?q=${q}`,
+  Dia:q=>`https://www.dia.es/search?q=${q}`,
+  Alcampo:q=>`https://www.compraonline.alcampo.es/search?q=${q}`,
+  Eroski:q=>`https://supermercado.eroski.es/es/search/results/?q=${q}`,
+  Hipercor:q=>`https://www.hipercor.es/supermercado/buscar/?term=${q}`,
+  Lidl:q=>`https://www.lidl.es/q/search?q=${q}`,
+};
+function urlBuscar(p,sup=miSuper()){
+  const q=encodeURIComponent(p.busqueda||p.nombre);
+  return SUPER_BUSCAR[sup]?SUPER_BUSCAR[sup](q):`https://www.google.com/search?q=${encodeURIComponent('site:'+SUPER_WEB[sup].replace(/^https:\/\/(www\.)?|\/$/g,'')+' ')}${q}`;
+}
 const miSuper=()=>SUPERS.includes(state.hogar.super)?state.hogar.super:'Mercadona';
 const supTile=(n,act)=>`<button class="ob-sup${miSuper()===n?' on':''}" data-act="${act}" data-v="${n}" aria-pressed="${miSuper()===n}">${superLogo(n,n==='BM'?'BM':n[0])}<b>${n}</b>${miSuper()===n?`<i>${icon('ok',14)}</i>`:''}</button>`;
 const superLogo=(n,txt)=>`<span class="ob-mono" style="background:${SUPER_COLOR[n]}"><img src="supers/${n.toLowerCase()}.png" alt="" onload="this.parentNode.classList.add('logo')" onerror="this.remove()">${txt}</span>`;
@@ -2627,7 +2662,7 @@ function crearMenuInicial(){
 /* ================= Hoja de receta ================= */
 let hoja=null;
 function abrirHoja(dia,momento){ altsCache=null; hoja={dia,momento,cambiar:false}; pintarHoja(); }
-function cerrarHoja(){ const habiaExtras=!!extrasHoja; extrasHoja=null; if(habiaExtras){ save(); render(); } hoja=null; ficha=null; document.getElementById('layer').innerHTML=''; }
+function cerrarHoja(){ tiendaPaso=null; const habiaExtras=!!extrasHoja; extrasHoja=null; if(habiaExtras){ save(); render(); } hoja=null; ficha=null; document.getElementById('layer').innerHTML=''; }
 let altsCache=null;
 function altsHTML(alts){
   const lista=alts.filter(a=>a.actual||coincide(a.r,hoja.q||'',hoja.cat));
@@ -2788,6 +2823,10 @@ document.addEventListener('click',e=>{
     case 'tienda': abrirTienda(); return;
     case 'tiendacopia': copiar(); cerrarHoja(); return;
     case 'tiendasolo': cerrarHoja(); return;
+    case 'tpaso': if(tiendaPaso===null) tiendaTotal=pendientesTienda().length; tiendaPaso=Math.max(0,Number(v)); pintarTienda(); return;
+    case 'tabrir': { const l=pendientesTienda()[Number(v)]; if(l){ state.marcados[l.pid]=true; save(); render(); }
+      // el producto sale de "pendientes", así que el mismo índice ya es el siguiente
+      setTimeout(pintarTienda,300); return; }
     case 'extsec': extrasHoja.sec=v||null; pintarExtras(); return;
     case 'ext': { const ex=state.extras||(state.extras={}); ex[v]=Math.max(0,(ex[v]||0)+Number(t.dataset.d)); if(!ex[v]) delete ex[v];
       save(); pintarEstado();
