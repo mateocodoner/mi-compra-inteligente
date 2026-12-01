@@ -18,7 +18,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Young+Serif&display=swap">
 <style>
 /* Layout: columna móvil de 560px máx · cabecera fija con el estado de la cesta · contenido por pestañas · navegación inferior fija */
 :root{
@@ -630,6 +630,68 @@ nav.bottom button[aria-current="page"] svg{background:var(--green-soft);color:va
 .ob-go{background:var(--ink)}
 .ob-go:hover{background:#000}
 @media (max-width:360px){.ob-presu output{font-size:58px}.ob-presu-fila{grid-template-columns:96px 1fr}}
+
+/* ================= v31 · Editorial mediterránea =================
+   Crema cálido, verde bosque, oliva, terracota y oro suave. Titulares en serif con carácter,
+   más aire y menos marcos: sombras suaves en vez de bordes. */
+:root{--bg:#F8F3E6;--surface:#FFFDF8;--line:#EBE2CD;--head:#1F6B47;--green:#1F6B47;--green-strong:#17513A;--green-soft:#E4EBD3;
+  --olive:#A8B77A;--olive-dark:#6C8750;--terracota:#C76A47;--terracota-strong:#AE5636;--oro:#D6B56A;--oro-claro:#F3E7C3;
+  --f-display:"Fraunces","Young Serif",Georgia,"Times New Roman",serif;--mostaza:#D6B56A;--tomate:#C76A47;
+  --shadow:0 1px 2px rgba(70,50,20,.05),0 14px 30px -18px rgba(70,50,20,.28)}
+.brand h1{font-weight:700;font-size:20px;line-height:1.05;letter-spacing:-.01em}
+.logo .mark{width:46px;height:46px;border-radius:12px}
+.statusbar{border-bottom:0;box-shadow:0 10px 20px -14px rgba(15,50,30,.55)}
+.st-total strong{font-weight:600;font-size:27px}
+.meter{height:6px}.meter i{background:var(--oro)}
+main .wrap{gap:20px;padding-block:22px 28px}
+.view-head h2,.dayttl,.bigtxt .name,.sheet h3,.ob-head h2,.big,.ma-total,.total-bar strong{font-weight:700;letter-spacing:-.015em}
+.view-head h2{font-size:32px;line-height:1.05}
+.view-head p{font-size:15px}
+.card,.sec,.gasto-link,.buscar-rec,.rcard,.bigcard,.aviso-desp,.accion{border:0;box-shadow:var(--shadow);border-radius:22px;background:var(--surface)}
+.accion,.gasto-link,.aviso-desp{border-radius:18px}
+.aviso-desp{background:var(--oro-claro);box-shadow:none}
+.aviso-desp .ae{background:var(--oro)}
+.btn{border-radius:16px}
+.btn.xl{border-radius:18px;padding:17px 18px}
+.btn.ghost{background:var(--surface);border:0;box-shadow:var(--shadow);color:var(--green-strong)}
+section[data-view="menu"]>.btn.xl{background:var(--terracota)}
+section[data-view="menu"]>.btn.xl:hover{background:var(--terracota-strong)}
+.hoy{background:var(--terracota)}
+.chip[aria-pressed="true"],.dsel[aria-pressed="true"]{background:var(--green);border-color:var(--green)}
+.wk{border:0;box-shadow:var(--shadow);border-radius:18px}
+.wk[aria-pressed="true"]{box-shadow:0 0 0 2px var(--green),var(--shadow);background:var(--green-soft)}
+.bigpic{height:230px;background:radial-gradient(120% 100% at 50% 35%,#FFFDF8 0%,#EFE4CB 62%,#E3D3B0 100%)}
+.bigpic svg,.bigpic img.dish{width:196px;height:196px;filter:drop-shadow(0 14px 14px rgba(80,55,20,.22))}
+.badge{background:rgba(255,253,248,.94);color:var(--green-strong);font-weight:700;border-radius:99px}
+.bigtxt{padding:16px 18px 18px}
+.bigtxt .name{font-size:22px}
+.sec{overflow:hidden}
+.sec-head{background:var(--oro-claro);border:0;border-radius:14px;margin:10px 10px 4px;padding:11px 14px;font-family:var(--f-display);font-weight:700;font-size:17px}
+.item{border-top:1px solid var(--line);padding:13px 16px}
+.pill{background:var(--green-soft);color:var(--green-strong)}
+.desp-tag{background:#E8EED7;color:var(--olive-dark)}
+.total-bar{background:var(--green);border-radius:22px}
+.gauge{background:var(--green-soft)}.gauge i{background:var(--olive-dark)}
+.bar-row .track{background:var(--green-soft)}.bar-row .track i{background:var(--olive-dark)}
+.seg{background:#EFE6D0}.seg button[aria-pressed="true"]{box-shadow:var(--shadow)}
+nav.bottom{background:rgba(255,253,248,.96);border-top:0;box-shadow:0 -10px 30px -18px rgba(70,50,20,.35)}
+nav.bottom button[aria-current="page"] svg{background:var(--green-soft);color:var(--green)}
+nav.bottom button[aria-current="page"]{color:var(--green-strong)}
+.estrellas button[aria-pressed="true"]{color:var(--oro)}
+.ahorro::before{background:var(--oro)}
+
+.view-head h2,.dayttl,.bigtxt .name,.today-dish .name,.sheet h3,.w-hero h3,.ob-head h2,.big,.ma-total,.ah-big,.total-bar strong,.bigstep output,.presu-big,.ob-presu output,.ob-presu span,.status-row strong,.q-title,.ob-super b,.day-name,.ob-mono,.tile.freq .t-emo{font-weight:700!important}
+.st-total strong,.brand h1{font-weight:700!important}
+/* Portada del menú */
+.hero{position:relative;overflow:hidden;border-radius:26px;padding:26px 22px 22px;color:var(--ink);
+  background:radial-gradient(120% 90% at 85% 0%,#FFFDF8 0%,#F3E8CD 55%,#E9D9B5 100%);box-shadow:var(--shadow);display:grid;gap:10px}
+.hero h2{font-family:var(--f-display);font-size:38px;line-height:1.02;font-weight:700;letter-spacing:-.02em;margin:0;max-width:9ch;color:var(--green-strong)}
+.hero p{margin:0;color:#5B5F50;font-size:15.5px;line-height:1.4;max-width:23ch}
+.hero .rama{position:absolute;right:-14px;top:-10px;width:150px;height:auto;pointer-events:none}
+.hero-semana{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;background:rgba(255,253,248,.92);border-radius:18px;padding:13px 16px;border:0;text-align:left;width:100%;box-shadow:0 8px 22px -14px rgba(70,50,20,.35)}
+.hero-semana small{display:block;color:var(--muted);font-size:12.5px}
+.hero-semana b{font-family:var(--f-display);font-size:19px;font-weight:700}
+.hero-semana i{font-style:normal;color:var(--terracota);font-size:24px}
 </style>
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-size:14px}[hidden]{display:none!important}img{max-width:100%}img.dish{display:block;object-fit:contain;-webkit-user-drag:none;user-select:none}</style>
 </head>
@@ -2287,7 +2349,7 @@ function render(){
 
 const aviso=`<p class="aviso">Precios orientativos de demostración. App independiente, sin relación con ningún supermercado.</p>`;
 
-const VERSION_APP='30 · 1 dic';  // súbela en cada cambio: sirve para saber qué versión tiene cada móvil
+const VERSION_APP='31 · 1 dic';  // súbela en cada cambio: sirve para saber qué versión tiene cada móvil
 const PRESU_MIN=20, PRESU_MAX=400;
 const FRECUENCIAS=[[7,'Toda la semana','De lunes a domingo'],[4,'4 días','Desde hoy'],[3,'3 días','Desde hoy'],[2,'2 días','Desde hoy']];
 function vHogar(){
@@ -2419,7 +2481,11 @@ function vMenu(){
   calcularCesta();
   const costeDia=MOMENTOS.reduce((s,m)=>s+(REC[d[m]]&&!REC[d[m]].aprov?costeRacion(REC[d[m]])*h.personas:0),0);
   return `<section data-view="menu">
-    <div class="view-head"><h2>¿Qué comemos?</h2><p>Tu menú de la semana. Toca un plato para cambiarlo.</p></div>
+    <div class="hero"><svg class="rama" viewBox="0 0 160 130" aria-hidden="true"><path d="M150 6C118 22 84 54 52 118" fill="none" stroke="#6C8750" stroke-width="3" stroke-linecap="round"/>
+        <g fill="#6C8750"><ellipse cx="128" cy="26" rx="18" ry="7" transform="rotate(-38 128 26)"/><ellipse cx="104" cy="44" rx="18" ry="7" transform="rotate(-46 104 44)"/><ellipse cx="86" cy="66" rx="17" ry="6.5" transform="rotate(-56 86 66)"/><ellipse cx="70" cy="92" rx="16" ry="6" transform="rotate(-66 70 92)"/></g>
+        <g fill="#A8B77A"><ellipse cx="142" cy="44" rx="16" ry="6.5" transform="rotate(22 142 44)"/><ellipse cx="118" cy="64" rx="16" ry="6.5" transform="rotate(14 118 64)"/><ellipse cx="98" cy="88" rx="15" ry="6" transform="rotate(6 98 88)"/></g>
+        <g fill="#3F4B2C"><ellipse cx="131" cy="56" rx="6" ry="8"/><ellipse cx="112" cy="82" rx="5.5" ry="7.5"/></g></svg><h2>Menú semanal</h2><p>Recetas sencillas, equilibradas y ajustadas a tu presupuesto.</p>
+      <button class="hero-semana" data-tab="recetas"><span><small>Esta semana</small><b>${numPlatos()} platos distintos</b></span><i aria-hidden="true">›</i></button></div>
     ${avisoAyuda()}
     ${state.instalarVisto?'':tarjetaInstalar(true)}
     ${cadaDias()<7?`<div class="card compra-act">${icon('carro',22)}<span class="grow"><b>Compra de ${cadaDias()} días: ${textoCompra()}</b></span></div>`:''}
