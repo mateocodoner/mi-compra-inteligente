@@ -292,12 +292,12 @@
  "gong-bao-chicken": {
   "receta": "Gong bao chicken",
   "archivo": "gong-bao-chicken.webp",
-  "autor": "John Thompson from Iqaluit",
-  "licencia": "CC BY-SA 2.0",
-  "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
-  "fuente": "https://theunitools.com/recipes/gong-bao-chicken.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
-  "verificacion": "dudosa"
+  "autor": "Steven G. Johnson",
+  "licencia": "CC BY-SA 3.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Kung-pao-shanghai.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
  },
  "coq-au-vin": {
   "receta": "Coq au vin",
@@ -442,12 +442,12 @@
  "feijoada": {
   "receta": "Feijoada",
   "archivo": "feijoada.webp",
-  "autor": "Wilfredor",
-  "licencia": "CC0",
-  "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "fuente": "https://theunitools.com/recipes/feijoada.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
-  "verificacion": "dudosa"
+  "autor": "Gildemax",
+  "licencia": "CC BY-SA 2.0 de",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Feijoada_2008.JPG",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
  },
  "pao-de-queijo": {
   "receta": "Pão de queijo",
@@ -1672,12 +1672,12 @@
  "yassa-poulet": {
   "receta": "Chicken yassa",
   "archivo": "yassa-poulet.webp",
-  "autor": "Ajocom",
-  "licencia": "CC BY-SA 4.0",
-  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "fuente": "https://theunitools.com/recipes/yassa-poulet.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
-  "verificacion": "dudosa"
+  "autor": "Arnaud 25",
+  "licencia": "CC0",
+  "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Poulet_yassa_01.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
  },
  "bobotie": {
   "receta": "Bobotie",
@@ -2282,12 +2282,12 @@
  "ema-datshi": {
   "receta": "Ema datshi",
   "archivo": "ema-datshi.webp",
-  "autor": "Rigzen Dema",
+  "autor": "Satdeep Gill",
   "licencia": "CC BY-SA 4.0",
-  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "fuente": "https://theunitools.com/recipes/ema-datshi.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
-  "verificacion": "dudosa"
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Buff_Ema_datshi.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
  },
  "mas-huni": {
   "receta": "Mas huni",
@@ -3682,12 +3682,12 @@
  "makroud": {
   "receta": "Makroud",
   "archivo": "makroud.webp",
-  "autor": "Touzrimounir",
-  "licencia": "CC BY-SA 4.0",
-  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "fuente": "https://theunitools.com/recipes/makroud.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
-  "verificacion": "dudosa"
+  "autor": "Credits to Mourad Ben Abdallah / Wikimedia Commons",
+  "licencia": "Public domain",
+  "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Makrouds.JPG",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
  },
  "vitumbua": {
   "receta": "Vitumbua",
@@ -3722,12 +3722,12 @@
  "imqaret": {
   "receta": "Imqaret",
   "archivo": "imqaret.webp",
-  "autor": "larrylurex",
-  "licencia": "CC BY-SA 2.0",
-  "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
-  "fuente": "https://theunitools.com/recipes/imqaret.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
-  "verificacion": "dudosa"
+  "autor": "Simon Cutajar",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Homemade_Imqaret.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
  },
  "fergese": {
   "receta": "Fërgesë",
@@ -3797,6 +3797,746 @@
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/bolani.jpg",
   "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
+ },
+ "tom-yum-goong": {
+  "receta": "Tom yum goong",
+  "archivo": "tom-yum-goong.webp",
+  "autor": "Andy Li",
+  "licencia": "CC0",
+  "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Tom_Yum_Goong_Noodle_Soup_-_Nok_Nok_Kitchen_at_The_Cow_2024-03-28.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "moussaka": {
+  "receta": "Moussaka",
+  "archivo": "moussaka.webp",
+  "autor": "Robert Kindermann aka RobertK",
+  "licencia": "CC BY-SA 2.5",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/2.5",
+  "fuente": "https://commons.wikimedia.org/wiki/File:MussakasMeMelitsanesKePatates01.JPG",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "rinderrouladen": {
+  "receta": "Rinderrouladen",
+  "archivo": "rinderrouladen.webp",
+  "autor": "Matt Lancashire",
+  "licencia": "CC BY 2.0",
+  "url_licencia": "https://creativecommons.org/licenses/by/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Rindsroulade-01.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "kibbeh-nayyeh": {
+  "receta": "Kibbeh nayyeh",
+  "archivo": "kibbeh-nayyeh.webp",
+  "autor": "Melsj",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Quibe_cru.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "lasagne-alla-bolognese": {
+  "receta": "Lasagne alla bolognese",
+  "archivo": "lasagne-alla-bolognese.webp",
+  "autor": "Sambawamba",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Lasagna_bolognese.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "roti-canai": {
+  "receta": "Roti canai",
+  "archivo": "roti-canai.webp",
+  "autor": "Misaochan",
+  "licencia": "CC BY-SA 3.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Roti_canai.jpeg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "misir-wat": {
+  "receta": "Misir wat",
+  "archivo": "misir-wat.webp",
+  "autor": "Andy Li",
+  "licencia": "CC0",
+  "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Misir_Wot_and_Gomen_Besiga_-_Abyssinia,_Brighton.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "arepas": {
+  "receta": "Arepas",
+  "archivo": "arepas.webp",
+  "autor": "Fora do Eixo",
+  "licencia": "CC BY-SA 2.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Arepas_3.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "karjalanpiirakka": {
+  "receta": "Karelian pies",
+  "archivo": "karjalanpiirakka.webp",
+  "autor": "Armineaghayan",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Karjalanpiirakka_(Karelian_pies).jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "gravlaks": {
+  "receta": "Gravlaks",
+  "archivo": "gravlaks.webp",
+  "autor": "Esquilo",
+  "licencia": "CC BY-SA 3.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Laxr%C3%A4tter.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "saltenas": {
+  "receta": "Salteñas",
+  "archivo": "saltenas.webp",
+  "autor": "Tamorlan",
+  "licencia": "CC BY 3.0",
+  "url_licencia": "https://creativecommons.org/licenses/by/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Salte%C3%B1as_(Plaza_Mayor)-2011-01.JPG",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "rupjmaizes-kartojums": {
+  "receta": "Rye bread layer dessert",
+  "archivo": "rupjmaizes-kartojums.webp",
+  "autor": "Krists Luhaers",
+  "licencia": "CC BY 2.0",
+  "url_licencia": "https://creativecommons.org/licenses/by/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Rupjmaizes_k%C4%81rtojums.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "sukuma-wiki": {
+  "receta": "Sukuma wiki",
+  "archivo": "sukuma-wiki.webp",
+  "autor": "Kerigo",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Keki_za_Kaa_na_Sukuma_Wiki.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "plokkfiskur": {
+  "receta": "Plokkfiskur",
+  "archivo": "plokkfiskur.webp",
+  "autor": "Jasnaah",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Plokkfiskur_2.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "meat-pie-australian": {
+  "receta": "Australian meat pie",
+  "archivo": "meat-pie-australian.webp",
+  "autor": "Finbar.concaig",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Aussie_meat_pie.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "kibbeh-bil-sanieh": {
+  "receta": "Kibbeh bil sanieh",
+  "archivo": "kibbeh-bil-sanieh.webp",
+  "autor": "Amaiursancho5",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Kibbeh_Bil_Sanieh.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "ful-sudani": {
+  "receta": "Sudanese ful",
+  "archivo": "ful-sudani.webp",
+  "autor": "H. Hakan Atik",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Breakfast_in_Cairo.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "asida-sudanese": {
+  "receta": "Asida with mulah",
+  "archivo": "asida-sudanese.webp",
+  "autor": "Qusai  Akoud from khartoum, Sudan",
+  "licencia": "CC BY 2.0",
+  "url_licencia": "https://creativecommons.org/licenses/by/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Aseeda_%26_Mulah_(7418971936).jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "ndizi-nyama": {
+  "receta": "Ndizi na nyama",
+  "archivo": "ndizi-nyama.webp",
+  "autor": "Mwakyusa",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Ubwabwa_na_ndiz.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "milanesa-a-la-napolitana": {
+  "receta": "Milanesa a la napolitana",
+  "archivo": "milanesa-a-la-napolitana.webp",
+  "autor": "Horacio Cambeiro",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Milanesa_napolitana_argentina_con_arroz.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "doubles": {
+  "receta": "Doubles",
+  "archivo": "doubles.webp",
+  "autor": "Gary Soup",
+  "licencia": "CC BY 2.0",
+  "url_licencia": "https://creativecommons.org/licenses/by/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Doubles_01.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "zeama": {
+  "receta": "Zeamă",
+  "archivo": "zeama.webp",
+  "autor": "Sacha47",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Ciorb%C4%83_cu_peri%C8%99oare.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "judd-mat-gaardebounen": {
+  "receta": "Judd mat Gaardebounen",
+  "archivo": "judd-mat-gaardebounen.webp",
+  "autor": "UnorthodoxY",
+  "licencia": "CC BY-SA 2.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Judd_mat_Gaardebounen.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "gromperekichelcher": {
+  "receta": "Gromperekichelcher",
+  "archivo": "gromperekichelcher.webp",
+  "autor": "Wikibubulle",
+  "licencia": "CC BY 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Gromperekichelcher_avec_compote_de_pommes.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "machboos": {
+  "receta": "Machboos",
+  "archivo": "machboos.webp",
+  "autor": "Miansari66",
+  "licencia": "CC0",
+  "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Machboos.JPG",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "luqaimat": {
+  "receta": "Luqaimat",
+  "archivo": "luqaimat.webp",
+  "autor": "Flickr.com user \"avlxyz\"",
+  "licencia": "CC BY-SA 2.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Loukoumades.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "harees": {
+  "receta": "Harees",
+  "archivo": "harees.webp",
+  "autor": "Ketone16",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Armenian_Harisa.JPG",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "jasha-maroo": {
+  "receta": "Jasha maroo",
+  "archivo": "jasha-maroo.webp",
+  "autor": "Matyáš Havel",
+  "licencia": "CC BY-SA 3.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Cooking_jasha_maroo.JPG",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "sadza-ne-nyama": {
+  "receta": "Sadza ne nyama",
+  "archivo": "sadza-ne-nyama.webp",
+  "autor": "Shark2025",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:White_sadza_and_beef_stew.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "liboke-de-poisson": {
+  "receta": "Liboke de poisson",
+  "archivo": "liboke-de-poisson.webp",
+  "autor": "Serein",
+  "licencia": "CC BY-SA 3.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Liboke_entrouvert_03.JPG",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "melanzane-alla-parmigiana": {
+  "receta": "Melanzane alla parmigiana",
+  "archivo": "melanzane-alla-parmigiana.webp",
+  "autor": "Schellenberg",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Parmigiana_di_melanzane.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "hong-shao-rou": {
+  "receta": "Hong shao rou",
+  "archivo": "hong-shao-rou.webp",
+  "autor": "N509FZ",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Red_braised_pork_(20141106191221).JPG",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "tarte-tatin": {
+  "receta": "Tarte Tatin",
+  "archivo": "tarte-tatin.webp",
+  "autor": "Loslazos",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Tarte_tatin_appletart.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "chawanmushi": {
+  "receta": "Chawanmushi",
+  "archivo": "chawanmushi.webp",
+  "autor": "Toukou Sousui 淙穂鶫箜",
+  "licencia": "CC BY 2.0",
+  "url_licencia": "https://creativecommons.org/licenses/by/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Chawanmushi_001.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "cochinita-pibil": {
+  "receta": "Cochinita pibil",
+  "archivo": "cochinita-pibil.webp",
+  "autor": "Petrvs III",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Cochinita_Pibil_Casera,_M%C3%A9xico.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "joojeh-kabab": {
+  "receta": "Joojeh kabab",
+  "archivo": "joojeh-kabab.webp",
+  "autor": "Nasser-sadeghi",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Joojeh-kabab.JPG",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "soto-ayam": {
+  "receta": "Soto ayam",
+  "archivo": "soto-ayam.webp",
+  "autor": "Sakurai Midori",
+  "licencia": "CC BY-SA 3.0",
+  "url_licencia": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Soto_ayam.JPG",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "malabi": {
+  "receta": "Malabi",
+  "archivo": "malabi.webp",
+  "autor": "Jktab",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Mhallabiyyeh_(Arabic_milk_pudding).jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "kunafa": {
+  "receta": "Kunafa",
+  "archivo": "kunafa.webp",
+  "autor": "Gpkp",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Kunafa,_Bangalore_(2025)_07.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "asado-argentino": {
+  "receta": "Asado",
+  "archivo": "asado-argentino.webp",
+  "autor": "Horacio Cambeiro",
+  "licencia": "CC BY-SA 3.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Traditional_Argentine_asado_with_grilled_vac%C3%ADo_beef,_chorizo_sausage_and_Russian_salad.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "sachertorte": {
+  "receta": "Sachertorte",
+  "archivo": "sachertorte.webp",
+  "autor": "desconocido",
+  "licencia": "CC BY-SA 3.0",
+  "url_licencia": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Sachertorte_DSC03027_retouched.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "toast-skagen": {
+  "receta": "Toast Skagen",
+  "archivo": "toast-skagen.webp",
+  "autor": "Liamking17",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Toast_skagen_med_l%C3%B6jrom_och_citron,_November_2023.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "guinness-beef-stew": {
+  "receta": "Beef and stout stew",
+  "archivo": "guinness-beef-stew.webp",
+  "autor": "Wiki.cullin",
+  "licencia": "CC0",
+  "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Beef_stew_with_mashed_potatoes_and_a_pint_of_Guinness.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "shurpa": {
+  "receta": "Shurpa",
+  "archivo": "shurpa.webp",
+  "autor": "Bgelo777",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Chorba_cooked_in_the_home_kitchen.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "chuchvara": {
+  "receta": "Chuchvara",
+  "archivo": "chuchvara.webp",
+  "autor": "Peteravivangel",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Shish_barak.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "armenian-tolma": {
+  "receta": "Pasuts tolma",
+  "archivo": "armenian-tolma.webp",
+  "autor": "Petar Milošević",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Postna_sarma_(vegetarian_sarma,_Cuisine_of_Serbia).jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "egusi-soup": {
+  "receta": "Egusi soup",
+  "archivo": "egusi-soup.webp",
+  "autor": "Beendy234",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Melon_soup_(Egusi)_and_swallow_(_Nigerian_dish).jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "jamaican-patty": {
+  "receta": "Jamaican patties",
+  "archivo": "jamaican-patty.webp",
+  "autor": "ritcharnd moskow from Toshi Station, USA",
+  "licencia": "CC BY-SA 2.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Jamaican_patties_and_redstripe.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "ruisleipa": {
+  "receta": "Ruisleipä",
+  "archivo": "ruisleipa.webp",
+  "autor": "Hellahulla (Hellahulla)",
+  "licencia": "CC BY-SA 3.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Ruisleip%C3%A4-limppu_reik%C3%A4leip%C3%A4_reissumies_hapankorppu-1.JPG",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "zuercher-geschnetzeltes": {
+  "receta": "Zürcher Geschnetzeltes",
+  "archivo": "zuercher-geschnetzeltes.webp",
+  "autor": "Jpatokal",
+  "licencia": "CC BY-SA 3.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrcher_Geschnetzeltes_at_Zur_rote_Buech.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "birchermuesli": {
+  "receta": "Bircher muesli",
+  "archivo": "birchermuesli.webp",
+  "autor": "David Stewart",
+  "licencia": "CC BY 2.0",
+  "url_licencia": "https://creativecommons.org/licenses/by/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Muesli_with_Berries.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "papanasi": {
+  "receta": "Papanași",
+  "archivo": "papanasi.webp",
+  "autor": "Josep Renalias Lohen11",
+  "licencia": "CC BY 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Papana%C8%99i.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "sri-lankan-fish-curry": {
+  "receta": "Sri Lankan fish curry",
+  "archivo": "sri-lankan-fish-curry.webp",
+  "autor": "Jkwinter",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Srilankan_fish_curry.JPG",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "gundruk-soup": {
+  "receta": "Gundruk soup",
+  "archivo": "gundruk-soup.webp",
+  "autor": "Ser Amantio di Nicolao",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Gundruk_soup_at_Nepal_House_in_Baltimore.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "sancocho-colombiano": {
+  "receta": "Colombian sancocho",
+  "archivo": "sancocho-colombiano.webp",
+  "autor": "Caldobasico",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Sancocho_1.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "kuyrdak": {
+  "receta": "Kuyrdak",
+  "archivo": "kuyrdak.webp",
+  "autor": "Rio Murr from Minsk, Belarus",
+  "licencia": "CC BY-SA 2.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Kazakh_quwyrdaq.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "shelpek": {
+  "receta": "Shelpek",
+  "archivo": "shelpek.webp",
+  "autor": "Ds02006",
+  "licencia": "Public domain",
+  "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "fuente": "https://commons.wikimedia.org/wiki/File:ShelpekKZ1.JPG",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "dolma-azerbaijani": {
+  "receta": "Azerbaijani dolma",
+  "archivo": "dolma-azerbaijani.webp",
+  "autor": "Photo by MrArifnajafov (Photography from the original).",
+  "licencia": "CC BY-SA 3.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Dolma_Azerbaijani.JPG",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "kleicha": {
+  "receta": "Kleicha",
+  "archivo": "kleicha.webp",
+  "autor": "Faisal1904",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Kleicha_(%D9%83%D9%84%D9%8A%D8%AC%D8%A9).jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "shakshuka-tunisian": {
+  "receta": "Tunisian chakchouka",
+  "archivo": "shakshuka-tunisian.webp",
+  "autor": "Junbinhuang",
+  "licencia": "CC BY 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Shakshuka_Dish.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "ojja-merguez": {
+  "receta": "Ojja with merguez",
+  "archivo": "ojja-merguez.webp",
+  "autor": "Sami Mlouhi",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Ojja_merguez_photo1_%D8%B9%D8%AC%D8%A9_%D9%85%D8%B1%D9%82%D8%A7%D8%B2.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "barramundi-on-the-barbie": {
+  "receta": "Grilled barramundi",
+  "archivo": "barramundi-on-the-barbie.webp",
+  "autor": "Buszmail",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Apahap_(Asian_Seabass).jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "afghan-biscuits": {
+  "receta": "Afghan biscuits",
+  "archivo": "afghan-biscuits.webp",
+  "autor": "DrThneed",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Homemade_Afghan_biscuits.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "montreal-bagels": {
+  "receta": "Montreal bagels",
+  "archivo": "montreal-bagels.webp",
+  "autor": "Garyperlman at English Wikipedia",
+  "licencia": "Public domain",
+  "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Bagels-Montreal-REAL.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "api-morado": {
+  "receta": "Api morado",
+  "archivo": "api-morado.webp",
+  "autor": "Gabby Notta",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Api_morado.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "fanesca": {
+  "receta": "Fanesca",
+  "archivo": "fanesca.webp",
+  "autor": "Micah Yoder",
+  "licencia": "Public domain",
+  "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Fanesca.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "kolduny": {
+  "receta": "Kalduny",
+  "archivo": "kolduny.webp",
+  "autor": "Хомелка",
+  "licencia": "CC BY-SA 3.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Kold%C5%ABnai.JPG",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "zemiakove-placky": {
+  "receta": "Zemiakové placky",
+  "archivo": "zemiakove-placky.webp",
+  "autor": "Photo made by Daniel Spils and uploaded to flickr.com",
+  "licencia": "CC BY-SA 2.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Potato_pancakes.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "tufahije": {
+  "receta": "Tufahije",
+  "archivo": "tufahije.webp",
+  "autor": "Miansari66",
+  "licencia": "CC0",
+  "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Tufahije_2.JPG",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "galayet-bandora": {
+  "receta": "Galayet bandora",
+  "archivo": "galayet-bandora.webp",
+  "autor": "Rania al-Bahara",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:%D9%82%D9%84%D8%A7%D9%8A%D8%A9_%D8%A8%D9%86%D8%AF%D9%88%D8%B1%D8%A9.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "koupepia": {
+  "receta": "Koupepia",
+  "archivo": "koupepia.webp",
+  "autor": "Jon Sullivan",
+  "licencia": "Public domain",
+  "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Stuffed_grape_leaves.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "sarmale-moldovenesti": {
+  "receta": "Moldovan sarmale",
+  "archivo": "sarmale-moldovenesti.webp",
+  "autor": "Nicubunu",
+  "licencia": "CC BY-SA 3.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Sarmale_with_mamalig%C4%83.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "boorsok": {
+  "receta": "Boorsok",
+  "archivo": "boorsok.webp",
+  "autor": "Brücke-Osteuropa",
+  "licencia": "Public domain",
+  "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Boortsog_2.JPG",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "ashak": {
+  "receta": "Ashak",
+  "archivo": "ashak.webp",
+  "autor": "Xerxes931",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Afghan_Ashak_dumplings.jpg",
+  "origen": "Wikimedia Commons",
   "verificacion": "correcta"
  }
 }

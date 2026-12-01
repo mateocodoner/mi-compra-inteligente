@@ -90,7 +90,14 @@
  {
   "slug": "tom-yum-goong",
   "nombre": "Tom yum goong",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 78.7,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "4032x3024",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "dal-tadka",
@@ -128,13 +135,14 @@
  {
   "slug": "moussaka",
   "nombre": "Moussaka",
-  "estado": "rechazada_revision",
-  "kb": 79.7,
+  "estado": "ok",
+  "kb": 79.3,
   "ancho": 900,
-  "calidad": 32,
-  "original": "1200x800",
-  "fuera_de_rango": false,
-  "motivo": "no es moussaka: parece tortilla/gratinado de patata"
+  "calidad": 88,
+  "original": "1400x933",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "horiatiki-salata",
@@ -338,13 +346,13 @@
   "slug": "gong-bao-chicken",
   "nombre": "Gong bao chicken",
   "estado": "ok",
-  "kb": 65.0,
+  "kb": 71.7,
   "ancho": 900,
   "calidad": 90,
-  "original": "1200x800",
-  "fuera_de_rango": false,
-  "verificacion": "dudosa",
-  "motivo": "sin cacahuetes: no se reconoce como gong bao"
+  "original": "3008x2000",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "coq-au-vin",
@@ -382,7 +390,14 @@
  {
   "slug": "rinderrouladen",
   "nombre": "Rinderrouladen",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 79.4,
+  "ancho": 900,
+  "calidad": 65,
+  "original": "1360x1603",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "bibimbap",
@@ -520,13 +535,13 @@
   "slug": "feijoada",
   "nombre": "Feijoada",
   "estado": "ok",
-  "kb": 48.2,
+  "kb": 76.2,
   "ancho": 900,
-  "calidad": 90,
-  "original": "1200x800",
-  "fuera_de_rango": false,
-  "verificacion": "dudosa",
-  "motivo": "imagen oscura y borrosa"
+  "calidad": 77,
+  "original": "2560x1920",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "pao-de-queijo",
@@ -850,13 +865,14 @@
  {
   "slug": "kibbeh-nayyeh",
   "nombre": "Kibbeh nayyeh",
-  "estado": "rechazada_revision",
-  "kb": 78.9,
+  "estado": "ok",
+  "kb": 78.2,
   "ancho": 900,
-  "calidad": 78,
-  "original": "1200x800",
-  "fuera_de_rango": false,
-  "motivo": "muestra kibbeh frito; el kibbeh nayyeh es crudo"
+  "calidad": 88,
+  "original": "3377x2252",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "ghormeh-sabzi",
@@ -938,7 +954,14 @@
  {
   "slug": "lasagne-alla-bolognese",
   "nombre": "Lasagne alla bolognese",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 78.7,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "3648x2736",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "palak-paneer",
@@ -1042,10 +1065,14 @@
  {
   "slug": "roti-canai",
   "nombre": "Roti canai",
-  "estado": "revisar_licencia",
-  "licencia": "GFDL",
-  "autor": "Yosri at ms.wikipedia",
-  "url": "https://theunitools.com/recipes/roti-canai.jpg"
+  "estado": "ok",
+  "kb": 75.7,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "4032x3024",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "stamppot",
@@ -1083,7 +1110,14 @@
  {
   "slug": "misir-wat",
   "nombre": "Misir wat",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 77.0,
+  "ancho": 900,
+  "calidad": 76,
+  "original": "4032x3024",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "ropa-vieja",
@@ -1154,13 +1188,14 @@
  {
   "slug": "arepas",
   "nombre": "Arepas",
-  "estado": "rechazada_revision",
-  "kb": 77.7,
+  "estado": "ok",
+  "kb": 47.8,
   "ancho": 900,
-  "calidad": 82,
-  "original": "1200x800",
-  "fuera_de_rango": false,
-  "motivo": "solo masa cruda sobre una plancha, no se ve la arepa"
+  "calidad": 90,
+  "original": "1750x1159",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "ajiaco-bogotano",
@@ -1407,10 +1442,14 @@
  {
   "slug": "karjalanpiirakka",
   "nombre": "Karelian pies",
-  "estado": "revisar_licencia",
-  "licencia": "GFDL 1.2",
-  "autor": "Ralf Roletschek",
-  "url": "https://theunitools.com/recipes/karjalanpiirakka.jpg"
+  "estado": "ok",
+  "kb": 78.6,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "4032x1960",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "irish-stew",
@@ -1459,7 +1498,14 @@
  {
   "slug": "gravlaks",
   "nombre": "Gravlaks",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 78.1,
+  "ancho": 900,
+  "calidad": 82,
+  "original": "3693x2309",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "farikal",
@@ -1651,13 +1697,14 @@
  {
   "slug": "saltenas",
   "nombre": "Salteñas",
-  "estado": "rechazada_revision",
-  "kb": 76.6,
+  "estado": "ok",
+  "kb": 76.5,
   "ancho": 900,
-  "calidad": 82,
-  "original": "1200x800",
-  "fuera_de_rango": false,
-  "motivo": "muestra empanadas colombianas amarillas, no salteñas"
+  "calidad": 83,
+  "original": "3888x2592",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "silpancho",
@@ -1810,7 +1857,14 @@
  {
   "slug": "rupjmaizes-kartojums",
   "nombre": "Rye bread layer dessert",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 72.0,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "2706x2616",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "mulgipuder",
@@ -1952,13 +2006,14 @@
  {
   "slug": "sukuma-wiki",
   "nombre": "Sukuma wiki",
-  "estado": "rechazada_revision",
+  "estado": "ok",
   "kb": 77.9,
   "ancho": 900,
   "calidad": 85,
-  "original": "1200x800",
-  "fuera_de_rango": false,
-  "motivo": "solo verdura cruda en un cuenco; no es el plato terminado"
+  "original": "960x720",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "waakye",
@@ -1997,13 +2052,13 @@
   "slug": "yassa-poulet",
   "nombre": "Chicken yassa",
   "estado": "ok",
-  "kb": 78.3,
+  "kb": 71.5,
   "ancho": 900,
   "calidad": 89,
-  "original": "1200x800",
-  "fuera_de_rango": false,
-  "verificacion": "dudosa",
-  "motivo": "plato muy pequeño y lejano"
+  "original": "2048x1536",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "bobotie",
@@ -2030,7 +2085,14 @@
  {
   "slug": "plokkfiskur",
   "nombre": "Plokkfiskur",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 77.5,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "3648x2736",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "kjotsupa",
@@ -2123,10 +2185,14 @@
  {
   "slug": "meat-pie-australian",
   "nombre": "Australian meat pie",
-  "estado": "revisar_licencia",
-  "licencia": "GFDL 1.2",
-  "autor": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Canon 17-40mm f/4 L",
-  "url": "https://theunitools.com/recipes/meat-pie-australian.jpg"
+  "estado": "ok",
+  "kb": 78.8,
+  "ancho": 900,
+  "calidad": 75,
+  "original": "1080x1080",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "pavlova",
@@ -2296,9 +2362,14 @@
  {
   "slug": "kibbeh-bil-sanieh",
   "nombre": "Kibbeh bil sanieh",
-  "estado": "error",
-  "error": "repetida de kibbeh-nayyeh",
-  "url": "https://theunitools.com/recipes/kibbeh-bil-sanieh.jpg"
+  "estado": "ok",
+  "kb": 79.3,
+  "ancho": 900,
+  "calidad": 42,
+  "original": "2000x1331",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "shuwa",
@@ -2313,12 +2384,26 @@
  {
   "slug": "ful-sudani",
   "nombre": "Sudanese ful",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 79.7,
+  "ancho": 900,
+  "calidad": 69,
+  "original": "3120x4160",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "asida-sudanese",
   "nombre": "Asida with mulah",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 75.1,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1000x569",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "zanzibar-pilau",
@@ -2334,7 +2419,14 @@
  {
   "slug": "ndizi-nyama",
   "nombre": "Ndizi na nyama",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 78.1,
+  "ancho": 900,
+  "calidad": 87,
+  "original": "1536x2048",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "shorshe-ilish",
@@ -2432,7 +2524,14 @@
  {
   "slug": "milanesa-a-la-napolitana",
   "nombre": "Milanesa a la napolitana",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 79.3,
+  "ancho": 900,
+  "calidad": 82,
+  "original": "4000x3000",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "pepian",
@@ -2478,7 +2577,14 @@
  {
   "slug": "doubles",
   "nombre": "Doubles",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 79.2,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "3648x2736",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "callaloo",
@@ -2527,23 +2633,38 @@
  {
   "slug": "zeama",
   "nombre": "Zeamă",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 79.6,
+  "ancho": 900,
+  "calidad": 74,
+  "original": "2885x2925",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "judd-mat-gaardebounen",
   "nombre": "Judd mat Gaardebounen",
-  "estado": "rechazada_revision",
-  "kb": 78.0,
+  "estado": "ok",
+  "kb": 74.4,
   "ancho": 900,
-  "calidad": 81,
-  "original": "1200x800",
-  "fuera_de_rango": false,
-  "motivo": "solo cervezas sobre una mesa; no hay plato"
+  "calidad": 88,
+  "original": "2304x1728",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "gromperekichelcher",
   "nombre": "Gromperekichelcher",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 76.1,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "2761x2389",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "dograma",
@@ -2596,12 +2717,26 @@
  {
   "slug": "machboos",
   "nombre": "Machboos",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 76.8,
+  "ancho": 900,
+  "calidad": 79,
+  "original": "960x720",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "luqaimat",
   "nombre": "Luqaimat",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 57.9,
+  "ancho": 800,
+  "calidad": 90,
+  "original": "800x600",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "murabyan",
@@ -2611,7 +2746,14 @@
  {
   "slug": "harees",
   "nombre": "Harees",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 70.4,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "3648x2736",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "ndole",
@@ -2821,18 +2963,25 @@
   "slug": "ema-datshi",
   "nombre": "Ema datshi",
   "estado": "ok",
-  "kb": 49.2,
+  "kb": 54.6,
   "ancho": 900,
   "calidad": 90,
-  "original": "1200x800",
-  "fuera_de_rango": false,
-  "verificacion": "dudosa",
-  "motivo": "primer plano borroso"
+  "original": "4000x3000",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "jasha-maroo",
   "nombre": "Jasha maroo",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 78.1,
+  "ancho": 900,
+  "calidad": 83,
+  "original": "3072x2304",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "mas-huni",
@@ -2869,7 +3018,14 @@
  {
   "slug": "sadza-ne-nyama",
   "nombre": "Sadza ne nyama",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 75.7,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "2191x3608",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "muriwo-unedovi",
@@ -2890,13 +3046,14 @@
  {
   "slug": "liboke-de-poisson",
   "nombre": "Liboke de poisson",
-  "estado": "rechazada_revision",
-  "kb": 69.6,
+  "estado": "ok",
+  "kb": 79.9,
   "ancho": 900,
-  "calidad": 90,
-  "original": "1200x800",
-  "fuera_de_rango": false,
-  "motivo": "solo un manojo de hojas; no es el plato terminado"
+  "calidad": 85,
+  "original": "4000x2664",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "tigadegena",
@@ -2928,12 +3085,26 @@
  {
   "slug": "melanzane-alla-parmigiana",
   "nombre": "Melanzane alla parmigiana",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 56.1,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "4272x2848",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "hong-shao-rou",
   "nombre": "Hong shao rou",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 77.1,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "2592x1936",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "qingzheng-yu",
@@ -2976,7 +3147,14 @@
  {
   "slug": "tarte-tatin",
   "nombre": "Tarte Tatin",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 79.7,
+  "ancho": 900,
+  "calidad": 34,
+  "original": "2105x1593",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "nikujaga",
@@ -2992,7 +3170,14 @@
  {
   "slug": "chawanmushi",
   "nombre": "Chawanmushi",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 60.4,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1280x960",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "mole-poblano",
@@ -3008,7 +3193,14 @@
  {
   "slug": "cochinita-pibil",
   "nombre": "Cochinita pibil",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 78.6,
+  "ancho": 900,
+  "calidad": 82,
+  "original": "2448x1928",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "iskender-kebab",
@@ -3310,7 +3502,14 @@
  {
   "slug": "joojeh-kabab",
   "nombre": "Joojeh kabab",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 79.7,
+  "ancho": 900,
+  "calidad": 53,
+  "original": "960x698",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "caldo-verde",
@@ -3348,7 +3547,14 @@
  {
   "slug": "soto-ayam",
   "nombre": "Soto ayam",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 77.2,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "2848x2136",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "salo-po-ukrainski",
@@ -3391,7 +3597,14 @@
  {
   "slug": "malabi",
   "nombre": "Malabi",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 46.3,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "4032x3024",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "fattet-hummus",
@@ -3451,15 +3664,26 @@
  {
   "slug": "kunafa",
   "nombre": "Kunafa",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 77.8,
+  "ancho": 900,
+  "calidad": 79,
+  "original": "4080x3072",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "asado-argentino",
   "nombre": "Asado",
-  "estado": "revisar_licencia",
-  "licencia": "Attribution",
-  "autor": "",
-  "url": "https://theunitools.com/recipes/asado-argentino.jpg"
+  "estado": "ok",
+  "kb": 79.1,
+  "ancho": 810,
+  "calidad": 35,
+  "original": "3116x2850",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "alfajores",
@@ -3486,7 +3710,14 @@
  {
   "slug": "sachertorte",
   "nombre": "Sachertorte",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 59.9,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1600x1200",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "halaszle",
@@ -3535,7 +3766,14 @@
  {
   "slug": "toast-skagen",
   "nombre": "Toast Skagen",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 72.2,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "2048x1084",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "appelkaka",
@@ -3606,22 +3844,50 @@
  {
   "slug": "guinness-beef-stew",
   "nombre": "Beef and stout stew",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 74.5,
+  "ancho": 900,
+  "calidad": 86,
+  "original": "3264x2448",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "shurpa",
   "nombre": "Shurpa",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 78.2,
+  "ancho": 900,
+  "calidad": 77,
+  "original": "960x1078",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "chuchvara",
   "nombre": "Chuchvara",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 78.3,
+  "ancho": 900,
+  "calidad": 88,
+  "original": "909x681",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "armenian-tolma",
   "nombre": "Pasuts tolma",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 79.2,
+  "ancho": 900,
+  "calidad": 77,
+  "original": "5232x3790",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "gata",
@@ -3703,7 +3969,14 @@
  {
   "slug": "egusi-soup",
   "nombre": "Egusi soup",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 76.6,
+  "ancho": 900,
+  "calidad": 77,
+  "original": "3135x3024",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "puff-puff",
@@ -3741,7 +4014,14 @@
  {
   "slug": "jamaican-patty",
   "nombre": "Jamaican patties",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 77.8,
+  "ancho": 900,
+  "calidad": 75,
+  "original": "1828x1828",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "rice-and-peas",
@@ -3757,7 +4037,14 @@
  {
   "slug": "ruisleipa",
   "nombre": "Ruisleipä",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 79.4,
+  "ancho": 900,
+  "calidad": 42,
+  "original": "2816x2112",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "poronkaristys",
@@ -3817,12 +4104,26 @@
  {
   "slug": "zuercher-geschnetzeltes",
   "nombre": "Zürcher Geschnetzeltes",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 77.2,
+  "ancho": 900,
+  "calidad": 86,
+  "original": "3264x2448",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "birchermuesli",
   "nombre": "Bircher muesli",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 77.4,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "3872x2576",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "peka",
@@ -3870,10 +4171,14 @@
  {
   "slug": "papanasi",
   "nombre": "Papanași",
-  "estado": "revisar_licencia",
-  "licencia": "(vacía)",
-  "autor": "",
-  "url": "https://theunitools.com/recipes/papanasi.jpg"
+  "estado": "ok",
+  "kb": 79.2,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "3700x2834",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "tarator",
@@ -3905,7 +4210,14 @@
  {
   "slug": "sri-lankan-fish-curry",
   "nombre": "Sri Lankan fish curry",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 79.3,
+  "ancho": 900,
+  "calidad": 76,
+  "original": "1188x892",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "sel-roti",
@@ -3921,7 +4233,14 @@
  {
   "slug": "gundruk-soup",
   "nombre": "Gundruk soup",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 56.4,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "8160x6120",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "haleem",
@@ -4003,9 +4322,14 @@
  {
   "slug": "sancocho-colombiano",
   "nombre": "Colombian sancocho",
-  "estado": "error",
-  "error": "repetida de sancocho-dominicano",
-  "url": "https://theunitools.com/recipes/sancocho-colombiano.jpg"
+  "estado": "ok",
+  "kb": 78.6,
+  "ancho": 900,
+  "calidad": 84,
+  "original": "4482x3369",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "curanto-en-olla",
@@ -4032,19 +4356,38 @@
  {
   "slug": "kuyrdak",
   "nombre": "Kuyrdak",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 80.0,
+  "ancho": 900,
+  "calidad": 63,
+  "original": "1280x960",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "shelpek",
   "nombre": "Shelpek",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 79.4,
+  "ancho": 900,
+  "calidad": 76,
+  "original": "2272x1704",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "dolma-azerbaijani",
   "nombre": "Azerbaijani dolma",
-  "estado": "error",
-  "error": "repetida de dolma-iraqi",
-  "url": "https://theunitools.com/recipes/dolma-azerbaijani.jpg"
+  "estado": "ok",
+  "kb": 77.8,
+  "ancho": 900,
+  "calidad": 83,
+  "original": "4928x3264",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "pakhlava-baku",
@@ -4071,17 +4414,38 @@
  {
   "slug": "kleicha",
   "nombre": "Kleicha",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 77.2,
+  "ancho": 900,
+  "calidad": 80,
+  "original": "1280x720",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "shakshuka-tunisian",
   "nombre": "Tunisian chakchouka",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 80.0,
+  "ancho": 900,
+  "calidad": 74,
+  "original": "1016x763",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "ojja-merguez",
   "nombre": "Ojja with merguez",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 77.6,
+  "ancho": 900,
+  "calidad": 79,
+  "original": "1067x800",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "muhammara",
@@ -4119,12 +4483,26 @@
  {
   "slug": "barramundi-on-the-barbie",
   "nombre": "Grilled barramundi",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 75.7,
+  "ancho": 900,
+  "calidad": 85,
+  "original": "1425x642",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "afghan-biscuits",
   "nombre": "Afghan biscuits",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 78.8,
+  "ancho": 900,
+  "calidad": 62,
+  "original": "960x717",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "whitebait-fritters",
@@ -4145,7 +4523,14 @@
  {
   "slug": "montreal-bagels",
   "nombre": "Montreal bagels",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 77.1,
+  "ancho": 900,
+  "calidad": 75,
+  "original": "1110x892",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "skyr-with-berries",
@@ -4375,7 +4760,14 @@
  {
   "slug": "api-morado",
   "nombre": "Api morado",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 79.4,
+  "ancho": 900,
+  "calidad": 86,
+  "original": "3120x4160",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "ceviche-ecuatoriano",
@@ -4391,7 +4783,14 @@
  {
   "slug": "fanesca",
   "nombre": "Fanesca",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 73.6,
+  "ancho": 900,
+  "calidad": 89,
+  "original": "900x675",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "carimanola",
@@ -4478,7 +4877,14 @@
  {
   "slug": "kolduny",
   "nombre": "Kalduny",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 38.0,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "3872x2592",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "kholodnik",
@@ -4488,7 +4894,14 @@
  {
   "slug": "zemiakove-placky",
   "nombre": "Zemiakové placky",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 79.6,
+  "ancho": 900,
+  "calidad": 77,
+  "original": "2560x1920",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "sladke-buchty",
@@ -4537,7 +4950,14 @@
  {
   "slug": "tufahije",
   "nombre": "Tufahije",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 78.6,
+  "ancho": 900,
+  "calidad": 80,
+  "original": "2816x2112",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "ohridska-pastrmka",
@@ -4651,7 +5071,14 @@
  {
   "slug": "galayet-bandora",
   "nombre": "Galayet bandora",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 77.7,
+  "ancho": 900,
+  "calidad": 76,
+  "original": "2016x1512",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "omani-halwa",
@@ -4717,13 +5144,13 @@
   "slug": "makroud",
   "nombre": "Makroud",
   "estado": "ok",
-  "kb": 76.6,
+  "kb": 78.6,
   "ancho": 900,
-  "calidad": 82,
-  "original": "1200x800",
-  "fuera_de_rango": false,
-  "verificacion": "dudosa",
-  "motivo": "trozos fritos; no se reconoce el makroud"
+  "calidad": 86,
+  "original": "1024x768",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "gurasa",
@@ -4787,7 +5214,14 @@
  {
   "slug": "koupepia",
   "nombre": "Koupepia",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 79.9,
+  "ancho": 900,
+  "calidad": 47,
+  "original": "1000x750",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "lampuki-pie",
@@ -4798,13 +5232,13 @@
   "slug": "imqaret",
   "nombre": "Imqaret",
   "estado": "ok",
-  "kb": 75.3,
+  "kb": 77.1,
   "ancho": 900,
-  "calidad": 83,
-  "original": "1200x800",
-  "fuera_de_rango": false,
-  "verificacion": "dudosa",
-  "motivo": "se ve el postre pero no el imqaret claramente"
+  "calidad": 86,
+  "original": "4000x3000",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "fergese",
@@ -4831,7 +5265,14 @@
  {
   "slug": "sarmale-moldovenesti",
   "nombre": "Moldovan sarmale",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 68.8,
+  "ancho": 900,
+  "calidad": 90,
+  "original": "1800x1200",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "mucenici",
@@ -4858,7 +5299,14 @@
  {
   "slug": "boorsok",
   "nombre": "Boorsok",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 75.8,
+  "ancho": 900,
+  "calidad": 82,
+  "original": "3328x1872",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "tushbera",
@@ -4901,7 +5349,14 @@
  {
   "slug": "ashak",
   "nombre": "Ashak",
-  "estado": "sin_foto_origen"
+  "estado": "ok",
+  "kb": 80.0,
+  "ancho": 900,
+  "calidad": 49,
+  "original": "4032x3024",
+  "origen": "commons",
+  "verificacion": "correcta",
+  "fuera_de_rango": false
  },
  {
   "slug": "bolani",
