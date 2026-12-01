@@ -1,0 +1,5015 @@
+{
+"fuente": "UniTools World Recipes v2.0.0 (CC BY-SA 4.0) https://theunitools.com/en/data",
+"recetas": [
+{
+"slug": "spaghetti-carbonara",
+"nombre": "Spaghetti carbonara",
+"nativo": "Spaghetti alla carbonara",
+"pais": "IT",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/spaghetti-carbonara.jpg",
+"autor": "Amin",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "risotto-alla-milanese",
+"nombre": "Risotto alla milanese",
+"nativo": "Risotto alla milanese",
+"pais": "IT",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/risotto-alla-milanese.jpg",
+"autor": "Tamorlan",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "ratatouille",
+"nombre": "Ratatouille",
+"nativo": "Ratatouille niçoise",
+"pais": "FR",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/ratatouille.jpg",
+"autor": "Jack145945",
+"licencia": "CC0"
+},
+{
+"slug": "french-onion-soup",
+"nombre": "French onion soup",
+"nativo": "Soupe à l'oignon gratinée",
+"pais": "FR",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/french-onion-soup.jpg",
+"autor": "Ludovic Péron",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "borscht",
+"nombre": "Borscht",
+"nativo": null,
+"pais": "RU",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/borscht.jpg",
+"autor": "liz west from Boxborough, MA",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "khachapuri-imeruli",
+"nombre": "Imeretian khachapuri",
+"nativo": "იმერული ხაჭაპური",
+"pais": "GE",
+"categoria": "bread",
+"url": "https://theunitools.com/recipes/khachapuri-imeruli.jpg",
+"autor": "Vyacheslav Argenberg",
+"licencia": "CC BY 4.0"
+},
+{
+"slug": "miso-soup",
+"nombre": "Miso soup",
+"nativo": "味噌汁",
+"pais": "JP",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/miso-soup.jpg",
+"autor": "Ocdp",
+"licencia": "CC0"
+},
+{
+"slug": "guacamole",
+"nombre": "Guacamole",
+"nativo": null,
+"pais": "MX",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/guacamole.jpg",
+"autor": "Missvain",
+"licencia": "CC BY 4.0"
+},
+{
+"slug": "tom-yum-goong",
+"nombre": "Tom yum goong",
+"nativo": "ต้มยำกุ้ง",
+"pais": "TH",
+"categoria": "soup",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "dal-tadka",
+"nombre": "Dal tadka",
+"nativo": "दाल तड़का",
+"pais": "IN",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/dal-tadka.jpg",
+"autor": "Sriyarao22",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "paella-valenciana",
+"nombre": "Paella valenciana",
+"nativo": "Paella valenciana",
+"pais": "ES",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/paella-valenciana.jpg",
+"autor": "Jan Harenburg",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "tortilla-espanola",
+"nombre": "Spanish tortilla",
+"nativo": "Tortilla española",
+"pais": "ES",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/tortilla-espanola.jpg",
+"autor": "Charlie Marchant from UK",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "moussaka",
+"nombre": "Moussaka",
+"nativo": "Μουσακάς",
+"pais": "GR",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/moussaka.jpg",
+"autor": "Original: Cuklev",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "horiatiki-salata",
+"nombre": "Horiatiki salad",
+"nativo": "Χωριάτικη σαλάτα",
+"pais": "GR",
+"categoria": "salad",
+"url": "https://theunitools.com/recipes/horiatiki-salata.jpg",
+"autor": "User:Jpatokal",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "pho-bo",
+"nombre": "Phở bò",
+"nativo": "Phở bò",
+"pais": "VN",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/pho-bo.jpg",
+"autor": "Kenny Louie from Vancouver, Canada",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "banh-mi",
+"nombre": "Bánh mì",
+"nativo": "Bánh mì",
+"pais": "VN",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/banh-mi.jpg",
+"autor": "nsaum75¡שיחת!‎",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "pesto-alla-genovese",
+"nombre": "Pesto alla genovese",
+"nativo": "Pesto alla genovese",
+"pais": "IT",
+"categoria": "sauce",
+"url": "https://theunitools.com/recipes/pesto-alla-genovese.jpg",
+"autor": "Ɱ",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "tacos-al-pastor",
+"nombre": "Tacos al pastor",
+"nativo": "Tacos al pastor",
+"pais": "MX",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/tacos-al-pastor.jpg",
+"autor": "Larry Miller",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "menemen",
+"nombre": "Menemen",
+"nativo": "Menemen",
+"pais": "TR",
+"categoria": "breakfast",
+"url": "https://theunitools.com/recipes/menemen.jpg",
+"autor": "E4024",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "mercimek-corbasi",
+"nombre": "Mercimek çorbası",
+"nativo": "Mercimek çorbası",
+"pais": "TR",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/mercimek-corbasi.jpg",
+"autor": "Stolbovsky",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "khinkali",
+"nombre": "Khinkali",
+"nativo": "ხინკალი",
+"pais": "GE",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/khinkali.jpg",
+"autor": "Luca Bezzi",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "murgh-makhani",
+"nombre": "Butter chicken",
+"nativo": "मुर्ग़ मक्खनी",
+"pais": "IN",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/murgh-makhani.jpg",
+"autor": "Yuvraj Singh 97",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "katsudon",
+"nombre": "Katsudon",
+"nativo": "カツ丼",
+"pais": "JP",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/katsudon.jpg",
+"autor": "Ocdp",
+"licencia": "CC0"
+},
+{
+"slug": "syrniki",
+"nombre": "Syrniki",
+"nativo": "Сырники",
+"pais": "RU",
+"categoria": "breakfast",
+"url": "https://theunitools.com/recipes/syrniki.jpg",
+"autor": "Juerg Vollmer from Zürich, Switzerland ; cut by Off-shell",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "pad-thai",
+"nombre": "Pad thai",
+"nativo": "ผัดไทย",
+"pais": "TH",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/pad-thai.jpg",
+"autor": "Kgbo",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "tiramisu",
+"nombre": "Tiramisu",
+"nativo": "Tiramisù",
+"pais": "IT",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/tiramisu.jpg",
+"autor": "Missvain",
+"licencia": "CC BY 4.0"
+},
+{
+"slug": "gazpacho",
+"nombre": "Gazpacho",
+"nativo": "Gazpacho andaluz",
+"pais": "ES",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/gazpacho.jpg",
+"autor": "Haydn Blackey",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "croquetas-de-jamon",
+"nombre": "Ham croquetas",
+"nativo": "Croquetas de jamón",
+"pais": "ES",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/croquetas-de-jamon.jpg",
+"autor": "Anagoria",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "ceviche",
+"nombre": "Ceviche",
+"nativo": "Cebiche",
+"pais": "PE",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/ceviche.jpg",
+"autor": "Picanteria karol",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "lomo-saltado",
+"nombre": "Lomo saltado",
+"nativo": "Lomo saltado",
+"pais": "PE",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/lomo-saltado.jpg",
+"autor": "WikiHes",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "mapo-tofu",
+"nombre": "Mapo tofu",
+"nativo": "麻婆豆腐",
+"pais": "CN",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/mapo-tofu.jpg",
+"autor": "ZhengZhou",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "gong-bao-chicken",
+"nombre": "Gong bao chicken",
+"nativo": "宫保鸡丁",
+"pais": "CN",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/gong-bao-chicken.jpg",
+"autor": "John Thompson from Iqaluit",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "coq-au-vin",
+"nombre": "Coq au vin",
+"nativo": "Coq au vin",
+"pais": "FR",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/coq-au-vin.jpg",
+"autor": "stevendepolo",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "creme-brulee",
+"nombre": "Crème brûlée",
+"nativo": "Crème brûlée",
+"pais": "FR",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/creme-brulee.jpg",
+"autor": "Takeaway",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "kaesespaetzle",
+"nombre": "Käsespätzle",
+"nativo": "Käsespätzle",
+"pais": "DE",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/kaesespaetzle.jpg",
+"autor": "Takeaway",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "rinderrouladen",
+"nombre": "Rinderrouladen",
+"nativo": "Rinderrouladen",
+"pais": "DE",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "bibimbap",
+"nombre": "Bibimbap",
+"nativo": "비빔밥",
+"pais": "KR",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/bibimbap.jpg",
+"autor": "Sous Chef",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "kimchi-jjigae",
+"nombre": "Kimchi jjigae",
+"nativo": "김치찌개",
+"pais": "KR",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/kimchi-jjigae.jpg",
+"autor": "한국농수산식품유통공사",
+"licencia": "KOGL Type 1"
+},
+{
+"slug": "souvlaki",
+"nombre": "Souvlaki",
+"nativo": "Σουβλάκι",
+"pais": "GR",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/souvlaki.jpg",
+"autor": "EntaXoyas",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "chicken-biryani",
+"nombre": "Chicken biryani",
+"nativo": "बिरयानी",
+"pais": "IN",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/chicken-biryani.jpg",
+"autor": "pelican",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "shoyu-ramen",
+"nombre": "Shoyu ramen",
+"nativo": "醤油ラーメン",
+"pais": "JP",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/shoyu-ramen.jpg",
+"autor": "Miscellaneous contributor",
+"licencia": "CC0"
+},
+{
+"slug": "pierogi-ruskie",
+"nombre": "Pierogi ruskie",
+"nativo": "Pierogi ruskie",
+"pais": "PL",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/pierogi-ruskie.jpg",
+"autor": "MOs810",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "zurek",
+"nombre": "Żurek",
+"nativo": "Żurek",
+"pais": "PL",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/zurek.jpg",
+"autor": "Chris Olszewski",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "sauerbraten",
+"nombre": "Sauerbraten",
+"nativo": "Rheinischer Sauerbraten",
+"pais": "DE",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/sauerbraten.jpg",
+"autor": "Brücke-Osteuropa",
+"licencia": "CC0"
+},
+{
+"slug": "schwaebischer-kartoffelsalat",
+"nombre": "Swabian potato salad",
+"nativo": "Schwäbischer Kartoffelsalat",
+"pais": "DE",
+"categoria": "salad",
+"url": "https://theunitools.com/recipes/schwaebischer-kartoffelsalat.jpg",
+"autor": "Brücke-Osteuropa",
+"licencia": "CC0"
+},
+{
+"slug": "bucatini-all-amatriciana",
+"nombre": "Bucatini all'amatriciana",
+"nativo": "Bucatini all'amatriciana",
+"pais": "IT",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/bucatini-all-amatriciana.jpg",
+"autor": "stu_spivack",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "shakshuka",
+"nombre": "Shakshuka",
+"nativo": "שקשוקה",
+"pais": "IL",
+"categoria": "breakfast",
+"url": "https://theunitools.com/recipes/shakshuka.jpg",
+"autor": "Calliopejen1",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "hummus",
+"nombre": "Hummus",
+"nativo": "חומוס",
+"pais": "IL",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/hummus.jpg",
+"autor": "Silar",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "feijoada",
+"nombre": "Feijoada",
+"nativo": "Feijoada",
+"pais": "BR",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/feijoada.jpg",
+"autor": "Wilfredor",
+"licencia": "CC0"
+},
+{
+"slug": "pao-de-queijo",
+"nombre": "Pão de queijo",
+"nativo": "Pão de queijo",
+"pais": "BR",
+"categoria": "bread",
+"url": "https://theunitools.com/recipes/pao-de-queijo.jpg",
+"autor": "Murilo manzini",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "pad-krapow-moo",
+"nombre": "Pad krapow",
+"nativo": "ผัดกะเพรา",
+"pais": "TH",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/pad-krapow-moo.jpg",
+"autor": "Takeaway",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "gyudon",
+"nombre": "Gyudon",
+"nativo": "牛丼",
+"pais": "JP",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/gyudon.jpg",
+"autor": "Ocdp",
+"licencia": "CC0"
+},
+{
+"slug": "solyanka",
+"nombre": "Meat solyanka",
+"nativo": "Солянка",
+"pais": "RU",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/solyanka.jpg",
+"autor": "Pannet",
+"licencia": "CC BY 4.0"
+},
+{
+"slug": "tagine-de-poulet",
+"nombre": "Chicken tagine with preserved lemon",
+"nativo": "طاجين الدجاج",
+"pais": "MA",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/tagine-de-poulet.jpg",
+"autor": "Foodista",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "harira",
+"nombre": "Harira",
+"nativo": "حريرة",
+"pais": "MA",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/harira.jpg",
+"autor": "Interstates",
+"licencia": "CC BY 3.0"
+},
+{
+"slug": "goulash",
+"nombre": "Goulash",
+"nativo": "Gulyás",
+"pais": "HU",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/goulash.jpg",
+"autor": "Silar",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "langos",
+"nombre": "Lángos",
+"nativo": "Lángos",
+"pais": "HU",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/langos.jpg",
+"autor": "sikeri",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "fish-and-chips",
+"nombre": "Fish and chips",
+"nativo": "Fish and chips",
+"pais": "GB",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/fish-and-chips.jpg",
+"autor": "Matthias Meckel",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "shepherds-pie",
+"nombre": "Shepherd's pie",
+"nativo": "Shepherd's pie",
+"pais": "GB",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/shepherds-pie.jpg",
+"autor": "JIP",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "wiener-schnitzel",
+"nombre": "Wiener Schnitzel",
+"nativo": "Wiener Schnitzel",
+"pais": "AT",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/wiener-schnitzel.jpg",
+"autor": "Kobako",
+"licencia": "CC BY-SA 2.5"
+},
+{
+"slug": "apfelstrudel",
+"nombre": "Apfelstrudel",
+"nativo": "Apfelstrudel",
+"pais": "AT",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/apfelstrudel.jpg",
+"autor": "Burkhard Mücke",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "bacalhau-a-bras",
+"nombre": "Bacalhau à brás",
+"nativo": "Bacalhau à Brás",
+"pais": "PT",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/bacalhau-a-bras.jpg",
+"autor": "MollySVH",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "pastel-de-nata",
+"nombre": "Pastel de nata",
+"nativo": "Pastel de nata",
+"pais": "PT",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/pastel-de-nata.jpg",
+"autor": "fw42 from Germany",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "empanadas-argentinas",
+"nombre": "Argentinian empanadas",
+"nativo": "Empanadas argentinas",
+"pais": "AR",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/empanadas-argentinas.jpg",
+"autor": "E4024",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "chimichurri",
+"nombre": "Chimichurri",
+"nativo": "Chimichurri",
+"pais": "AR",
+"categoria": "sauce",
+"url": "https://theunitools.com/recipes/chimichurri.jpg",
+"autor": "Gveret Tered",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "nasi-goreng",
+"nombre": "Nasi goreng",
+"nativo": "Nasi goreng",
+"pais": "ID",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/nasi-goreng.jpg",
+"autor": "shankar s. from Dubai, united arab emirates",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "rendang",
+"nombre": "Rendang",
+"nativo": "Rendang",
+"pais": "ID",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/rendang.jpg",
+"autor": "S Kartika",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "adobo",
+"nombre": "Chicken adobo",
+"nativo": "Adobo",
+"pais": "PH",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/adobo.jpg",
+"autor": "Joy D. Ganaden",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "sinigang",
+"nombre": "Sinigang",
+"nativo": "Sinigang",
+"pais": "PH",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/sinigang.jpg",
+"autor": "Jessartcam",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "borshch-ukrainskyi",
+"nombre": "Ukrainian borscht with pampushky",
+"nativo": "Український борщ",
+"pais": "UA",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/borshch-ukrainskyi.jpg",
+"autor": "Juerg Vollmer from Zürich, Schweiz",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "varenyky-z-vyshnyamy",
+"nombre": "Cherry varenyky",
+"nativo": "Вареники з вишнями",
+"pais": "UA",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/varenyky-z-vyshnyamy.jpg",
+"autor": "Maksym Kozlenko",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "svickova",
+"nombre": "Svíčková na smetaně",
+"nativo": "Svíčková na smetaně",
+"pais": "CZ",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/svickova.jpg",
+"autor": "Draceane",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "trdelnik",
+"nombre": "Trdelník",
+"nativo": "Trdelník",
+"pais": "CZ",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/trdelnik.jpg",
+"autor": "Tamorlan",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "koettbullar",
+"nombre": "Köttbullar",
+"nativo": "Köttbullar",
+"pais": "SE",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/koettbullar.jpg",
+"autor": "Number55",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "kanelbullar",
+"nombre": "Kanelbullar",
+"nativo": "Kanelbullar",
+"pais": "SE",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/kanelbullar.jpg",
+"autor": "Andy Li",
+"licencia": "CC0"
+},
+{
+"slug": "koshari",
+"nombre": "Koshari",
+"nativo": "كشري",
+"pais": "EG",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/koshari.jpg",
+"autor": "Basma",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "ful-medames",
+"nombre": "Ful medames",
+"nativo": "فول مدمس",
+"pais": "EG",
+"categoria": "breakfast",
+"url": "https://theunitools.com/recipes/ful-medames.jpg",
+"autor": "Abdullah Geelah",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "tabbouleh",
+"nombre": "Tabbouleh",
+"nativo": "تبولة",
+"pais": "LB",
+"categoria": "salad",
+"url": "https://theunitools.com/recipes/tabbouleh.jpg",
+"autor": "Miansari66",
+"licencia": "CC0"
+},
+{
+"slug": "kibbeh-nayyeh",
+"nombre": "Kibbeh nayyeh",
+"nativo": "كبة نية",
+"pais": "LB",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/kibbeh-nayyeh.jpg",
+"autor": "Bazel",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "ghormeh-sabzi",
+"nombre": "Ghormeh sabzi",
+"nativo": "قورمه‌سبزی",
+"pais": "IR",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/ghormeh-sabzi.jpg",
+"autor": "Amin Majidi",
+"licencia": "CC0"
+},
+{
+"slug": "tahdig",
+"nombre": "Tahdig",
+"nativo": "ته‌دیگ",
+"pais": "IR",
+"categoria": "side",
+"url": "https://theunitools.com/recipes/tahdig.jpg",
+"autor": "Tamorlan",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "plov-uzbekskiy",
+"nombre": "Uzbek plov",
+"nativo": "Palov",
+"pais": "UZ",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/plov-uzbekskiy.jpg",
+"autor": "Ji-Elle",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "samsa",
+"nombre": "Samsa",
+"nativo": "Somsa",
+"pais": "UZ",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/samsa.jpg",
+"autor": "Ji-Elle",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "clam-chowder",
+"nombre": "New England clam chowder",
+"nativo": "New England clam chowder",
+"pais": "US",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/clam-chowder.jpg",
+"autor": "Famartin",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "buffalo-wings",
+"nombre": "Buffalo wings",
+"nativo": "Buffalo wings",
+"pais": "US",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/buffalo-wings.jpg",
+"autor": "Willis Lam",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "pizza-margherita",
+"nombre": "Pizza margherita",
+"nativo": "Pizza margherita",
+"pais": "IT",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/pizza-margherita.jpg",
+"autor": "Dale Cruse from San Francisco, CA, USA",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "lasagne-alla-bolognese",
+"nombre": "Lasagne alla bolognese",
+"nativo": "Lasagne alla bolognese",
+"pais": "IT",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "palak-paneer",
+"nombre": "Palak paneer",
+"nativo": "पालक पनीर",
+"pais": "IN",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/palak-paneer.jpg",
+"autor": "Lopanayak",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "samosa",
+"nombre": "Samosa",
+"nativo": "समोसा",
+"pais": "IN",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/samosa.jpg",
+"autor": "Gaurav Dhwaj Khadka",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "jiaozi",
+"nombre": "Jiaozi dumplings",
+"nativo": "饺子",
+"pais": "CN",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/jiaozi.jpg",
+"autor": "David Pursehouse from Kawasaki, Japan",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "yangzhou-fried-rice",
+"nombre": "Yangzhou fried rice",
+"nativo": "扬州炒饭",
+"pais": "CN",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/yangzhou-fried-rice.jpg",
+"autor": "Ceeseven",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "chiles-en-nogada",
+"nombre": "Chiles rellenos",
+"nativo": "Chiles rellenos",
+"pais": "MX",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/chiles-en-nogada.jpg",
+"autor": "Koffermejia",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "pozole-rojo",
+"nombre": "Pozole rojo",
+"nativo": "Pozole rojo",
+"pais": "MX",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/pozole-rojo.jpg",
+"autor": "Ivette Degollado",
+"licencia": "CC0"
+},
+{
+"slug": "nihari",
+"nombre": "Nihari",
+"nativo": "نہاری",
+"pais": "PK",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/nihari.jpg",
+"autor": "Sm faysal",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "chapli-kebab",
+"nombre": "Chapli kebab",
+"nativo": "چپلی کباب",
+"pais": "PK",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/chapli-kebab.jpg",
+"autor": "Murcotipton",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "laksa-lemak",
+"nombre": "Laksa lemak",
+"nativo": "Laksa lemak",
+"pais": "MY",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/laksa-lemak.jpg",
+"autor": "Alpha from Melbourne, Australia",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "roti-canai",
+"nombre": "Roti canai",
+"nativo": "Roti canai",
+"pais": "MY",
+"categoria": "bread",
+"url": "https://theunitools.com/recipes/roti-canai.jpg",
+"autor": "Yosri at ms.wikipedia",
+"licencia": "GFDL"
+},
+{
+"slug": "stamppot",
+"nombre": "Stamppot",
+"nativo": "Stamppot boerenkool",
+"pais": "NL",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/stamppot.jpg",
+"autor": "Takeaway",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "poffertjes",
+"nombre": "Poffertjes",
+"nativo": "Poffertjes",
+"pais": "NL",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/poffertjes.jpg",
+"autor": "Illustratedjc",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "doro-wat",
+"nombre": "Doro wat",
+"nativo": "ዶሮ ወጥ",
+"pais": "ET",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/doro-wat.jpg",
+"autor": "USDAgov",
+"licencia": "Public domain"
+},
+{
+"slug": "misir-wat",
+"nombre": "Misir wat",
+"nativo": "ምስር ወጥ",
+"pais": "ET",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "ropa-vieja",
+"nombre": "Ropa vieja",
+"nativo": "Ropa vieja",
+"pais": "CU",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/ropa-vieja.jpg",
+"autor": "Marc Averette",
+"licencia": "Public domain"
+},
+{
+"slug": "moros-y-cristianos",
+"nombre": "Moros y cristianos",
+"nativo": "Moros y cristianos",
+"pais": "CU",
+"categoria": "side",
+"url": "https://theunitools.com/recipes/moros-y-cristianos.jpg",
+"autor": "Sarang",
+"licencia": "Public domain"
+},
+{
+"slug": "jerk-chicken",
+"nombre": "Jerk chicken",
+"nativo": "Jerk chicken",
+"pais": "JM",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/jerk-chicken.jpg",
+"autor": "Marie from Malang, East Java, Indonesia",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "ackee-and-saltfish",
+"nombre": "Ackee and saltfish",
+"nativo": "Ackee and saltfish",
+"pais": "JM",
+"categoria": "breakfast",
+"url": "https://theunitools.com/recipes/ackee-and-saltfish.jpg",
+"autor": "gailf548 from New York State, USA",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "jollof-rice",
+"nombre": "Jollof rice",
+"nativo": "Jollof rice",
+"pais": "NG",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/jollof-rice.jpg",
+"autor": "Noahalorwu",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "suya",
+"nombre": "Suya",
+"nativo": "Suya",
+"pais": "NG",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/suya.jpg",
+"autor": "WhisperToMe",
+"licencia": "CC0"
+},
+{
+"slug": "arepas",
+"nombre": "Arepas",
+"nativo": "Arepas",
+"pais": "CO",
+"categoria": "bread",
+"url": "https://theunitools.com/recipes/arepas.jpg",
+"autor": "David Adam Kess",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "ajiaco-bogotano",
+"nombre": "Ajiaco bogotano",
+"nativo": "Ajiaco bogotano",
+"pais": "CO",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/ajiaco-bogotano.jpg",
+"autor": "Mauricio Giraldo from Bogotá, Colombia",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "quiche-lorraine",
+"nombre": "Quiche lorraine",
+"nativo": "Quiche lorraine",
+"pais": "FR",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/quiche-lorraine.jpg",
+"autor": "Ghouston",
+"licencia": "CC0"
+},
+{
+"slug": "croissant",
+"nombre": "Croissant",
+"nativo": "Croissant",
+"pais": "FR",
+"categoria": "bread",
+"url": "https://theunitools.com/recipes/croissant.jpg",
+"autor": "Sarah Stierch",
+"licencia": "CC BY 4.0"
+},
+{
+"slug": "tempura",
+"nombre": "Tempura",
+"nativo": "天ぷら",
+"pais": "JP",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/tempura.jpg",
+"autor": "Yaco*",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "okonomiyaki",
+"nombre": "Okonomiyaki",
+"nativo": "お好み焼き",
+"pais": "JP",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/okonomiyaki.jpg",
+"autor": "ume-y",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "lahmacun",
+"nombre": "Lahmacun",
+"nativo": "Lahmacun",
+"pais": "TR",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/lahmacun.jpg",
+"autor": "No machine-readable author provided. Rainer Zenz assumed (based on copyright claims).",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "baklava",
+"nombre": "Baklava",
+"nativo": "Baklava",
+"pais": "TR",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/baklava.jpg",
+"autor": "Sakaman",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "spanakopita",
+"nombre": "Spanakopita",
+"nativo": "Σπανακόπιτα",
+"pais": "GR",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/spanakopita.jpg",
+"autor": "Jaume Escofet from London, UK",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "patatas-bravas",
+"nombre": "Patatas bravas",
+"nativo": "Patatas bravas",
+"pais": "ES",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/patatas-bravas.jpg",
+"autor": "Krista",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "momo",
+"nombre": "Momo",
+"nativo": "मम:",
+"pais": "NP",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/momo.jpg",
+"autor": "Kushal Goyal",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "dal-bhat",
+"nombre": "Dal bhat",
+"nativo": "दाल भात",
+"pais": "NP",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/dal-bhat.jpg",
+"autor": "Gaurav Dhwaj Khadka",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "kottu-roti",
+"nombre": "Kottu roti",
+"nativo": "කොත්තු රොටි",
+"pais": "LK",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/kottu-roti.jpg",
+"autor": "Dan arndt",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "pol-sambol",
+"nombre": "Pol sambol",
+"nativo": "පොල් සම්බෝල",
+"pais": "LK",
+"categoria": "sauce",
+"url": "https://theunitools.com/recipes/pol-sambol.jpg",
+"autor": "Dan arndt",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "cevapi",
+"nombre": "Ćevapi",
+"nativo": "Ћевапи",
+"pais": "RS",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/cevapi.jpg",
+"autor": "Christian Paul from Vancouver, Canada",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "ajvar",
+"nombre": "Ajvar",
+"nativo": "Ајвар",
+"pais": "RS",
+"categoria": "sauce",
+"url": "https://theunitools.com/recipes/ajvar.jpg",
+"autor": "Off-shell",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "frikadeller",
+"nombre": "Frikadeller",
+"nativo": "Frikadeller",
+"pais": "DK",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/frikadeller.jpg",
+"autor": "Nillerdk",
+"licencia": "CC BY 3.0"
+},
+{
+"slug": "smorrebrod",
+"nombre": "Smørrebrød",
+"nativo": "Smørrebrød",
+"pais": "DK",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/smorrebrod.jpg",
+"autor": "User:Nillerdk",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "sarmale",
+"nombre": "Sarmale",
+"nativo": "Sarmale",
+"pais": "RO",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/sarmale.jpg",
+"autor": "Andrei",
+"licencia": "CC0"
+},
+{
+"slug": "mamaliga",
+"nombre": "Mămăligă",
+"nativo": "Mămăligă",
+"pais": "RO",
+"categoria": "side",
+"url": "https://theunitools.com/recipes/mamaliga.jpg",
+"autor": "",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "shopska-salata",
+"nombre": "Shopska salad",
+"nativo": "Шопска салата",
+"pais": "BG",
+"categoria": "salad",
+"url": "https://theunitools.com/recipes/shopska-salata.jpg",
+"autor": "Popo le Chien",
+"licencia": "CC0"
+},
+{
+"slug": "banitsa",
+"nombre": "Banitsa",
+"nativo": "Баница",
+"pais": "BG",
+"categoria": "breakfast",
+"url": "https://theunitools.com/recipes/banitsa.jpg",
+"autor": "Sheku80",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "lohikeitto",
+"nombre": "Lohikeitto",
+"nativo": "Lohikeitto",
+"pais": "FI",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/lohikeitto.jpg",
+"autor": "aiko99ann",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "karjalanpiirakka",
+"nombre": "Karelian pies",
+"nativo": "Karjalanpiirakka",
+"pais": "FI",
+"categoria": "bread",
+"url": "https://theunitools.com/recipes/karjalanpiirakka.jpg",
+"autor": "Ralf Roletschek",
+"licencia": "GFDL 1.2"
+},
+{
+"slug": "irish-stew",
+"nombre": "Irish stew",
+"nativo": "Irish stew",
+"pais": "IE",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/irish-stew.jpg",
+"autor": "A Healthier Michigan from Detroit, United States",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "soda-bread",
+"nombre": "Soda bread",
+"nativo": "Soda bread",
+"pais": "IE",
+"categoria": "bread",
+"url": "https://theunitools.com/recipes/soda-bread.jpg",
+"autor": "Jim Lukach",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "crni-rizot",
+"nombre": "Black risotto",
+"nativo": "Crni rižot",
+"pais": "HR",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/crni-rizot.jpg",
+"autor": "Sumit Surai",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "zagorski-strukli",
+"nombre": "Zagorje štrukli",
+"nativo": "Zagorski štrukli",
+"pais": "HR",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/zagorski-strukli.jpg",
+"autor": "Bonč",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "gravlaks",
+"nombre": "Gravlaks",
+"nativo": "Gravlaks",
+"pais": "NO",
+"categoria": "snack",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "farikal",
+"nombre": "Fårikål",
+"nativo": "Fårikål",
+"pais": "NO",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/farikal.jpg",
+"autor": "Jarvin",
+"licencia": "CC BY 3.0"
+},
+{
+"slug": "moules-marinieres",
+"nombre": "Moules marinières",
+"nativo": "Moules marinières",
+"pais": "BE",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/moules-marinieres.jpg",
+"autor": "Archangel12",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "carbonade-flamande",
+"nombre": "Carbonade flamande",
+"nativo": "Carbonade flamande",
+"pais": "BE",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/carbonade-flamande.jpg",
+"autor": "Jiel Beaumadier",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "fondue-moitie-moitie",
+"nombre": "Cheese fondue",
+"nativo": "Fondue moitié-moitié",
+"pais": "CH",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/fondue-moitie-moitie.jpg",
+"autor": "JHG (Julien29)",
+"licencia": "Public domain"
+},
+{
+"slug": "roesti",
+"nombre": "Rösti",
+"nativo": "Rösti",
+"pais": "CH",
+"categoria": "side",
+"url": "https://theunitools.com/recipes/roesti.jpg",
+"autor": "Benutzer:Mussklprozz",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "ghapama",
+"nombre": "Ghapama",
+"nativo": "Ղափամա",
+"pais": "AM",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/ghapama.jpg",
+"autor": "Benoît Prieur",
+"licencia": "CC0"
+},
+{
+"slug": "spas",
+"nombre": "Spas",
+"nativo": "Սպաս",
+"pais": "AM",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/spas.jpg",
+"autor": "Hakskdnsnsnnd",
+"licencia": "CC0"
+},
+{
+"slug": "shah-plov",
+"nombre": "Shah plov",
+"nativo": "Şah plov",
+"pais": "AZ",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/shah-plov.jpg",
+"autor": "Tubus",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "kufta-bozbash",
+"nombre": "Kufta bozbash",
+"nativo": "Küftə bozbaş",
+"pais": "AZ",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/kufta-bozbash.jpg",
+"autor": "NurlanLalaev",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "beshbarmak",
+"nombre": "Beshbarmak",
+"nativo": "Бесбармақ",
+"pais": "KZ",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/beshbarmak.jpg",
+"autor": "Igors Jefimovs",
+"licencia": "CC BY 3.0"
+},
+{
+"slug": "baursaki",
+"nombre": "Baursak",
+"nativo": "Бауырсақ",
+"pais": "KZ",
+"categoria": "bread",
+"url": "https://theunitools.com/recipes/baursaki.jpg",
+"autor": "Brücke-Osteuropa",
+"licencia": "Public domain"
+},
+{
+"slug": "bryndzove-halusky",
+"nombre": "Bryndzové halušky",
+"nativo": "Bryndzové halušky",
+"pais": "SK",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/bryndzove-halusky.jpg",
+"autor": "Gregory finster",
+"licencia": "CC0"
+},
+{
+"slug": "kapustnica",
+"nombre": "Kapustnica",
+"nativo": "Kapustnica",
+"pais": "SK",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/kapustnica.jpg",
+"autor": "Auctor quaerendae",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "pastel-de-choclo",
+"nombre": "Pastel de choclo",
+"nativo": "Pastel de choclo",
+"pais": "CL",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/pastel-de-choclo.jpg",
+"autor": "Paloma Baytelman from Santiago, Chile",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "empanadas-de-pino",
+"nombre": "Empanadas de pino",
+"nativo": "Empanadas de pino",
+"pais": "CL",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/empanadas-de-pino.jpg",
+"autor": "Valeta",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "pabellon-criollo",
+"nombre": "Pabellón criollo",
+"nativo": "Pabellón criollo",
+"pais": "VE",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/pabellon-criollo.jpg",
+"autor": "Wilfredor",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "cachapas",
+"nombre": "Cachapas",
+"nativo": "Cachapas",
+"pais": "VE",
+"categoria": "breakfast",
+"url": "https://theunitools.com/recipes/cachapas.jpg",
+"autor": "Rjcastillo",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "saltenas",
+"nombre": "Salteñas",
+"nativo": "Salteñas",
+"pais": "BO",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/saltenas.jpg",
+"autor": "Francesc Fort",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "silpancho",
+"nombre": "Silpancho",
+"nativo": "Silpancho",
+"pais": "BO",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/silpancho.jpg",
+"autor": "Mashi Rosas",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "encebollado",
+"nombre": "Encebollado",
+"nativo": "Encebollado",
+"pais": "EC",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/encebollado.jpg",
+"autor": "Ministerio de Turismo Ecuador from Ecuador",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "llapingachos",
+"nombre": "Llapingachos",
+"nativo": "Llapingachos",
+"pais": "EC",
+"categoria": "side",
+"url": "https://theunitools.com/recipes/llapingachos.jpg",
+"autor": "young shanahan from Bratislava, Slovakia",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "masgouf",
+"nombre": "Masgouf",
+"nativo": "مسكوف",
+"pais": "IQ",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/masgouf.jpg",
+"autor": "Hill93",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "dolma-iraqi",
+"nombre": "Iraqi dolma",
+"nativo": "دولمة",
+"pais": "IQ",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/dolma-iraqi.jpg",
+"autor": "Violetamyftari",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "mansaf",
+"nombre": "Mansaf",
+"nativo": "منسف",
+"pais": "JO",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/mansaf.jpg",
+"autor": "Jktab",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "maqluba",
+"nombre": "Maqluba",
+"nativo": "مقلوبة",
+"pais": "JO",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/maqluba.jpg",
+"autor": "Arafataslan",
+"licencia": "Public domain"
+},
+{
+"slug": "brik",
+"nombre": "Brik",
+"nativo": "بريك",
+"pais": "TN",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/brik.jpg",
+"autor": "Souad Anane Lesina",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "shakshuka-tunisienne",
+"nombre": "Tunisian lablabi",
+"nativo": "لبلابي",
+"pais": "TN",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/shakshuka-tunisienne.jpg",
+"autor": "Sami Mlouhi",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "couscous-algerien",
+"nombre": "Algerian couscous",
+"nativo": "كسكس",
+"pais": "DZ",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/couscous-algerien.jpg",
+"autor": "Slothtysloth",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "chorba-frik",
+"nombre": "Chorba frik",
+"nativo": "شوربة فريك",
+"pais": "DZ",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/chorba-frik.jpg",
+"autor": "Gillgaramond",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "cepelinai",
+"nombre": "Cepelinai",
+"nativo": "Cepelinai",
+"pais": "LT",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/cepelinai.jpg",
+"autor": "Diliff",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "saltibarsciai",
+"nombre": "Šaltibarščiai",
+"nativo": "Šaltibarščiai",
+"pais": "LT",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/saltibarsciai.jpg",
+"autor": "User:TreasuryTag",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "pelekie-zirni-ar-speki",
+"nombre": "Grey peas with speck",
+"nativo": "Pelēkie zirņi ar speķi",
+"pais": "LV",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "rupjmaizes-kartojums",
+"nombre": "Rye bread layer dessert",
+"nativo": "Rupjmaizes kārtojums",
+"pais": "LV",
+"categoria": "dessert",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "mulgipuder",
+"nombre": "Mulgipuder",
+"nativo": "Mulgipuder",
+"pais": "EE",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/mulgipuder.jpg",
+"autor": "M0d3M",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "kama",
+"nombre": "Kama",
+"nativo": "Kama",
+"pais": "EE",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/kama.jpg",
+"autor": "Tappinen",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "draniki",
+"nombre": "Draniki",
+"nativo": "Дранікі",
+"pais": "BY",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/draniki.jpg",
+"autor": "Photo made by Daniel Spils and uploaded to flickr.com",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "machanka",
+"nombre": "Machanka",
+"nativo": "Мачанка",
+"pais": "BY",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "mohinga",
+"nombre": "Mohinga",
+"nativo": "မုန့်ဟင်းခါး",
+"pais": "MM",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/mohinga.jpg",
+"autor": "Charles Haynes",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "lahpet-thoke",
+"nombre": "Lahpet thoke",
+"nativo": "လက်ဖက်သုပ်",
+"pais": "MM",
+"categoria": "salad",
+"url": "https://theunitools.com/recipes/lahpet-thoke.jpg",
+"autor": "Wagaung",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "fish-amok",
+"nombre": "Fish amok",
+"nativo": "អាម៉ុកត្រី",
+"pais": "KH",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/fish-amok.jpg",
+"autor": "sharonang",
+"licencia": "CC0"
+},
+{
+"slug": "lok-lak",
+"nombre": "Lok lak",
+"nativo": "ឡុកឡាក់",
+"pais": "KH",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/lok-lak.jpg",
+"autor": "Alexandersingh9",
+"licencia": "CC0"
+},
+{
+"slug": "hainanese-chicken-rice",
+"nombre": "Hainanese chicken rice",
+"nativo": "海南鸡饭",
+"pais": "SG",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/hainanese-chicken-rice.jpg",
+"autor": "No machine-readable author provided. Terence assumed (based on copyright claims).",
+"licencia": "CC BY 2.5"
+},
+{
+"slug": "chilli-crab",
+"nombre": "Chilli crab",
+"nativo": "辣椒螃蟹",
+"pais": "SG",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/chilli-crab.jpg",
+"autor": "megawatts86",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "lu-rou-fan",
+"nombre": "Lu rou fan",
+"nativo": "滷肉飯",
+"pais": "TW",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/lu-rou-fan.jpg",
+"autor": "Jzest",
+"licencia": "CC BY-SA 2.5"
+},
+{
+"slug": "beef-noodle-soup-taiwan",
+"nombre": "Taiwanese beef noodle soup",
+"nativo": "牛肉麵",
+"pais": "TW",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/beef-noodle-soup-taiwan.jpg",
+"autor": "MDRX",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "nyama-choma",
+"nombre": "Nyama choma",
+"nativo": "Nyama choma",
+"pais": "KE",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/nyama-choma.jpg",
+"autor": "Samuel Kiongo",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "sukuma-wiki",
+"nombre": "Sukuma wiki",
+"nativo": "Sukuma wiki",
+"pais": "KE",
+"categoria": "side",
+"url": "https://theunitools.com/recipes/sukuma-wiki.jpg",
+"autor": "Nana Pearls",
+"licencia": "CC0"
+},
+{
+"slug": "waakye",
+"nombre": "Waakye",
+"nativo": "Waakye",
+"pais": "GH",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/waakye.jpg",
+"autor": "daSupremo",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "banku-with-tilapia",
+"nombre": "Banku with tilapia",
+"nativo": "Banku",
+"pais": "GH",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/banku-with-tilapia.jpg",
+"autor": "sshreeves",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "thieboudienne",
+"nombre": "Thieboudienne",
+"nativo": "Ceebu jën",
+"pais": "SN",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/thieboudienne.jpg",
+"autor": "Dormeroom1",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "yassa-poulet",
+"nombre": "Chicken yassa",
+"nativo": "Yassa ginaar",
+"pais": "SN",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/yassa-poulet.jpg",
+"autor": "Ajocom",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "bobotie",
+"nombre": "Bobotie",
+"nativo": "Bobotie",
+"pais": "ZA",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/bobotie.jpg",
+"autor": "Olga Ernst",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "chakalaka",
+"nombre": "Chakalaka",
+"nativo": "Chakalaka",
+"pais": "ZA",
+"categoria": "side",
+"url": "https://theunitools.com/recipes/chakalaka.jpg",
+"autor": "philipp from cape town, south africa",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "plokkfiskur",
+"nombre": "Plokkfiskur",
+"nativo": "Plokkfiskur",
+"pais": "IS",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "kjotsupa",
+"nombre": "Kjötsúpa",
+"nativo": "Kjötsúpa",
+"pais": "IS",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/kjotsupa.jpg",
+"autor": "Ypsilon from Finland",
+"licencia": "CC0"
+},
+{
+"slug": "potica",
+"nombre": "Potica",
+"nativo": "Potica",
+"pais": "SI",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/potica.jpg",
+"autor": "SaraKHintz",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "jota",
+"nombre": "Jota",
+"nativo": "Jota",
+"pais": "SI",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/jota.jpg",
+"autor": "Petar43",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "bosanski-lonac",
+"nombre": "Bosanski lonac",
+"nativo": "Bosanski lonac",
+"pais": "BA",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/bosanski-lonac.jpg",
+"autor": "Kami at German Wikipedia",
+"licencia": "Public domain"
+},
+{
+"slug": "burek-bosanski",
+"nombre": "Bosnian burek",
+"nativo": "Burek",
+"pais": "BA",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/burek-bosanski.jpg",
+"autor": "",
+"licencia": "CC BY-SA 2.5"
+},
+{
+"slug": "tavce-gravce",
+"nombre": "Tavče gravče",
+"nativo": "Тавче гравче",
+"pais": "MK",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/tavce-gravce.jpg",
+"autor": "Oliver Manev",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "selsko-meso",
+"nombre": "Selsko meso",
+"nativo": "Селско месо",
+"pais": "MK",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/selsko-meso.jpg",
+"autor": "MadMona",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "lamingtons",
+"nombre": "Lamingtons",
+"nativo": "Lamingtons",
+"pais": "AU",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/lamingtons.jpg",
+"autor": "Coastal.culture.vulture",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "meat-pie-australian",
+"nombre": "Australian meat pie",
+"nativo": "Meat pie",
+"pais": "AU",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/meat-pie-australian.jpg",
+"autor": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Canon 17-40mm f/4 L",
+"licencia": "GFDL 1.2"
+},
+{
+"slug": "pavlova",
+"nombre": "Pavlova",
+"nativo": "Pavlova",
+"pais": "NZ",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/pavlova.jpg",
+"autor": "Hazel Fowler",
+"licencia": "Public domain"
+},
+{
+"slug": "hangi-style-chicken",
+"nombre": "Hāngī-style chicken",
+"nativo": "Hāngī",
+"pais": "NZ",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/hangi-style-chicken.jpg",
+"autor": "Einalem",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "poutine",
+"nombre": "Poutine",
+"nativo": "Poutine",
+"pais": "CA",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/poutine.jpg",
+"autor": "Camelia.boban",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "tourtiere",
+"nombre": "Tourtière",
+"nativo": "Tourtière",
+"pais": "CA",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/tourtiere.jpg",
+"autor": "St. Lawrence restaurant",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "gallo-pinto",
+"nombre": "Gallo pinto",
+"nativo": "Gallo pinto",
+"pais": "CR",
+"categoria": "breakfast",
+"url": "https://theunitools.com/recipes/gallo-pinto.jpg",
+"autor": "C T Johansson",
+"licencia": "CC BY 3.0"
+},
+{
+"slug": "casado",
+"nombre": "Casado",
+"nativo": "Casado",
+"pais": "CR",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/casado.jpg",
+"autor": "Grendelkhan",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "buuz",
+"nombre": "Buuz",
+"nativo": "Бууз",
+"pais": "MN",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/buuz.jpg",
+"autor": "Mizu_Basyo",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "tsuivan",
+"nombre": "Tsuivan",
+"nativo": "Цуйван",
+"pais": "MN",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/tsuivan.jpg",
+"autor": "Marcin Konsek",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "beshbarmak-kyrgyz",
+"nombre": "Kyrgyz beshbarmak",
+"nativo": "Бешбармак",
+"pais": "KG",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/beshbarmak-kyrgyz.jpg",
+"autor": "Pannet",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "lagman",
+"nombre": "Lagman",
+"nativo": "Лагман",
+"pais": "KG",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/lagman.jpg",
+"autor": "Svetlov Artem",
+"licencia": "CC BY 4.0"
+},
+{
+"slug": "kurutob",
+"nombre": "Qurutob",
+"nativo": "Қурутоб",
+"pais": "TJ",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/kurutob.jpg",
+"autor": "Ibrahim Rustamov",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "oshi-plov-tajik",
+"nombre": "Tajik oshi palav",
+"nativo": "Оши палав",
+"pais": "TJ",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/oshi-plov-tajik.jpg",
+"autor": "GeoO",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "kabuli-pulao",
+"nombre": "Kabuli pulao",
+"nativo": "قابلی پلو",
+"pais": "AF",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/kabuli-pulao.jpg",
+"autor": "Jost Wagner",
+"licencia": "CC BY-SA 1.0"
+},
+{
+"slug": "mantu-afghan",
+"nombre": "Afghan mantu",
+"nativo": "منتو",
+"pais": "AF",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/mantu-afghan.jpg",
+"autor": "Grueslayer",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "fattoush",
+"nombre": "Fattoush",
+"nativo": "فتوش",
+"pais": "SY",
+"categoria": "salad",
+"url": "https://theunitools.com/recipes/fattoush.jpg",
+"autor": "Arousing Appetites",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "kibbeh-bil-sanieh",
+"nombre": "Kibbeh bil sanieh",
+"nativo": "كبة بالصينية",
+"pais": "SY",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/kibbeh-bil-sanieh.jpg",
+"autor": "Bazel",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "shuwa",
+"nombre": "Shuwa",
+"nativo": "شواء",
+"pais": "OM",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "omani-mishkak",
+"nombre": "Mishkak",
+"nativo": "مشكاك",
+"pais": "OM",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "ful-sudani",
+"nombre": "Sudanese ful",
+"nativo": "فول سوداني",
+"pais": "SD",
+"categoria": "breakfast",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "asida-sudanese",
+"nombre": "Asida with mulah",
+"nativo": "عصيدة",
+"pais": "SD",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "zanzibar-pilau",
+"nombre": "Zanzibar pilau",
+"nativo": "Pilau",
+"pais": "TZ",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/zanzibar-pilau.jpg",
+"autor": "WeakieFoo",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "ndizi-nyama",
+"nombre": "Ndizi na nyama",
+"nativo": "Ndizi na nyama",
+"pais": "TZ",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "shorshe-ilish",
+"nombre": "Shorshe ilish",
+"nativo": "সরষে ইলিশ",
+"pais": "BD",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/shorshe-ilish.jpg",
+"autor": "Tuhi2001",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "bhuna-khichuri",
+"nombre": "Bhuna khichuri",
+"nativo": "ভুনা খিচুড়ি",
+"pais": "BD",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/bhuna-khichuri.jpg",
+"autor": "Nilanjan Sasmal",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "larb-lao",
+"nombre": "Larb",
+"nativo": "ລາບ",
+"pais": "LA",
+"categoria": "salad",
+"url": "https://theunitools.com/recipes/larb-lao.jpg",
+"autor": "Jpatokal",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "tam-mak-hoong",
+"nombre": "Tam mak hoong",
+"nativo": "ຕຳໝາກຫຸ່ງ",
+"pais": "LA",
+"categoria": "salad",
+"url": "https://theunitools.com/recipes/tam-mak-hoong.jpg",
+"autor": "Takeaway",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "souvla",
+"nombre": "Souvla",
+"nativo": "Σούβλα",
+"pais": "CY",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/souvla.jpg",
+"autor": "Jorge-11",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "halloumi-grilled",
+"nombre": "Grilled halloumi with watermelon",
+"nativo": "Χαλλούμι",
+"pais": "CY",
+"categoria": "salad",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "maltese-rabbit-stew",
+"nombre": "Maltese rabbit stew",
+"nativo": "Stuffat tal-fenek",
+"pais": "MT",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/maltese-rabbit-stew.jpg",
+"autor": "Chattacha",
+"licencia": "CC BY 3.0"
+},
+{
+"slug": "pastizzi",
+"nombre": "Pastizzi",
+"nativo": "Pastizzi",
+"pais": "MT",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/pastizzi.jpg",
+"autor": "Renata Apan",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "chivito",
+"nombre": "Chivito",
+"nativo": "Chivito",
+"pais": "UY",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/chivito.jpg",
+"autor": "https://www.flickr.com/photos/mattrubens/",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "milanesa-a-la-napolitana",
+"nombre": "Milanesa a la napolitana",
+"nativo": "Milanesa a la napolitana",
+"pais": "UY",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "pepian",
+"nombre": "Pepián",
+"nativo": "Pepián",
+"pais": "GT",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/pepian.jpg",
+"autor": "erwin.flores69",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "tamales-guatemaltecos",
+"nombre": "Guatemalan tamales",
+"nativo": "Tamales",
+"pais": "GT",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/tamales-guatemaltecos.jpg",
+"autor": "Luisfi",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "sancocho-dominicano",
+"nombre": "Dominican sancocho",
+"nativo": "Sancocho",
+"pais": "DO",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/sancocho-dominicano.jpg",
+"autor": "Daguerreroa",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "mangu",
+"nombre": "Mangú",
+"nativo": "Mangú",
+"pais": "DO",
+"categoria": "breakfast",
+"url": "https://theunitools.com/recipes/mangu.jpg",
+"autor": "",
+"licencia": ""
+},
+{
+"slug": "doubles",
+"nombre": "Doubles",
+"nativo": "Doubles",
+"pais": "TT",
+"categoria": "breakfast",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "callaloo",
+"nombre": "Callaloo",
+"nativo": "Callaloo",
+"pais": "TT",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/callaloo.jpg",
+"autor": "https://www.flickr.com/photos/67276179@N08/",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "tave-kosi",
+"nombre": "Tavë kosi",
+"nativo": "Tavë kosi",
+"pais": "AL",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/tave-kosi.jpg",
+"autor": "MirelaAndoni",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "byrek-me-spinaq",
+"nombre": "Byrek me spinaq",
+"nativo": "Byrek me spinaq",
+"pais": "AL",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/byrek-me-spinaq.jpg",
+"autor": "Andy Li",
+"licencia": "CC0"
+},
+{
+"slug": "placinta",
+"nombre": "Plăcintă",
+"nativo": "Plăcintă",
+"pais": "MD",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/placinta.jpg",
+"autor": "",
+"licencia": "Public domain"
+},
+{
+"slug": "zeama",
+"nombre": "Zeamă",
+"nativo": "Zeamă",
+"pais": "MD",
+"categoria": "soup",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "judd-mat-gaardebounen",
+"nombre": "Judd mat Gaardebounen",
+"nativo": "Judd mat Gaardebounen",
+"pais": "LU",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/judd-mat-gaardebounen.jpg",
+"autor": "Jpatokal",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "gromperekichelcher",
+"nombre": "Gromperekichelcher",
+"nativo": "Gromperekichelcher",
+"pais": "LU",
+"categoria": "snack",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "dograma",
+"nombre": "Dograma",
+"nativo": "Dogroma",
+"pais": "TM",
+"categoria": "soup",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "ichlekli",
+"nombre": "Ichlekli",
+"nativo": "Içlekli",
+"pais": "TM",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "kabsa",
+"nombre": "Kabsa",
+"nativo": "كبسة",
+"pais": "SA",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/kabsa.jpg",
+"autor": "Miansari66",
+"licencia": "CC0"
+},
+{
+"slug": "jareesh",
+"nombre": "Jareesh",
+"nativo": "جريش",
+"pais": "SA",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "saltah",
+"nombre": "Saltah",
+"nativo": "سلتة",
+"pais": "YE",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/saltah.jpg",
+"autor": "Rania al-Bahara",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "bint-al-sahn",
+"nombre": "Bint al-sahn",
+"nativo": "بنت الصحن",
+"pais": "YE",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/bint-al-sahn.jpg",
+"autor": "Rukn950",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "machboos",
+"nombre": "Machboos",
+"nativo": "مجبوس",
+"pais": "AE",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "luqaimat",
+"nombre": "Luqaimat",
+"nativo": "لقيمات",
+"pais": "AE",
+"categoria": "dessert",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "murabyan",
+"nombre": "Murabyan",
+"nativo": "مربيان",
+"pais": "KW",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "harees",
+"nombre": "Harees",
+"nativo": "هريس",
+"pais": "KW",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "ndole",
+"nombre": "Ndolé",
+"nativo": "Ndolé",
+"pais": "CM",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/ndole.jpg",
+"autor": "Coco lago",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "poulet-dg",
+"nombre": "Poulet DG",
+"nativo": "Poulet DG",
+"pais": "CM",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/poulet-dg.jpg",
+"autor": "MarieroseNN",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "attieke-poisson",
+"nombre": "Attiéké with fish",
+"nativo": "Attiéké",
+"pais": "CI",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/attieke-poisson.jpg",
+"autor": "Zakouski",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "kedjenou",
+"nombre": "Kedjenou",
+"nativo": "Kedjenou",
+"pais": "CI",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/kedjenou.jpg",
+"autor": "Serein",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "matapa",
+"nombre": "Matapa",
+"nativo": "Matapa",
+"pais": "MZ",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "frango-piri-piri",
+"nombre": "Piri-piri chicken",
+"nativo": "Frango à cafreal",
+"pais": "MZ",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/frango-piri-piri.jpg",
+"autor": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wikimedia project scope. This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/4.0CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 truetrue",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "romazava",
+"nombre": "Romazava",
+"nativo": "Romazava",
+"pais": "MG",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/romazava.jpg",
+"autor": "Z thomas",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "ravitoto",
+"nombre": "Ravitoto",
+"nativo": "Ravitoto sy henakisoa",
+"pais": "MG",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/ravitoto.jpg",
+"autor": "lovarakotomalala",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "baleadas",
+"nombre": "Baleadas",
+"nativo": "Baleadas",
+"pais": "HN",
+"categoria": "breakfast",
+"url": "https://theunitools.com/recipes/baleadas.jpg",
+"autor": "Ronny Medina",
+"licencia": "CC BY 4.0"
+},
+{
+"slug": "sopa-de-caracol",
+"nombre": "Conch soup",
+"nativo": "Sopa de caracol",
+"pais": "HN",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/sopa-de-caracol.jpg",
+"autor": "Eugene Kim from San Francisco, USA",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "gallo-pinto-nicaraguense",
+"nombre": "Nicaraguan gallo pinto",
+"nativo": "Gallo pinto",
+"pais": "NI",
+"categoria": "breakfast",
+"url": "https://theunitools.com/recipes/gallo-pinto-nicaraguense.jpg",
+"autor": "Gmasmcal",
+"licencia": "CC BY 4.0"
+},
+{
+"slug": "nacatamal",
+"nombre": "Nacatamal",
+"nativo": "Nacatamal",
+"pais": "NI",
+"categoria": "breakfast",
+"url": "https://theunitools.com/recipes/nacatamal.jpg",
+"autor": "MiguelRamirez77",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "sancocho-panameno",
+"nombre": "Panamanian sancocho",
+"nativo": "Sancocho de gallina",
+"pais": "PA",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/sancocho-panameno.jpg",
+"autor": "Daguerreroa",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "ropa-vieja-panamena",
+"nombre": "Panamanian ropa vieja",
+"nativo": "Ropa vieja",
+"pais": "PA",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/ropa-vieja-panamena.jpg",
+"autor": "El Mono Español",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "sopa-paraguaya",
+"nombre": "Sopa paraguaya",
+"nativo": "Sopa paraguaya",
+"pais": "PY",
+"categoria": "side",
+"url": "https://theunitools.com/recipes/sopa-paraguaya.jpg",
+"autor": "Aterovi",
+"licencia": "Public domain"
+},
+{
+"slug": "chipa",
+"nombre": "Chipa",
+"nativo": "Chipá",
+"pais": "PY",
+"categoria": "bread",
+"url": "https://theunitools.com/recipes/chipa.jpg",
+"autor": "Ekem at English Wikipedia",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "flia",
+"nombre": "Flia",
+"nativo": "Flia",
+"pais": "XK",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/flia.jpg",
+"autor": "Arbenllapashtica",
+"licencia": "CC0"
+},
+{
+"slug": "tave-elbasani",
+"nombre": "Tavë Elbasani",
+"nativo": "Tavë Elbasani",
+"pais": "XK",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/tave-elbasani.jpg",
+"autor": "fugzu",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "njeguski-steak",
+"nombre": "Njeguški steak",
+"nativo": "Njeguški stek",
+"pais": "ME",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "kacamak",
+"nombre": "Kačamak",
+"nativo": "Kačamak",
+"pais": "ME",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/kacamak.jpg",
+"autor": "Ssofija",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "ema-datshi",
+"nombre": "Ema datshi",
+"nativo": "ཨེ་མ་དར་ཚིལ།",
+"pais": "BT",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/ema-datshi.jpg",
+"autor": "Rigzen Dema",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "jasha-maroo",
+"nombre": "Jasha maroo",
+"nativo": "ཇ་ཤ་མ་རུ།",
+"pais": "BT",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "mas-huni",
+"nombre": "Mas huni",
+"nativo": "މަސް ހުނި",
+"pais": "MV",
+"categoria": "breakfast",
+"url": "https://theunitools.com/recipes/mas-huni.jpg",
+"autor": "Xavier Romero-Frias",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "garudhiya",
+"nombre": "Garudhiya",
+"nativo": "ގަރުދިޔަ",
+"pais": "MV",
+"categoria": "soup",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "matoke",
+"nombre": "Matoke",
+"nativo": "Matoke",
+"pais": "UG",
+"categoria": "side",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "rolex-uganda",
+"nombre": "Rolex",
+"nativo": "Rolex",
+"pais": "UG",
+"categoria": "breakfast",
+"url": "https://theunitools.com/recipes/rolex-uganda.jpg",
+"autor": "Zahara5555",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "sadza-ne-nyama",
+"nombre": "Sadza ne nyama",
+"nativo": "Sadza ne nyama",
+"pais": "ZW",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "muriwo-unedovi",
+"nombre": "Muriwo unedovi",
+"nativo": "Muriwo unedovi",
+"pais": "ZW",
+"categoria": "side",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "poulet-moambe",
+"nombre": "Poulet moambé",
+"nativo": "Poulet moambé",
+"pais": "CD",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/poulet-moambe.jpg",
+"autor": "Adriao",
+"licencia": "CC BY 3.0"
+},
+{
+"slug": "liboke-de-poisson",
+"nombre": "Liboke de poisson",
+"nativo": "Liboke",
+"pais": "CD",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/liboke-de-poisson.jpg",
+"autor": "T.K. Naliaka",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "tigadegena",
+"nombre": "Tigadegena",
+"nativo": "Tigadèguèna",
+"pais": "ML",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/tigadegena.jpg",
+"autor": "Akouete",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "capitaine-braise",
+"nombre": "Grilled capitaine",
+"nativo": "Capitaine braisé",
+"pais": "ML",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "osso-buco-alla-milanese",
+"nombre": "Osso buco alla milanese",
+"nativo": "Ossobuco alla milanese",
+"pais": "IT",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/osso-buco-alla-milanese.jpg",
+"autor": "Mogens Engelund",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "melanzane-alla-parmigiana",
+"nombre": "Melanzane alla parmigiana",
+"nativo": "Melanzane alla parmigiana",
+"pais": "IT",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "hong-shao-rou",
+"nombre": "Hong shao rou",
+"nativo": "红烧肉",
+"pais": "CN",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "qingzheng-yu",
+"nombre": "Cantonese steamed fish",
+"nativo": "清蒸鱼",
+"pais": "CN",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "rogan-josh",
+"nombre": "Rogan josh",
+"nativo": "रोगन जोश",
+"pais": "IN",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/rogan-josh.jpg",
+"autor": "Spice Eats",
+"licencia": "CC BY 3.0"
+},
+{
+"slug": "masala-dosa",
+"nombre": "Masala dosa",
+"nativo": "मसाला डोसा",
+"pais": "IN",
+"categoria": "breakfast",
+"url": "https://theunitools.com/recipes/masala-dosa.jpg",
+"autor": "Yakshitha",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "bouillabaisse",
+"nombre": "Bouillabaisse",
+"nativo": "Bouillabaisse",
+"pais": "FR",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/bouillabaisse.jpg",
+"autor": "Slastic",
+"licencia": "CC BY 3.0"
+},
+{
+"slug": "tarte-tatin",
+"nombre": "Tarte Tatin",
+"nativo": "Tarte Tatin",
+"pais": "FR",
+"categoria": "dessert",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "nikujaga",
+"nombre": "Nikujaga",
+"nativo": "肉じゃが",
+"pais": "JP",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/nikujaga.jpg",
+"autor": "Yumi Kimura from Yokohama, JAPAN",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "chawanmushi",
+"nombre": "Chawanmushi",
+"nativo": "茶碗蒸し",
+"pais": "JP",
+"categoria": "snack",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "mole-poblano",
+"nombre": "Mole poblano",
+"nativo": "Mole poblano",
+"pais": "MX",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/mole-poblano.jpg",
+"autor": "Elelicht",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "cochinita-pibil",
+"nombre": "Cochinita pibil",
+"nativo": "Cochinita pibil",
+"pais": "MX",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "iskender-kebab",
+"nombre": "İskender kebab",
+"nativo": "İskender kebap",
+"pais": "TR",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/iskender-kebab.jpg",
+"autor": "Garrett Ziegler",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "manti-turkish",
+"nombre": "Turkish mantı",
+"nativo": "Mantı",
+"pais": "TR",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/manti-turkish.jpg",
+"autor": "Kızılkum",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "fabada-asturiana",
+"nombre": "Fabada asturiana",
+"nativo": "Fabada asturiana",
+"pais": "ES",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/fabada-asturiana.jpg",
+"autor": "Juan J. Martínez from Valencia, España",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "pulpo-a-feira",
+"nombre": "Pulpo a feira",
+"nativo": "Pulpo á feira",
+"pais": "ES",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/pulpo-a-feira.jpg",
+"autor": "Basotxerri",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "khao-soi",
+"nombre": "Khao soi",
+"nativo": "ข้าวซอย",
+"pais": "TH",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/khao-soi.jpg",
+"autor": "Chainwit.",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "massaman-curry",
+"nombre": "Massaman curry",
+"nativo": "แกงมัสมั่น",
+"pais": "TH",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/massaman-curry.jpg",
+"autor": "Takeaway",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "gemista",
+"nombre": "Gemista",
+"nativo": "Γεμιστά",
+"pais": "GR",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/gemista.jpg",
+"autor": "Photo and cooking: Badseed",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "avgolemono",
+"nombre": "Avgolemono",
+"nativo": "Αυγολέμονο",
+"pais": "GR",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/avgolemono.jpg",
+"autor": "robin.norwood",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "pelmeni",
+"nombre": "Pelmeni",
+"nativo": "Пельмени",
+"pais": "RU",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/pelmeni.jpg",
+"autor": "Eugene Kim @ Flickr",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "beef-stroganoff",
+"nombre": "Beef Stroganoff",
+"nativo": "Бефстроганов",
+"pais": "RU",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/beef-stroganoff.jpg",
+"autor": "jimmyweee",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "schweinshaxe",
+"nombre": "Schweinshaxe",
+"nativo": "Schweinshaxe",
+"pais": "DE",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/schweinshaxe.jpg",
+"autor": "Erich Ferdinand",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "schwarzwaelder-kirschtorte",
+"nombre": "Black Forest gateau",
+"nativo": "Schwarzwälder Kirschtorte",
+"pais": "DE",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/schwarzwaelder-kirschtorte.jpg",
+"autor": "Mikel Ortega from Errenteria, Spain",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "pulled-pork",
+"nombre": "Pulled pork",
+"nativo": "Pulled pork",
+"pais": "US",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/pulled-pork.jpg",
+"autor": "Thogru",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "key-lime-pie",
+"nombre": "Key lime pie",
+"nativo": "Key lime pie",
+"pais": "US",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/key-lime-pie.jpg",
+"autor": "Louiemantia",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "bun-cha",
+"nombre": "Bún chả",
+"nativo": "Bún chả",
+"pais": "VN",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/bun-cha.jpg",
+"autor": "stuart_spivack",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "goi-cuon",
+"nombre": "Gỏi cuốn",
+"nativo": "Gỏi cuốn",
+"pais": "VN",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/goi-cuon.jpg",
+"autor": "pelican from Tokyo, Japan",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "galbijjim",
+"nombre": "Galbijjim",
+"nativo": "갈비찜",
+"pais": "KR",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/galbijjim.jpg",
+"autor": "by Richy! at flickr",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "samgyetang",
+"nombre": "Samgyetang",
+"nativo": "삼계탕",
+"pais": "KR",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/samgyetang.jpg",
+"autor": "ayustety (a flickr user)",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "roast-beef-yorkshire",
+"nombre": "Roast beef with Yorkshire pudding",
+"nativo": "Roast beef and Yorkshire pudding",
+"pais": "GB",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/roast-beef-yorkshire.jpg",
+"autor": "Jeremy Keith (Flickr user \"adactio\")",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "sticky-toffee-pudding",
+"nombre": "Sticky toffee pudding",
+"nativo": "Sticky toffee pudding",
+"pais": "GB",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/sticky-toffee-pudding.jpg",
+"autor": "Sarah Stierch",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "bigos",
+"nombre": "Bigos",
+"nativo": "Bigos",
+"pais": "PL",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/bigos.jpg",
+"autor": "Dr. Bernd Gross",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "sernik",
+"nombre": "Sernik",
+"nativo": "Sernik",
+"pais": "PL",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/sernik.jpg",
+"autor": "Jacek Halicki",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "moqueca-baiana",
+"nombre": "Moqueca baiana",
+"nativo": "Moqueca baiana",
+"pais": "BR",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/moqueca-baiana.jpg",
+"autor": "BR",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "coxinha",
+"nombre": "Coxinha",
+"nativo": "Coxinha",
+"pais": "BR",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/coxinha.jpg",
+"autor": "Romerito Pontes from São Carlos",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "aji-de-gallina",
+"nombre": "Ají de gallina",
+"nativo": "Ají de gallina",
+"pais": "PE",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/aji-de-gallina.jpg",
+"autor": "Feralbt",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "causa-limena",
+"nombre": "Causa limeña",
+"nativo": "Causa limeña",
+"pais": "PE",
+"categoria": "salad",
+"url": "https://theunitools.com/recipes/causa-limena.jpg",
+"autor": "spersper",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "fesenjan",
+"nombre": "Fesenjan",
+"nativo": "خورش فسنجان",
+"pais": "IR",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/fesenjan.jpg",
+"autor": "stringparts",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "joojeh-kabab",
+"nombre": "Joojeh kabab",
+"nativo": "جوجه کباب",
+"pais": "IR",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "caldo-verde",
+"nombre": "Caldo verde",
+"nativo": "Caldo verde",
+"pais": "PT",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/caldo-verde.jpg",
+"autor": "Mateus Hidalgo",
+"licencia": "CC BY-SA 2.5 br"
+},
+{
+"slug": "sardinhas-assadas",
+"nombre": "Sardinhas assadas",
+"nativo": "Sardinhas assadas",
+"pais": "PT",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/sardinhas-assadas.jpg",
+"autor": "Bosc d'Anjou from New York, NY, USA",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "sate-ayam",
+"nombre": "Sate ayam",
+"nativo": "Sate ayam",
+"pais": "ID",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/sate-ayam.jpg",
+"autor": "Gunawan Kartapranata",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "soto-ayam",
+"nombre": "Soto ayam",
+"nativo": "Soto ayam",
+"pais": "ID",
+"categoria": "soup",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "salo-po-ukrainski",
+"nombre": "Home-cured salo",
+"nativo": "Сало",
+"pais": "UA",
+"categoria": "snack",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "kyivskyi-tort",
+"nombre": "Kyiv cake",
+"nativo": "Київський торт",
+"pais": "UA",
+"categoria": "dessert",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "chakhokhbili",
+"nombre": "Chakhokhbili",
+"nativo": "ჩახოხბილი",
+"pais": "GE",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/chakhokhbili.jpg",
+"autor": "Georgian Recipes at Georgia About",
+"licencia": "CC BY 3.0"
+},
+{
+"slug": "satsivi",
+"nombre": "Satsivi",
+"nativo": "საცივი",
+"pais": "GE",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/satsivi.jpg",
+"autor": "Lesya Dolyk",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "sabich",
+"nombre": "Sabich",
+"nativo": "סביח",
+"pais": "IL",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "malabi",
+"nombre": "Malabi",
+"nativo": "מלבי",
+"pais": "IL",
+"categoria": "dessert",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "fattet-hummus",
+"nombre": "Fattet hummus",
+"nativo": "فتة حمص",
+"pais": "LB",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/fattet-hummus.jpg",
+"autor": "روتانا",
+"licencia": "CC BY 4.0"
+},
+{
+"slug": "sfiha",
+"nombre": "Sfiha",
+"nativo": "صفيحة",
+"pais": "LB",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/sfiha.jpg",
+"autor": "Bazel",
+"licencia": "Public domain"
+},
+{
+"slug": "pastilla",
+"nombre": "Pastilla",
+"nativo": "البسطيلة",
+"pais": "MA",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/pastilla.jpg",
+"autor": "Krista",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "chebakia",
+"nombre": "Chebakia",
+"nativo": "الشباكية",
+"pais": "MA",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/chebakia.jpg",
+"autor": "El Mono Español",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "molokhia",
+"nombre": "Molokhia",
+"nativo": "ملوخية",
+"pais": "EG",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/molokhia.jpg",
+"autor": "Showshow777",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "kunafa",
+"nombre": "Kunafa",
+"nativo": "كنافة",
+"pais": "EG",
+"categoria": "dessert",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "asado-argentino",
+"nombre": "Asado",
+"nativo": "Asado",
+"pais": "AR",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/asado-argentino.jpg",
+"autor": "",
+"licencia": "Attribution"
+},
+{
+"slug": "alfajores",
+"nombre": "Alfajores",
+"nativo": "Alfajores",
+"pais": "AR",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/alfajores.jpg",
+"autor": "Enrique Dans",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "tafelspitz",
+"nombre": "Tafelspitz",
+"nativo": "Tafelspitz",
+"pais": "AT",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/tafelspitz.jpg",
+"autor": "RobertK",
+"licencia": "CC BY-SA 2.5"
+},
+{
+"slug": "sachertorte",
+"nombre": "Sachertorte",
+"nativo": "Sachertorte",
+"pais": "AT",
+"categoria": "dessert",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "halaszle",
+"nombre": "Halászlé",
+"nativo": "Halászlé",
+"pais": "HU",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/halaszle.jpg",
+"autor": "User:Themightyquill",
+"licencia": "CC BY-SA 2.5"
+},
+{
+"slug": "dobos-torta",
+"nombre": "Dobos torte",
+"nativo": "Dobos torta",
+"pais": "HU",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/dobos-torta.jpg",
+"autor": "Megan Chromik",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "vepro-knedlo-zelo",
+"nombre": "Pork with dumplings and cabbage",
+"nativo": "Vepřo knedlo zelo",
+"pais": "CZ",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/vepro-knedlo-zelo.jpg",
+"autor": "I would appreciate being notified if you use my work outside Wikimedia. Do not copy this image illegally by ignoring the terms of the license below, as it is not in the public domain. If you would like special permission to use, license, or purchase the image please contact me to negotiate terms. More of my work can be found in my personal gallery.",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "kulajda",
+"nombre": "Kulajda",
+"nativo": "Kulajda",
+"pais": "CZ",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/kulajda.jpg",
+"autor": "Radek Schenk",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "toast-skagen",
+"nombre": "Toast Skagen",
+"nativo": "Toast Skagen",
+"pais": "SE",
+"categoria": "snack",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "appelkaka",
+"nombre": "Swedish apple cake",
+"nativo": "Äppelkaka",
+"pais": "SE",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/appelkaka.jpg",
+"autor": "b:sv:Marsve (talk | contribs)",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "stegt-flaesk",
+"nombre": "Stegt flæsk",
+"nativo": "Stegt flæsk med persillesovs",
+"pais": "DK",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/stegt-flaesk.jpg",
+"autor": "Original uploader was ChildofMidnight at en.wikipedia",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "risalamande",
+"nombre": "Risalamande",
+"nativo": "Risalamande",
+"pais": "DK",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/risalamande.jpg",
+"autor": "Lorie Shaull",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "erwtensoep",
+"nombre": "Erwtensoep",
+"nativo": "Erwtensoep",
+"pais": "NL",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/erwtensoep.jpg",
+"autor": "",
+"licencia": "Public domain"
+},
+{
+"slug": "bitterballen",
+"nombre": "Bitterballen",
+"nativo": "Bitterballen",
+"pais": "NL",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/bitterballen.jpg",
+"autor": "Globered13",
+"licencia": "Public domain"
+},
+{
+"slug": "colcannon",
+"nombre": "Colcannon",
+"nativo": "Colcannon",
+"pais": "IE",
+"categoria": "side",
+"url": "https://theunitools.com/recipes/colcannon.jpg",
+"autor": "Alison Cassidy",
+"licencia": "Public domain"
+},
+{
+"slug": "guinness-beef-stew",
+"nombre": "Beef and stout stew",
+"nativo": "Beef and Guinness stew",
+"pais": "IE",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "shurpa",
+"nombre": "Shurpa",
+"nativo": "Shorva",
+"pais": "UZ",
+"categoria": "soup",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "chuchvara",
+"nombre": "Chuchvara",
+"nativo": "Chuchvara",
+"pais": "UZ",
+"categoria": "soup",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "armenian-tolma",
+"nombre": "Pasuts tolma",
+"nativo": "Պասուց տոլմա",
+"pais": "AM",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "gata",
+"nombre": "Gata",
+"nativo": "Գաթա",
+"pais": "AM",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/gata.jpg",
+"autor": "Rita Willaert from 9890 Gavere, Belgium",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "nasi-lemak",
+"nombre": "Nasi lemak",
+"nativo": "Nasi lemak",
+"pais": "MY",
+"categoria": "breakfast",
+"url": "https://theunitools.com/recipes/nasi-lemak.jpg",
+"autor": "Meandkancil2020",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "char-kway-teow",
+"nombre": "Char kway teow",
+"nativo": "Char kway teow",
+"pais": "MY",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/char-kway-teow.jpg",
+"autor": "Elizetang",
+"licencia": "Public domain"
+},
+{
+"slug": "kare-kare",
+"nombre": "Kare-kare",
+"nativo": "Kare-kare",
+"pais": "PH",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/kare-kare.jpg",
+"autor": "GwennVienn",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "leche-flan",
+"nombre": "Leche flan",
+"nativo": "Leche flan",
+"pais": "PH",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/leche-flan.jpg",
+"autor": "Cary Bass",
+"licencia": "CC BY-SA 2.5"
+},
+{
+"slug": "injera",
+"nombre": "Injera",
+"nativo": "እንጀራ",
+"pais": "ET",
+"categoria": "bread",
+"url": "https://theunitools.com/recipes/injera.jpg",
+"autor": "Artem.G",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "kitfo",
+"nombre": "Kitfo",
+"nativo": "ክትፎ",
+"pais": "ET",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/kitfo.jpg",
+"autor": "Milo.G",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "egusi-soup",
+"nombre": "Egusi soup",
+"nativo": "Egusi soup",
+"pais": "NG",
+"categoria": "soup",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "puff-puff",
+"nombre": "Puff puff",
+"nativo": "Puff puff",
+"pais": "NG",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/puff-puff.jpg",
+"autor": "Afrolems ; cropped by Off-shell",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "arroz-con-pollo-cubano",
+"nombre": "Arroz con pollo",
+"nativo": "Arroz con pollo a la cubana",
+"pais": "CU",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/arroz-con-pollo-cubano.jpg",
+"autor": "Kobako",
+"licencia": "CC BY-SA 2.5"
+},
+{
+"slug": "tostones",
+"nombre": "Tostones",
+"nativo": "Tostones",
+"pais": "CU",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/tostones.jpg",
+"autor": "AMartiniouk",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "jamaican-patty",
+"nombre": "Jamaican patties",
+"nativo": "Jamaican beef patty",
+"pais": "JM",
+"categoria": "snack",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "rice-and-peas",
+"nombre": "Rice and peas",
+"nativo": "Rice and peas",
+"pais": "JM",
+"categoria": "side",
+"url": "https://theunitools.com/recipes/rice-and-peas.jpg",
+"autor": "File:Rice and Peas.png: Whispyhistory conversion to jpg: Hike395",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "ruisleipa",
+"nombre": "Ruisleipä",
+"nativo": "Ruisleipä",
+"pais": "FI",
+"categoria": "bread",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "poronkaristys",
+"nombre": "Poronkäristys",
+"nativo": "Poronkäristys",
+"pais": "FI",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/poronkaristys.jpg",
+"autor": "Htm",
+"licencia": "Public domain"
+},
+{
+"slug": "kjottkaker",
+"nombre": "Kjøttkaker",
+"nativo": "Kjøttkaker",
+"pais": "NO",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/kjottkaker.jpg",
+"autor": "Edward Russell",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "skolebrod",
+"nombre": "Skolebrød",
+"nativo": "Skolebrød",
+"pais": "NO",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/skolebrod.jpg",
+"autor": "BodyTag (ul by TBjornstad 19:22, 3 February 2008 (UTC))",
+"licencia": "Public domain"
+},
+{
+"slug": "waterzooi",
+"nombre": "Waterzooi",
+"nativo": "Gentse waterzooi",
+"pais": "BE",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/waterzooi.jpg",
+"autor": "ayustety from Tokyo, Japan",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "belgian-waffles",
+"nombre": "Liège waffles",
+"nativo": "Gaufre de Liège",
+"pais": "BE",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/belgian-waffles.jpg",
+"autor": "No machine-readable author provided. Jrenier assumed (based on copyright claims).",
+"licencia": "Public domain"
+},
+{
+"slug": "zuercher-geschnetzeltes",
+"nombre": "Zürcher Geschnetzeltes",
+"nativo": "Zürcher Geschnetzeltes",
+"pais": "CH",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "birchermuesli",
+"nombre": "Bircher muesli",
+"nativo": "Birchermüesli",
+"pais": "CH",
+"categoria": "breakfast",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "peka",
+"nombre": "Peka",
+"nativo": "Ispod peke",
+"pais": "HR",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "fritule",
+"nombre": "Fritule",
+"nativo": "Fritule",
+"pais": "HR",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/fritule.jpg",
+"autor": "Roberta F.",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "sarma-serbian",
+"nombre": "Sarma",
+"nativo": "Sarma",
+"pais": "RS",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/sarma-serbian.jpg",
+"autor": "Виолетова",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "gibanica",
+"nombre": "Gibanica",
+"nativo": "Gibanica",
+"pais": "RS",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "ciorba-de-burta",
+"nombre": "Ciorbă de burtă",
+"nativo": "Ciorbă de burtă",
+"pais": "RO",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/ciorba-de-burta.jpg",
+"autor": "Sacha47",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "papanasi",
+"nombre": "Papanași",
+"nativo": "Papanași",
+"pais": "RO",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/papanasi.jpg",
+"autor": "",
+"licencia": ""
+},
+{
+"slug": "tarator",
+"nombre": "Tarator",
+"nativo": "Таратор",
+"pais": "BG",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/tarator.jpg",
+"autor": "MOs810",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "kavarma",
+"nombre": "Kavarma",
+"nativo": "Каварма",
+"pais": "BG",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "hoppers",
+"nombre": "Hoppers",
+"nativo": "Appa",
+"pais": "LK",
+"categoria": "breakfast",
+"url": "https://theunitools.com/recipes/hoppers.jpg",
+"autor": "Paul Joseph from vancouver, bc, canada",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "sri-lankan-fish-curry",
+"nombre": "Sri Lankan fish curry",
+"nativo": "Malu kariya",
+"pais": "LK",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "sel-roti",
+"nombre": "Sel roti",
+"nativo": "सेल रोटी",
+"pais": "NP",
+"categoria": "bread",
+"url": "https://theunitools.com/recipes/sel-roti.jpg",
+"autor": "Swapnil Acharya",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "gundruk-soup",
+"nombre": "Gundruk soup",
+"nativo": "Gundruk ko jhol",
+"pais": "NP",
+"categoria": "soup",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "haleem",
+"nombre": "Haleem",
+"nativo": "حلیم",
+"pais": "PK",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/haleem.jpg",
+"autor": "Halt123halt",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "seekh-kebab",
+"nombre": "Seekh kebab",
+"nativo": "سیخ کباب",
+"pais": "PK",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/seekh-kebab.jpg",
+"autor": "MOUMITAPAL12061989",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "chapati-kenyan",
+"nombre": "Kenyan chapati",
+"nativo": "Chapati",
+"pais": "KE",
+"categoria": "bread",
+"url": "https://theunitools.com/recipes/chapati-kenyan.jpg",
+"autor": "KittyKaht from Hong Kong, Hong Kong",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "mandazi",
+"nombre": "Mandazi",
+"nativo": "Mandazi",
+"pais": "KE",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/mandazi.jpg",
+"autor": "The original uploader was ChildofMidnight at English Wikipedia.",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "bunny-chow",
+"nombre": "Bunny chow",
+"nativo": "Bunny chow",
+"pais": "ZA",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/bunny-chow.jpg",
+"autor": "Luke Comins",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "melktert",
+"nombre": "Melktert",
+"nativo": "Melktert",
+"pais": "ZA",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/melktert.jpg",
+"autor": "Luca Nebuloni",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "bandeja-paisa",
+"nombre": "Bandeja paisa",
+"nativo": "Bandeja paisa",
+"pais": "CO",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/bandeja-paisa.jpg",
+"autor": "Wilfredor",
+"licencia": "CC0"
+},
+{
+"slug": "sancocho-colombiano",
+"nombre": "Colombian sancocho",
+"nativo": "Sancocho de gallina",
+"pais": "CO",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/sancocho-colombiano.jpg",
+"autor": "Daguerreroa",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "curanto-en-olla",
+"nombre": "Curanto en olla",
+"nativo": "Pulmay",
+"pais": "CL",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/curanto-en-olla.jpg",
+"autor": "Renzo Disi",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "completo-italiano",
+"nombre": "Completo",
+"nativo": "Completo italiano",
+"pais": "CL",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/completo-italiano.jpg",
+"autor": "Paul Lowry",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "kuyrdak",
+"nombre": "Kuyrdak",
+"nativo": "Қуырдақ",
+"pais": "KZ",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "shelpek",
+"nombre": "Shelpek",
+"nativo": "Шелпек",
+"pais": "KZ",
+"categoria": "bread",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "dolma-azerbaijani",
+"nombre": "Azerbaijani dolma",
+"nativo": "Yarpaq dolması",
+"pais": "AZ",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/dolma-azerbaijani.jpg",
+"autor": "Violetamyftari",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "pakhlava-baku",
+"nombre": "Baku pakhlava",
+"nativo": "Bakı paxlavası",
+"pais": "AZ",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/pakhlava-baku.jpg",
+"autor": "James Gordon from Los Angeles, California, USA",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "iraqi-biryani",
+"nombre": "Iraqi biryani",
+"nativo": "برياني عراقي",
+"pais": "IQ",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/iraqi-biryani.jpg",
+"autor": "Zaid-khsro",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "kleicha",
+"nombre": "Kleicha",
+"nativo": "كليجة",
+"pais": "IQ",
+"categoria": "dessert",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "shakshuka-tunisian",
+"nombre": "Tunisian chakchouka",
+"nativo": "Chakchouka",
+"pais": "TN",
+"categoria": "breakfast",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "ojja-merguez",
+"nombre": "Ojja with merguez",
+"nativo": "Ojja bel merguez",
+"pais": "TN",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "muhammara",
+"nombre": "Muhammara",
+"nativo": "محمرة",
+"pais": "SY",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/muhammara.jpg",
+"autor": "Krista",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "shish-barak",
+"nombre": "Shish barak",
+"nativo": "شيش برك",
+"pais": "SY",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/shish-barak.jpg",
+"autor": "Elena777 ; cropped by Off-shell",
+"licencia": "CC BY 3.0"
+},
+{
+"slug": "anzac-biscuits",
+"nombre": "Anzac biscuits",
+"nativo": "Anzac biscuits",
+"pais": "AU",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/anzac-biscuits.jpg",
+"autor": "me (w:User:pfctdayelise)",
+"licencia": "CC BY-SA 2.5"
+},
+{
+"slug": "barramundi-on-the-barbie",
+"nombre": "Grilled barramundi",
+"nativo": "Barramundi on the barbie",
+"pais": "AU",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "afghan-biscuits",
+"nombre": "Afghan biscuits",
+"nativo": "Afghan biscuits",
+"pais": "NZ",
+"categoria": "dessert",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "whitebait-fritters",
+"nombre": "Whitebait fritters",
+"nativo": "Whitebait fritters",
+"pais": "NZ",
+"categoria": "snack",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "butter-tarts",
+"nombre": "Butter tarts",
+"nativo": "Butter tarts",
+"pais": "CA",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/butter-tarts.jpg",
+"autor": "Rob Campbell from Toronto, ON, Canada",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "montreal-bagels",
+"nombre": "Montreal bagels",
+"nativo": "Montreal bagels",
+"pais": "CA",
+"categoria": "bread",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "skyr-with-berries",
+"nombre": "Skyr with berries",
+"nativo": "Skyr",
+"pais": "IS",
+"categoria": "breakfast",
+"url": "https://theunitools.com/recipes/skyr-with-berries.jpg",
+"autor": "IcelandicProvisions",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "rugbraud",
+"nombre": "Icelandic rye bread",
+"nativo": "Rúgbrauð",
+"pais": "IS",
+"categoria": "bread",
+"url": "https://theunitools.com/recipes/rugbraud.jpg",
+"autor": "No machine-readable author provided. Sten assumed (based on copyright claims).",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "laksa-singapore",
+"nombre": "Katong laksa",
+"nativo": "Katong laksa",
+"pais": "SG",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/laksa-singapore.jpg",
+"autor": "Giddy98",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "kaya-toast",
+"nombre": "Kaya toast",
+"nativo": "Kaya toast",
+"pais": "SG",
+"categoria": "breakfast",
+"url": "https://theunitools.com/recipes/kaya-toast.jpg",
+"autor": "Pinklily08",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "gua-bao",
+"nombre": "Gua bao",
+"nativo": "刈包",
+"pais": "TW",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/gua-bao.jpg",
+"autor": "LeoAlmighty",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "pineapple-cake",
+"nombre": "Pineapple cake",
+"nativo": "鳳梨酥",
+"pais": "TW",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/pineapple-cake.jpg",
+"autor": "Mk2010",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "shan-noodles",
+"nombre": "Shan noodles",
+"nativo": "ရှမ်းခေါက်ဆွဲ",
+"pais": "MM",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/shan-noodles.jpg",
+"autor": "Mx. Granger",
+"licencia": "CC0"
+},
+{
+"slug": "ohn-no-khao-swe",
+"nombre": "Ohn no khao swe",
+"nativo": "အုန်းနို့ခေါက်ဆွဲ",
+"pais": "MM",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/ohn-no-khao-swe.jpg",
+"autor": "Gary Stevens",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "num-banh-chok",
+"nombre": "Num banh chok",
+"nativo": "នំបញ្ចុក",
+"pais": "KH",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/num-banh-chok.jpg",
+"autor": "Thomas Wanhoff from Siem Reap, Cambodia",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "samlor-korko",
+"nombre": "Samlor korko",
+"nativo": "សម្លកកូរ",
+"pais": "KH",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/samlor-korko.jpg",
+"autor": "Mx. Granger",
+"licencia": "CC0"
+},
+{
+"slug": "torta-frita",
+"nombre": "Torta frita",
+"nativo": "Torta frita",
+"pais": "UY",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/torta-frita.jpg",
+"autor": "Jerowiki",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "buseca",
+"nombre": "Buseca",
+"nativo": "Buseca",
+"pais": "UY",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/buseca.jpg",
+"autor": "LukeWiller",
+"licencia": "CC BY 3.0"
+},
+{
+"slug": "kak-ik",
+"nombre": "Kak'ik",
+"nativo": "Kak'ik",
+"pais": "GT",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/kak-ik.jpg",
+"autor": "Hermann Luyken",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "rellenitos",
+"nombre": "Rellenitos",
+"nativo": "Rellenitos de plátano",
+"pais": "GT",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/rellenitos.jpg",
+"autor": "Celina",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "pollo-guisado-dominicano",
+"nombre": "Pollo guisado",
+"nativo": "Pollo guisado dominicano",
+"pais": "DO",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "habichuelas-con-dulce",
+"nombre": "Sweet cream of beans",
+"nativo": "Habichuelas con dulce",
+"pais": "DO",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/habichuelas-con-dulce.jpg",
+"autor": "Arlene Campusano",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "trinidad-roti",
+"nombre": "Trinidad roti",
+"nativo": "Buss up shut",
+"pais": "TT",
+"categoria": "bread",
+"url": "https://theunitools.com/recipes/trinidad-roti.jpg",
+"autor": "Gary Soup",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "pelau",
+"nombre": "Pelau",
+"nativo": "Pelau",
+"pais": "TT",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/pelau.jpg",
+"autor": "Arnold Gatilao from Oakland, CA, USA",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "hallaca",
+"nombre": "Hallaca",
+"nativo": "Hallaca",
+"pais": "VE",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/hallaca.jpg",
+"autor": "Wilfredor",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "asado-negro",
+"nombre": "Asado negro",
+"nativo": "Asado negro",
+"pais": "VE",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/asado-negro.jpg",
+"autor": "Ferchoelmejor",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "pique-macho",
+"nombre": "Pique macho",
+"nativo": "Pique macho",
+"pais": "BO",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/pique-macho.jpg",
+"autor": "fabulousfabs",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "api-morado",
+"nombre": "Api morado",
+"nativo": "Api morado",
+"pais": "BO",
+"categoria": "drink",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "ceviche-ecuatoriano",
+"nombre": "Ecuadorian ceviche",
+"nativo": "Ceviche de camarón",
+"pais": "EC",
+"categoria": "salad",
+"url": "https://theunitools.com/recipes/ceviche-ecuatoriano.jpg",
+"autor": "Kevinmero",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "fanesca",
+"nombre": "Fanesca",
+"nativo": "Fanesca",
+"pais": "EC",
+"categoria": "soup",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "carimanola",
+"nombre": "Carimañola",
+"nativo": "Carimañola",
+"pais": "PA",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/carimanola.jpg",
+"autor": "Jdvillalobos",
+"licencia": "CC BY 3.0"
+},
+{
+"slug": "arroz-con-coco",
+"nombre": "Coconut rice",
+"nativo": "Arroz con coco",
+"pais": "PA",
+"categoria": "side",
+"url": "https://theunitools.com/recipes/arroz-con-coco.jpg",
+"autor": "Gunawan Kartapranata",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "kugelis",
+"nombre": "Kugelis",
+"nativo": "Kugelis",
+"pais": "LT",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/kugelis.jpg",
+"autor": "Eden, Janine and Jim",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "sakotis",
+"nombre": "Šakotis",
+"nativo": "Šakotis",
+"pais": "LT",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/sakotis.jpg",
+"autor": "Sven Teschke",
+"licencia": "CC BY-SA 3.0 de"
+},
+{
+"slug": "sklandrausis",
+"nombre": "Sklandrausis",
+"nativo": "Sklandrausis",
+"pais": "LV",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/sklandrausis.jpg",
+"autor": "Silvija Dalge Tetere",
+"licencia": "CC BY 3.0"
+},
+{
+"slug": "skabu-putra",
+"nombre": "Skābputra",
+"nativo": "Skābputra",
+"pais": "LV",
+"categoria": "soup",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "verivorst",
+"nombre": "Verivorst",
+"nativo": "Verivorst",
+"pais": "EE",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/verivorst.jpg",
+"autor": "Pikk de Päkk",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "kohuke",
+"nombre": "Kohuke",
+"nativo": "Kohuke",
+"pais": "EE",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/kohuke.jpg",
+"autor": "MOs810",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "kolduny",
+"nombre": "Kalduny",
+"nativo": "Калдуны",
+"pais": "BY",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "kholodnik",
+"nombre": "Kholodnik",
+"nativo": "Халаднік",
+"pais": "BY",
+"categoria": "soup",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "zemiakove-placky",
+"nombre": "Zemiakové placky",
+"nativo": "Zemiakové placky",
+"pais": "SK",
+"categoria": "snack",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "sladke-buchty",
+"nombre": "Buchty",
+"nativo": "Buchty",
+"pais": "SK",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/sladke-buchty.jpg",
+"autor": "Ceridan",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "struklji",
+"nombre": "Štruklji",
+"nativo": "Štruklji",
+"pais": "SI",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/struklji.jpg",
+"autor": "Hladnikm",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "kranjska-klobasa",
+"nombre": "Carniolan sausage",
+"nativo": "Kranjska klobasa",
+"pais": "SI",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/kranjska-klobasa.jpg",
+"autor": "ModriDirkac",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "begova-corba",
+"nombre": "Begova čorba",
+"nativo": "Begova čorba",
+"pais": "BA",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/begova-corba.jpg",
+"autor": "BiHVolim",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "tufahije",
+"nombre": "Tufahije",
+"nativo": "Tufahije",
+"pais": "BA",
+"categoria": "dessert",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "ohridska-pastrmka",
+"nombre": "Ohrid trout",
+"nativo": "Ohridska pastrmka",
+"pais": "MK",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/ohridska-pastrmka.jpg",
+"autor": "Mihail Verbal",
+"licencia": "CC BY 4.0"
+},
+{
+"slug": "pastrmajlija",
+"nombre": "Pastrmajlija",
+"nativo": "Пастрмалија",
+"pais": "MK",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/pastrmajlija.jpg",
+"autor": "Dan from Brussels, Europe",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "olla-de-carne",
+"nombre": "Olla de carne",
+"nativo": "Olla de carne",
+"pais": "CR",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/olla-de-carne.jpg",
+"autor": "Aleat88",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "chorreadas",
+"nombre": "Chorreadas",
+"nativo": "Chorreadas",
+"pais": "CR",
+"categoria": "breakfast",
+"url": "https://theunitools.com/recipes/chorreadas.jpg",
+"autor": "Nelson Fernando Sotelo Castro",
+"licencia": "CC BY 2.0"
+},
+{
+"slug": "montucas",
+"nombre": "Montucas",
+"nativo": "Montucas",
+"pais": "HN",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "pastelitos-hondurenos",
+"nombre": "Pastelitos",
+"nativo": "Pastelitos de perro",
+"pais": "HN",
+"categoria": "snack",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "vigoron",
+"nombre": "Vigorón",
+"nativo": "Vigorón",
+"pais": "NI",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/vigoron.jpg",
+"autor": "Nicaraguan food",
+"licencia": "Public domain"
+},
+{
+"slug": "indio-viejo",
+"nombre": "Indio viejo",
+"nativo": "Indio viejo",
+"pais": "NI",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/indio-viejo.jpg",
+"autor": "MiguelRamirez77",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "vori-vori",
+"nombre": "Vori vori",
+"nativo": "Vori vori",
+"pais": "PY",
+"categoria": "soup",
+"url": "https://theunitools.com/recipes/vori-vori.jpg",
+"autor": "Overkill53",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "mbeju",
+"nombre": "Mbejú",
+"nativo": "Mbejú",
+"pais": "PY",
+"categoria": "bread",
+"url": "https://theunitools.com/recipes/mbeju.jpg",
+"autor": "Patty P",
+"licencia": "Public domain"
+},
+{
+"slug": "musakhan",
+"nombre": "Musakhan",
+"nativo": "مسخن",
+"pais": "JO",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/musakhan.jpg",
+"autor": "Kokaly",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "galayet-bandora",
+"nombre": "Galayet bandora",
+"nativo": "قلاية بندورة",
+"pais": "JO",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "omani-halwa",
+"nombre": "Omani halwa",
+"nativo": "حلوى عمانية",
+"pais": "OM",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/omani-halwa.jpg",
+"autor": "Silpa11",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "maqdeed",
+"nombre": "Maqdeed",
+"nativo": "مقديد",
+"pais": "OM",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "zurbian",
+"nombre": "Zurbian",
+"nativo": "زربيان",
+"pais": "YE",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/zurbian.jpg",
+"autor": "AninnymouseEditor",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "fahsa",
+"nombre": "Fahsa",
+"nativo": "فحسة",
+"pais": "YE",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/fahsa.jpg",
+"autor": "SharabSalam",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "kuwaiti-jireesh",
+"nombre": "Kuwaiti gereesh",
+"nativo": "قريش",
+"pais": "KW",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "kuwaiti-darabeel",
+"nombre": "Darabeel",
+"nativo": "درابيل",
+"pais": "KW",
+"categoria": "dessert",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "rechta",
+"nombre": "Rechta",
+"nativo": "رشتة",
+"pais": "DZ",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/rechta.jpg",
+"autor": "Romaissaroro",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "makroud",
+"nombre": "Makroud",
+"nativo": "مقروض",
+"pais": "DZ",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/makroud.jpg",
+"autor": "Touzrimounir",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "gurasa",
+"nombre": "Gurasa",
+"nativo": "قراصة",
+"pais": "SD",
+"categoria": "bread",
+"url": "https://theunitools.com/recipes/gurasa.jpg",
+"autor": "Zahraswaty",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "salata-aswad",
+"nombre": "Salata aswad",
+"nativo": "سلطة أسود",
+"pais": "SD",
+"categoria": "salad",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "mchuzi-wa-samaki",
+"nombre": "Mchuzi wa samaki",
+"nativo": "Mchuzi wa samaki",
+"pais": "TZ",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "vitumbua",
+"nombre": "Vitumbua",
+"nativo": "Vitumbua",
+"pais": "TZ",
+"categoria": "breakfast",
+"url": "https://theunitools.com/recipes/vitumbua.jpg",
+"autor": "Imaculate",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "eru",
+"nombre": "Eru",
+"nativo": "Eru",
+"pais": "CM",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/eru.jpg",
+"autor": "Minette Lontsie",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "koki-corn",
+"nombre": "Koki",
+"nativo": "Koki",
+"pais": "CM",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "kleftiko",
+"nombre": "Kleftiko",
+"nativo": "Κλέφτικο",
+"pais": "CY",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/kleftiko.jpg",
+"autor": "Haydn Blackey",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "koupepia",
+"nombre": "Koupepia",
+"nativo": "Κουπέπια",
+"pais": "CY",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "lampuki-pie",
+"nombre": "Lampuki pie",
+"nativo": "Torta tal-lampuki",
+"pais": "MT",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "imqaret",
+"nombre": "Imqaret",
+"nativo": "Imqaret",
+"pais": "MT",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/imqaret.jpg",
+"autor": "larrylurex",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "fergese",
+"nombre": "Fërgesë",
+"nativo": "Fërgesë",
+"pais": "AL",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/fergese.jpg",
+"autor": "Berishasinan",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "ballokume",
+"nombre": "Ballokume",
+"nativo": "Ballokume",
+"pais": "AL",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/ballokume.jpg",
+"autor": "Beseni2022",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "sarmale-moldovenesti",
+"nombre": "Moldovan sarmale",
+"nativo": "Sarmale",
+"pais": "MD",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "mucenici",
+"nombre": "Mucenici",
+"nativo": "Mucenici",
+"pais": "MD",
+"categoria": "dessert",
+"url": "https://theunitools.com/recipes/mucenici.jpg",
+"autor": "Defy the wind",
+"licencia": "Public domain"
+},
+{
+"slug": "kuurdak",
+"nombre": "Kuurdak",
+"nativo": "Куурдак",
+"pais": "KG",
+"categoria": "main",
+"url": "https://theunitools.com/recipes/kuurdak.jpg",
+"autor": "Rio Murr from Minsk, Belarus",
+"licencia": "CC BY-SA 2.0"
+},
+{
+"slug": "boorsok",
+"nombre": "Boorsok",
+"nativo": "Боорсок",
+"pais": "KG",
+"categoria": "bread",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "tushbera",
+"nombre": "Tushbera",
+"nativo": "Тушбера",
+"pais": "TJ",
+"categoria": "soup",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "chakka",
+"nombre": "Chakka",
+"nativo": "Чакка",
+"pais": "TJ",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/chakka.jpg",
+"autor": "Kliek",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "khuushuur",
+"nombre": "Khuushuur",
+"nativo": "Хуушуур",
+"pais": "MN",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/khuushuur.jpg",
+"autor": "Sivserver",
+"licencia": "CC BY-SA 3.0"
+},
+{
+"slug": "suutei-tsai",
+"nombre": "Suutei tsai",
+"nativo": "Сүүтэй цай",
+"pais": "MN",
+"categoria": "drink",
+"url": "https://theunitools.com/recipes/suutei-tsai.jpg",
+"autor": "Popolon",
+"licencia": "CC BY-SA 4.0"
+},
+{
+"slug": "ashak",
+"nombre": "Ashak",
+"nativo": "آشک",
+"pais": "AF",
+"categoria": "main",
+"url": null,
+"autor": null,
+"licencia": null
+},
+{
+"slug": "bolani",
+"nombre": "Bolani",
+"nativo": "بولانی",
+"pais": "AF",
+"categoria": "snack",
+"url": "https://theunitools.com/recipes/bolani.jpg",
+"autor": "Tunshi",
+"licencia": "CC BY-SA 4.0"
+}
+]
+}
