@@ -2,8 +2,11 @@
    - La página se pide primero a internet (para tener siempre la última versión) y, si no hay
      cobertura o tarda más de 3 segundos, se usa la copia guardada. Así funciona dentro del súper.
    - Iconos y archivos propios: se sirven de la copia guardada.
-   - Tipografías de Google: se usan de la copia y se actualizan en segundo plano. */
-const VERSION = 'mci-v23-2026-12-01';
+   - Tipografías de Google: se usan de la copia y se actualizan en segundo plano.
+   - Actualizaciones: al publicar un cambio, sube VERSION (y VERSION_APP en index.html). Los móviles
+     instalados la detectan solos, se activa al momento (skipWaiting + clients.claim), se borra la
+     copia antigua y la app enseña «Hay una versión nueva, toca para actualizar». */
+const VERSION = 'mci-v24-2026-12-01';
 const CORE = [
   './',
   './index.html',
