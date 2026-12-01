@@ -3,7 +3,7 @@
      cobertura o tarda más de 3 segundos, se usa la copia guardada. Así funciona dentro del súper.
    - Iconos y archivos propios: se sirven de la copia guardada.
    - Tipografías de Google: se usan de la copia y se actualizan en segundo plano. */
-const VERSION = 'mci-v21-2026-12-01';
+const VERSION = 'mci-v22-2026-12-01';
 const CORE = [
   './',
   './index.html',

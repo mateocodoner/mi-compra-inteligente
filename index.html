@@ -1688,7 +1688,38 @@ function proponerMenu(){
     }
     if(best){ state.menu[i][m]=best.r.id; aprovechar(); }
   }
+  ajustarAlPresupuesto();
+  for(let v=0;v<3&&acercarAlPresupuesto();v++);   // varias pasadas hasta quedarse cerca del presupuesto
   ajustarAlPresupuesto(); aprovechar();
+}
+
+// Si el menú sale muy por debajo del presupuesto, cambia platos por otros mejores (más carne, pescado,
+// caprichos…) hasta acercarse a lo que se quiere gastar, sin pasarse y sin tirar más comida.
+function acercarAlPresupuesto(){
+  const h=state.hogar, L=limite(), meta=L*0.98;
+  if(calcularCesta().total>=L*0.94) return 0;
+  const antes=new Set(state.anteriores||[]);
+  const huecos=[];
+  state.menu.forEach((d,i)=>MOMENTOS.forEach(m=>{ if(enCompra(i)&&!esDiaReciclaje(i)&&d[m]&&!(state.fijados||{})[i+'-'+m]) huecos.push([i,m]); }));
+  for(let k=huecos.length-1;k>0;k--){ const j=Math.floor(Math.random()*(k+1)); [huecos[k],huecos[j]]=[huecos[j],huecos[k]]; }
+  let cambios=0;
+  for(let n=0;n<huecos.length;n++){
+    const [i,m]=huecos[n], c=calcularCesta();
+    if(c.total>=L*0.94) break;
+    const porHueco=(meta-c.total)/(huecos.length-n);   // lo que falta, repartido entre los huecos que quedan
+    let best=null;
+    for(const r of RECETAS){
+      if(r.aprov||r.id===state.menu[i][m]||!r.momentos.includes(m)||!compatible(r)||vecesEnMenu(r.id)>=1||antes.has(r.id)) continue;
+      if(h.rapido&&r.min>30) continue;
+      const nc=calcularCesta(menuCon(i,m,r.id)), delta=nc.total-c.total;
+      if(delta<0.3||nc.total>meta||nc.desperdicio>c.desperdicio+0.5) continue;
+      const sc=Math.abs(delta-porHueco);
+      if(!best||sc<best.sc) best={r,sc};
+    }
+    if(best){ state.menu[i][m]=best.r.id; cambios++; }
+  }
+  if(cambios) aprovechar();
+  return cambios;
 }
 
 
@@ -2082,7 +2113,7 @@ function render(){
 
 const aviso=`<p class="aviso">Precios orientativos de demostración. App independiente, sin relación con ningún supermercado.</p>`;
 
-const VERSION_APP='21 · 1 dic';  // súbela en cada cambio: sirve para saber qué versión tiene cada móvil
+const VERSION_APP='22 · 1 dic';  // súbela en cada cambio: sirve para saber qué versión tiene cada móvil
 const PRESU_MIN=20, PRESU_MAX=400;
 const FRECUENCIAS=[[7,'Toda la semana','De lunes a domingo'],[4,'4 días','Desde hoy'],[3,'3 días','Desde hoy'],[2,'2 días','Desde hoy']];
 function vHogar(){
