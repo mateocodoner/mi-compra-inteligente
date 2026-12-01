@@ -1,0 +1,3200 @@
+[
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00001",
+  "name": "Pechuga de pollo fileteada Bandeja 1 kg",
+  "sku": "FICT-00001",
+  "offers": {
+   "price": 6.39,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Carne",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00002",
+  "name": "Muslos de pollo Bandeja 1 kg",
+  "sku": "FICT-00002",
+  "offers": {
+   "price": 2.95,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Carne",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00003",
+  "name": "Carne picada mixta Bandeja 500 g",
+  "sku": "FICT-00003",
+  "offers": {
+   "price": 4.09,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Carne",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00004",
+  "name": "Lomo de cerdo en filetes Bandeja 500 g",
+  "sku": "FICT-00004",
+  "offers": {
+   "price": 3.7,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Carne",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00005",
+  "name": "Huevos L Docena",
+  "sku": "FICT-00005",
+  "offers": {
+   "price": 2.65,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Huevos, leche y mantequilla",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00006",
+  "name": "Patatas Malla 3 kg",
+  "sku": "FICT-00006",
+  "offers": {
+   "price": 4.35,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00007",
+  "name": "Cebollas Malla 1 kg",
+  "sku": "FICT-00007",
+  "offers": {
+   "price": 1.45,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00008",
+  "name": "Zanahorias Bolsa 1 kg",
+  "sku": "FICT-00008",
+  "offers": {
+   "price": 1.02,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00009",
+  "name": "Tomates Bandeja 1 kg",
+  "sku": "FICT-00009",
+  "offers": {
+   "price": 2.3,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00010",
+  "name": "Calabacín A granel, por 500 g",
+  "sku": "FICT-00010",
+  "offers": {
+   "price": 0.99,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00011",
+  "name": "Pimientos tricolor Bandeja 3 ud",
+  "sku": "FICT-00011",
+  "offers": {
+   "price": 1.89,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00012",
+  "name": "Lechuga romana Unidad",
+  "sku": "FICT-00012",
+  "offers": {
+   "price": 0.85,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00013",
+  "name": "Pepino Unidad",
+  "sku": "FICT-00013",
+  "offers": {
+   "price": 0.55,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00014",
+  "name": "Champiñón laminado Bandeja 250 g",
+  "sku": "FICT-00014",
+  "offers": {
+   "price": 1.31,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00015",
+  "name": "Filetes de merluza Bolsa 1 kg",
+  "sku": "FICT-00015",
+  "offers": {
+   "price": 7.25,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Congelados",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00016",
+  "name": "Brócoli Bolsa 1 kg",
+  "sku": "FICT-00016",
+  "offers": {
+   "price": 1.95,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Congelados",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00017",
+  "name": "Judías verdes Bolsa 1 kg",
+  "sku": "FICT-00017",
+  "offers": {
+   "price": 1.6,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Congelados",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00018",
+  "name": "Guisantes Bolsa 1 kg",
+  "sku": "FICT-00018",
+  "offers": {
+   "price": 1.55,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Congelados",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00019",
+  "name": "Lentejas pardinas Paquete 1 kg",
+  "sku": "FICT-00019",
+  "offers": {
+   "price": 2.15,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Arroz, legumbres y pasta",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00020",
+  "name": "Arroz redondo Paquete 1 kg",
+  "sku": "FICT-00020",
+  "offers": {
+   "price": 1.42,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Arroz, legumbres y pasta",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00021",
+  "name": "Macarrones Paquete 1 kg",
+  "sku": "FICT-00021",
+  "offers": {
+   "price": 1.3,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Arroz, legumbres y pasta",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00022",
+  "name": "Espaguetis Paquete 500 g",
+  "sku": "FICT-00022",
+  "offers": {
+   "price": 0.75,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Arroz, legumbres y pasta",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00024",
+  "name": "Atún claro en aceite Pack 3 latas",
+  "sku": "FICT-00024",
+  "offers": {
+   "price": 3.01,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Conservas, caldos y cremas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00025",
+  "name": "Tomate triturado Lata 800 g",
+  "sku": "FICT-00025",
+  "offers": {
+   "price": 0.95,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Conservas, caldos y cremas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00026",
+  "name": "Barra de pan Barra 250 g",
+  "sku": "FICT-00026",
+  "offers": {
+   "price": 0.63,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Panadería y pastelería",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00027",
+  "name": "Tortillas de trigo Paquete 8 ud",
+  "sku": "FICT-00027",
+  "offers": {
+   "price": 1.6,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Panadería y pastelería",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00028",
+  "name": "Queso rallado Bolsa 200 g",
+  "sku": "FICT-00028",
+  "offers": {
+   "price": 1.7,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Queso",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00029",
+  "name": "Aceite de oliva Botella 1 l",
+  "sku": "FICT-00029",
+  "offers": {
+   "price": 6.95,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Aceite, especias y salsas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00030",
+  "name": "Fideos finos Paquete 500 g",
+  "sku": "FICT-00030",
+  "offers": {
+   "price": 0.94,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Arroz, legumbres y pasta",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00031",
+  "name": "Filetes de pechuga de pavo Bandeja 500 g",
+  "sku": "FICT-00031",
+  "offers": {
+   "price": 4.1,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Carne",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00032",
+  "name": "Salchichas frescas de cerdo Bandeja 400 g",
+  "sku": "FICT-00032",
+  "offers": {
+   "price": 2.28,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Carne",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00033",
+  "name": "Hamburguesas de vacuno Pack 4 ud",
+  "sku": "FICT-00033",
+  "offers": {
+   "price": 3.36,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Carne",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00034",
+  "name": "Chorizo dulce Sarta 250 g",
+  "sku": "FICT-00034",
+  "offers": {
+   "price": 2.3,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Charcutería",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00035",
+  "name": "Alubias blancas cocidas Bote, 400 g escurridos",
+  "sku": "FICT-00035",
+  "offers": {
+   "price": 0.88,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Conservas, caldos y cremas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00036",
+  "name": "Lomos de bacalao desalado Bolsa 400 g",
+  "sku": "FICT-00036",
+  "offers": {
+   "price": 5.95,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Congelados",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00037",
+  "name": "Espinacas Bolsa 750 g",
+  "sku": "FICT-00037",
+  "offers": {
+   "price": 1.28,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Congelados",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00038",
+  "name": "Berenjena Unidad",
+  "sku": "FICT-00038",
+  "offers": {
+   "price": 0.94,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00039",
+  "name": "Nata para cocinar Brick 200 ml",
+  "sku": "FICT-00039",
+  "offers": {
+   "price": 0.7,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Huevos, leche y mantequilla",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00040",
+  "name": "Mozzarella fresca Bola 125 g",
+  "sku": "FICT-00040",
+  "offers": {
+   "price": 0.95,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Queso",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00041",
+  "name": "Panecillos de hamburguesa Paquete 4 ud",
+  "sku": "FICT-00041",
+  "offers": {
+   "price": 1.07,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Panadería y pastelería",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00042",
+  "name": "Masa de pizza fresca Unidad",
+  "sku": "FICT-00042",
+  "offers": {
+   "price": 1.34,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Panadería y pastelería",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00043",
+  "name": "Entrecot de vacuno Bandeja 2 piezas, 500 g",
+  "sku": "FICT-00043",
+  "offers": {
+   "price": 9.9,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Carne",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00044",
+  "name": "Ajos Malla 3 cabezas",
+  "sku": "FICT-00044",
+  "offers": {
+   "price": 1.09,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00045",
+  "name": "Calabaza troceada Bandeja 500 g",
+  "sku": "FICT-00045",
+  "offers": {
+   "price": 1.3,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00047",
+  "name": "Bacon en tiras Bandeja 2 × 100 g",
+  "sku": "FICT-00047",
+  "offers": {
+   "price": 1.85,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Charcutería",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00048",
+  "name": "Jamón cocido extra Lonchas 250 g",
+  "sku": "FICT-00048",
+  "offers": {
+   "price": 2.04,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Charcutería",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00049",
+  "name": "Placas de lasaña Caja 250 g",
+  "sku": "FICT-00049",
+  "offers": {
+   "price": 1.08,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Arroz, legumbres y pasta",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00050",
+  "name": "Fideos gruesos Paquete 500 g",
+  "sku": "FICT-00050",
+  "offers": {
+   "price": 0.94,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Arroz, legumbres y pasta",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00051",
+  "name": "Caldo de pollo Brick 1 l",
+  "sku": "FICT-00051",
+  "offers": {
+   "price": 1.0,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Conservas, caldos y cremas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00052",
+  "name": "Salsa pesto Tarro 190 g",
+  "sku": "FICT-00052",
+  "offers": {
+   "price": 2.01,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Aceite, especias y salsas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00053",
+  "name": "Lomos de salmón Bandeja 500 g",
+  "sku": "FICT-00053",
+  "offers": {
+   "price": 7.65,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Pescado y marisco",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00054",
+  "name": "Langostinos cocidos Bandeja 400 g",
+  "sku": "FICT-00054",
+  "offers": {
+   "price": 5.58,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Pescado y marisco",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00055",
+  "name": "Solomillo de cerdo Bandeja 500 g",
+  "sku": "FICT-00055",
+  "offers": {
+   "price": 5.77,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Carne",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00056",
+  "name": "Jamón ibérico de cebo loncheado Sobre 100 g",
+  "sku": "FICT-00056",
+  "offers": {
+   "price": 4.27,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Charcutería",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00057",
+  "name": "Queso manchego curado Cuña 250 g",
+  "sku": "FICT-00057",
+  "offers": {
+   "price": 4.07,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Queso",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00058",
+  "name": "Aguacate Malla 2 ud",
+  "sku": "FICT-00058",
+  "offers": {
+   "price": 2.4,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00059",
+  "name": "Plátano de Canarias Granel · 1 kg",
+  "sku": "FICT-00059",
+  "offers": {
+   "price": 2.09,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00060",
+  "name": "Manzana golden Bolsa 1,5 kg",
+  "sku": "FICT-00060",
+  "offers": {
+   "price": 2.49,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00061",
+  "name": "Naranja de mesa Malla 2 kg",
+  "sku": "FICT-00061",
+  "offers": {
+   "price": 2.65,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00062",
+  "name": "Naranja para zumo Malla 4 kg",
+  "sku": "FICT-00062",
+  "offers": {
+   "price": 4.39,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00063",
+  "name": "Mandarina Malla 1 kg",
+  "sku": "FICT-00063",
+  "offers": {
+   "price": 1.79,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00064",
+  "name": "Limón Malla 4 ud",
+  "sku": "FICT-00064",
+  "offers": {
+   "price": 1.33,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00065",
+  "name": "Pera conferencia Granel · 1 kg",
+  "sku": "FICT-00065",
+  "offers": {
+   "price": 2.06,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00066",
+  "name": "Kiwi Bandeja 6 ud",
+  "sku": "FICT-00066",
+  "offers": {
+   "price": 2.28,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00067",
+  "name": "Fresas Tarrina 500 g",
+  "sku": "FICT-00067",
+  "offers": {
+   "price": 2.5,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00068",
+  "name": "Uva blanca sin pepitas Bandeja 500 g",
+  "sku": "FICT-00068",
+  "offers": {
+   "price": 2.2,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00070",
+  "name": "Frambuesas Tarrina 125 g",
+  "sku": "FICT-00070",
+  "offers": {
+   "price": 2.37,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00071",
+  "name": "Melón Pieza",
+  "sku": "FICT-00071",
+  "offers": {
+   "price": 3.36,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00072",
+  "name": "Sandía Media pieza",
+  "sku": "FICT-00072",
+  "offers": {
+   "price": 3.5,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00073",
+  "name": "Piña Pieza",
+  "sku": "FICT-00073",
+  "offers": {
+   "price": 2.05,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00074",
+  "name": "Mango Pieza",
+  "sku": "FICT-00074",
+  "offers": {
+   "price": 1.5,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00075",
+  "name": "Melocotón Granel · 1 kg",
+  "sku": "FICT-00075",
+  "offers": {
+   "price": 2.24,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00076",
+  "name": "Tomate cherry Tarrina 250 g",
+  "sku": "FICT-00076",
+  "offers": {
+   "price": 1.31,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00077",
+  "name": "Rúcula Bolsa 100 g",
+  "sku": "FICT-00077",
+  "offers": {
+   "price": 1.15,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00078",
+  "name": "Canónigos Bolsa 125 g",
+  "sku": "FICT-00078",
+  "offers": {
+   "price": 1.25,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00079",
+  "name": "Espinaca fresca Bolsa 300 g",
+  "sku": "FICT-00079",
+  "offers": {
+   "price": 1.43,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00080",
+  "name": "Espárragos verdes Manojo 250 g",
+  "sku": "FICT-00080",
+  "offers": {
+   "price": 1.84,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00081",
+  "name": "Coliflor Pieza",
+  "sku": "FICT-00081",
+  "offers": {
+   "price": 1.75,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00082",
+  "name": "Lombarda Pieza",
+  "sku": "FICT-00082",
+  "offers": {
+   "price": 1.39,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00083",
+  "name": "Boniato Granel · 1 kg",
+  "sku": "FICT-00083",
+  "offers": {
+   "price": 1.61,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00084",
+  "name": "Cebolla morada Malla 1 kg",
+  "sku": "FICT-00084",
+  "offers": {
+   "price": 1.34,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00085",
+  "name": "Cebolleta Manojo",
+  "sku": "FICT-00085",
+  "offers": {
+   "price": 0.99,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00086",
+  "name": "Perejil fresco Manojo",
+  "sku": "FICT-00086",
+  "offers": {
+   "price": 0.79,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00087",
+  "name": "Cilantro fresco Manojo",
+  "sku": "FICT-00087",
+  "offers": {
+   "price": 0.85,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00088",
+  "name": "Jengibre Pieza ~100 g",
+  "sku": "FICT-00088",
+  "offers": {
+   "price": 0.54,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00089",
+  "name": "Setas variadas Bandeja 300 g",
+  "sku": "FICT-00089",
+  "offers": {
+   "price": 2.3,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Fruta y verdura",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00090",
+  "name": "Maíz dulce Pack 3 latas",
+  "sku": "FICT-00090",
+  "offers": {
+   "price": 1.85,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Conservas, caldos y cremas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00091",
+  "name": "Pan de molde Paquete 20 rebanadas",
+  "sku": "FICT-00091",
+  "offers": {
+   "price": 1.19,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Panadería y pastelería",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00093",
+  "name": "Picos de pan Bolsa 250 g",
+  "sku": "FICT-00093",
+  "offers": {
+   "price": 0.99,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Panadería y pastelería",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00094",
+  "name": "Croissants Paquete 6 ud",
+  "sku": "FICT-00094",
+  "offers": {
+   "price": 1.71,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Panadería y pastelería",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00095",
+  "name": "Magdalenas Paquete 12 ud",
+  "sku": "FICT-00095",
+  "offers": {
+   "price": 1.73,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Panadería y pastelería",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00096",
+  "name": "Bizcocho de yogur Pieza 450 g",
+  "sku": "FICT-00096",
+  "offers": {
+   "price": 2.16,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Panadería y pastelería",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00097",
+  "name": "Alitas de pollo Bandeja 1 kg",
+  "sku": "FICT-00097",
+  "offers": {
+   "price": 3.5,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Carne",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00098",
+  "name": "Pollo entero Pieza ~1,8 kg",
+  "sku": "FICT-00098",
+  "offers": {
+   "price": 4.86,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Carne",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00099",
+  "name": "Filetes de ternera Bandeja 400 g",
+  "sku": "FICT-00099",
+  "offers": {
+   "price": 5.56,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Carne",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00100",
+  "name": "Costillas de cerdo Bandeja 1 kg",
+  "sku": "FICT-00100",
+  "offers": {
+   "price": 4.9,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Carne",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00101",
+  "name": "Chuletas de cordero Bandeja 500 g",
+  "sku": "FICT-00101",
+  "offers": {
+   "price": 8.5,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Carne",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00102",
+  "name": "Carne picada de vacuno Bandeja 400 g",
+  "sku": "FICT-00102",
+  "offers": {
+   "price": 3.78,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Carne",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00103",
+  "name": "Pechuga de pavo en lonchas Sobre 250 g",
+  "sku": "FICT-00103",
+  "offers": {
+   "price": 2.1,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Charcutería",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00104",
+  "name": "Salchichón Pieza 200 g",
+  "sku": "FICT-00104",
+  "offers": {
+   "price": 1.84,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Charcutería",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00105",
+  "name": "Fuet Pack 2 ud",
+  "sku": "FICT-00105",
+  "offers": {
+   "price": 2.38,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Charcutería",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00106",
+  "name": "Lomo embuchado Sobre 100 g",
+  "sku": "FICT-00106",
+  "offers": {
+   "price": 2.4,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Charcutería",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00107",
+  "name": "Sobrasada Tarrina 200 g",
+  "sku": "FICT-00107",
+  "offers": {
+   "price": 2.13,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Charcutería",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00108",
+  "name": "Salchichas Frankfurt Pack 10 ud",
+  "sku": "FICT-00108",
+  "offers": {
+   "price": 1.68,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Charcutería",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00109",
+  "name": "Dorada Pieza ~400 g",
+  "sku": "FICT-00109",
+  "offers": {
+   "price": 4.41,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Pescado y marisco",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00110",
+  "name": "Lubina Pieza ~400 g",
+  "sku": "FICT-00110",
+  "offers": {
+   "price": 4.05,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Pescado y marisco",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00111",
+  "name": "Sardinas Bandeja 500 g",
+  "sku": "FICT-00111",
+  "offers": {
+   "price": 3.2,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Pescado y marisco",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00112",
+  "name": "Boquerones Bandeja 500 g",
+  "sku": "FICT-00112",
+  "offers": {
+   "price": 3.6,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Pescado y marisco",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00113",
+  "name": "Mejillones Malla 1 kg",
+  "sku": "FICT-00113",
+  "offers": {
+   "price": 2.66,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Pescado y marisco",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00114",
+  "name": "Salmón ahumado Sobre 100 g",
+  "sku": "FICT-00114",
+  "offers": {
+   "price": 2.94,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Pescado y marisco",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00116",
+  "name": "Leche entera Brick 1 l",
+  "sku": "FICT-00116",
+  "offers": {
+   "price": 1.07,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Huevos, leche y mantequilla",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00117",
+  "name": "Leche semidesnatada Pack 6 bricks de 1 l",
+  "sku": "FICT-00117",
+  "offers": {
+   "price": 5.13,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Huevos, leche y mantequilla",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00118",
+  "name": "Leche sin lactosa Brick 1 l",
+  "sku": "FICT-00118",
+  "offers": {
+   "price": 1.1,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Huevos, leche y mantequilla",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00119",
+  "name": "Bebida de avena Brick 1 l",
+  "sku": "FICT-00119",
+  "offers": {
+   "price": 1.37,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Huevos, leche y mantequilla",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00120",
+  "name": "Mantequilla Pastilla 250 g",
+  "sku": "FICT-00120",
+  "offers": {
+   "price": 2.59,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Huevos, leche y mantequilla",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00121",
+  "name": "Nata para montar Brick 200 ml",
+  "sku": "FICT-00121",
+  "offers": {
+   "price": 1.0,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Huevos, leche y mantequilla",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00122",
+  "name": "Kéfir Botella 500 g",
+  "sku": "FICT-00122",
+  "offers": {
+   "price": 1.47,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Huevos, leche y mantequilla",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00123",
+  "name": "Queso fresco de Burgos Tarrina 250 g",
+  "sku": "FICT-00123",
+  "offers": {
+   "price": 1.65,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Queso",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00124",
+  "name": "Queso en lonchas Sobre 250 g",
+  "sku": "FICT-00124",
+  "offers": {
+   "price": 2.31,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Queso",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00125",
+  "name": "Rulo de queso de cabra Pieza 200 g",
+  "sku": "FICT-00125",
+  "offers": {
+   "price": 1.79,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Queso",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00126",
+  "name": "Queso parmesano Cuña 200 g",
+  "sku": "FICT-00126",
+  "offers": {
+   "price": 3.75,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Queso",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00127",
+  "name": "Queso para untar Tarrina 300 g",
+  "sku": "FICT-00127",
+  "offers": {
+   "price": 1.85,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Queso",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00128",
+  "name": "Queso feta Tarrina 200 g",
+  "sku": "FICT-00128",
+  "offers": {
+   "price": 2.05,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Queso",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00129",
+  "name": "Yogur natural Pack 8 ud",
+  "sku": "FICT-00129",
+  "offers": {
+   "price": 1.6,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Yogures y postres",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00130",
+  "name": "Yogur griego Pack 6 ud",
+  "sku": "FICT-00130",
+  "offers": {
+   "price": 2.04,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Yogures y postres",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00131",
+  "name": "Yogur de frutas Pack 8 ud",
+  "sku": "FICT-00131",
+  "offers": {
+   "price": 1.7,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Yogures y postres",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00132",
+  "name": "Queso fresco batido Tarrina 500 g",
+  "sku": "FICT-00132",
+  "offers": {
+   "price": 1.4,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Yogures y postres",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00133",
+  "name": "Natillas Pack 4 ud",
+  "sku": "FICT-00133",
+  "offers": {
+   "price": 1.17,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Yogures y postres",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00134",
+  "name": "Flan de huevo Pack 4 ud",
+  "sku": "FICT-00134",
+  "offers": {
+   "price": 1.2,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Yogures y postres",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00135",
+  "name": "Arroz con leche Pack 4 ud",
+  "sku": "FICT-00135",
+  "offers": {
+   "price": 1.57,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Yogures y postres",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00136",
+  "name": "Gelatina de fresa Pack 6 ud",
+  "sku": "FICT-00136",
+  "offers": {
+   "price": 1.04,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Yogures y postres",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00137",
+  "name": "Café molido natural Paquete 250 g",
+  "sku": "FICT-00137",
+  "offers": {
+   "price": 2.35,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Desayuno y dulces",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00139",
+  "name": "Cacao soluble Bote 900 g",
+  "sku": "FICT-00139",
+  "offers": {
+   "price": 3.5,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Desayuno y dulces",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00140",
+  "name": "Cereales copos de maíz Paquete 500 g",
+  "sku": "FICT-00140",
+  "offers": {
+   "price": 1.89,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Desayuno y dulces",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00141",
+  "name": "Muesli con frutas Paquete 750 g",
+  "sku": "FICT-00141",
+  "offers": {
+   "price": 2.64,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Desayuno y dulces",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00142",
+  "name": "Copos de avena Paquete 500 g",
+  "sku": "FICT-00142",
+  "offers": {
+   "price": 1.02,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Desayuno y dulces",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00143",
+  "name": "Galletas María Pack 800 g",
+  "sku": "FICT-00143",
+  "offers": {
+   "price": 1.75,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Desayuno y dulces",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00144",
+  "name": "Galletas con chocolate Paquete 300 g",
+  "sku": "FICT-00144",
+  "offers": {
+   "price": 1.55,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Desayuno y dulces",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00145",
+  "name": "Tortitas de arroz Paquete 130 g",
+  "sku": "FICT-00145",
+  "offers": {
+   "price": 1.04,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Desayuno y dulces",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00146",
+  "name": "Mermelada de fresa Tarro 350 g",
+  "sku": "FICT-00146",
+  "offers": {
+   "price": 1.75,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Desayuno y dulces",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00147",
+  "name": "Miel de flores Tarro 500 g",
+  "sku": "FICT-00147",
+  "offers": {
+   "price": 3.56,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Desayuno y dulces",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00148",
+  "name": "Crema de cacao y avellanas Tarro 500 g",
+  "sku": "FICT-00148",
+  "offers": {
+   "price": 2.86,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Desayuno y dulces",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00149",
+  "name": "Crema de cacahuete Tarro 350 g",
+  "sku": "FICT-00149",
+  "offers": {
+   "price": 2.42,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Desayuno y dulces",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00150",
+  "name": "Azúcar blanco Paquete 1 kg",
+  "sku": "FICT-00150",
+  "offers": {
+   "price": 1.21,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Desayuno y dulces",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00151",
+  "name": "Chocolate negro 70 % Tableta 100 g",
+  "sku": "FICT-00151",
+  "offers": {
+   "price": 1.26,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Desayuno y dulces",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00152",
+  "name": "Té verde Caja 25 bolsitas",
+  "sku": "FICT-00152",
+  "offers": {
+   "price": 1.26,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Desayuno y dulces",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00153",
+  "name": "Manzanilla Caja 25 bolsitas",
+  "sku": "FICT-00153",
+  "offers": {
+   "price": 0.95,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Desayuno y dulces",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00154",
+  "name": "Quinoa Paquete 500 g",
+  "sku": "FICT-00154",
+  "offers": {
+   "price": 2.16,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Arroz, legumbres y pasta",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00155",
+  "name": "Arroz basmati Paquete 1 kg",
+  "sku": "FICT-00155",
+  "offers": {
+   "price": 1.94,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Arroz, legumbres y pasta",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00156",
+  "name": "Cuscús Paquete 500 g",
+  "sku": "FICT-00156",
+  "offers": {
+   "price": 1.35,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Arroz, legumbres y pasta",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00157",
+  "name": "Harina de trigo Paquete 1 kg",
+  "sku": "FICT-00157",
+  "offers": {
+   "price": 0.73,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Arroz, legumbres y pasta",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00158",
+  "name": "Pan rallado Paquete 500 g",
+  "sku": "FICT-00158",
+  "offers": {
+   "price": 0.85,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Arroz, legumbres y pasta",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00159",
+  "name": "Tallarines al huevo Paquete 500 g",
+  "sku": "FICT-00159",
+  "offers": {
+   "price": 1.26,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Arroz, legumbres y pasta",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00160",
+  "name": "Garbanzos secos Paquete 1 kg",
+  "sku": "FICT-00160",
+  "offers": {
+   "price": 1.62,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Arroz, legumbres y pasta",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00162",
+  "name": "Aceitunas rellenas de anchoa Lata pack 3",
+  "sku": "FICT-00162",
+  "offers": {
+   "price": 2.1,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Conservas, caldos y cremas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00163",
+  "name": "Pimientos del piquillo Lata 250 g",
+  "sku": "FICT-00163",
+  "offers": {
+   "price": 1.65,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Conservas, caldos y cremas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00164",
+  "name": "Espárragos blancos Bote 9 piezas",
+  "sku": "FICT-00164",
+  "offers": {
+   "price": 2.47,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Conservas, caldos y cremas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00165",
+  "name": "Sardinas en aceite Pack 3 latas",
+  "sku": "FICT-00165",
+  "offers": {
+   "price": 2.4,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Conservas, caldos y cremas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00166",
+  "name": "Mejillones en escabeche Pack 3 latas",
+  "sku": "FICT-00166",
+  "offers": {
+   "price": 3.2,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Conservas, caldos y cremas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00167",
+  "name": "Corazones de alcachofa Bote 400 g",
+  "sku": "FICT-00167",
+  "offers": {
+   "price": 1.95,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Conservas, caldos y cremas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00168",
+  "name": "Gazpacho Brick 1 l",
+  "sku": "FICT-00168",
+  "offers": {
+   "price": 2.2,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Conservas, caldos y cremas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00169",
+  "name": "Caldo de verduras Brick 1 l",
+  "sku": "FICT-00169",
+  "offers": {
+   "price": 1.21,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Conservas, caldos y cremas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00170",
+  "name": "Aceite de girasol Botella 1 l",
+  "sku": "FICT-00170",
+  "offers": {
+   "price": 1.95,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Aceite, especias y salsas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00171",
+  "name": "Vinagre de vino Botella 1 l",
+  "sku": "FICT-00171",
+  "offers": {
+   "price": 0.72,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Aceite, especias y salsas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00172",
+  "name": "Sal fina Paquete 1 kg",
+  "sku": "FICT-00172",
+  "offers": {
+   "price": 0.3,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Aceite, especias y salsas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00173",
+  "name": "Pimienta negra molida Bote 45 g",
+  "sku": "FICT-00173",
+  "offers": {
+   "price": 1.1,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Aceite, especias y salsas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00174",
+  "name": "Orégano Bote 12 g",
+  "sku": "FICT-00174",
+  "offers": {
+   "price": 0.82,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Aceite, especias y salsas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00175",
+  "name": "Comino molido Bote 40 g",
+  "sku": "FICT-00175",
+  "offers": {
+   "price": 1.0,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Aceite, especias y salsas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00176",
+  "name": "Curry Bote 40 g",
+  "sku": "FICT-00176",
+  "offers": {
+   "price": 1.05,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Aceite, especias y salsas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00177",
+  "name": "Mayonesa Bote 450 ml",
+  "sku": "FICT-00177",
+  "offers": {
+   "price": 1.52,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Aceite, especias y salsas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00178",
+  "name": "Ketchup Bote 560 g",
+  "sku": "FICT-00178",
+  "offers": {
+   "price": 1.39,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Aceite, especias y salsas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00179",
+  "name": "Mostaza Bote 260 g",
+  "sku": "FICT-00179",
+  "offers": {
+   "price": 0.98,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Aceite, especias y salsas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00180",
+  "name": "Salsa de soja Botella 150 ml",
+  "sku": "FICT-00180",
+  "offers": {
+   "price": 1.17,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Aceite, especias y salsas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00181",
+  "name": "Patatas fritas Bolsa 160 g",
+  "sku": "FICT-00181",
+  "offers": {
+   "price": 1.2,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Aperitivos",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00182",
+  "name": "Cóctel de frutos secos Bolsa 200 g",
+  "sku": "FICT-00182",
+  "offers": {
+   "price": 2.3,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Aperitivos",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00183",
+  "name": "Almendras tostadas Bolsa 200 g",
+  "sku": "FICT-00183",
+  "offers": {
+   "price": 2.34,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Aperitivos",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00185",
+  "name": "Hummus Tarrina 240 g",
+  "sku": "FICT-00185",
+  "offers": {
+   "price": 1.53,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Aperitivos",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00186",
+  "name": "Guacamole Tarrina 200 g",
+  "sku": "FICT-00186",
+  "offers": {
+   "price": 1.75,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Aperitivos",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00187",
+  "name": "Palomitas para microondas Pack 3 bolsas",
+  "sku": "FICT-00187",
+  "offers": {
+   "price": 1.3,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Aperitivos",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00188",
+  "name": "Agua mineral Pack 6 × 1,5 l",
+  "sku": "FICT-00188",
+  "offers": {
+   "price": 1.54,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Bebidas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00189",
+  "name": "Agua con gas Pack 6 × 1 l",
+  "sku": "FICT-00189",
+  "offers": {
+   "price": 2.4,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Bebidas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00190",
+  "name": "Refresco de cola Botella 2 l",
+  "sku": "FICT-00190",
+  "offers": {
+   "price": 1.25,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Bebidas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00191",
+  "name": "Refresco de cola zero Pack 9 latas",
+  "sku": "FICT-00191",
+  "offers": {
+   "price": 3.15,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Bebidas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00192",
+  "name": "Refresco de naranja Botella 2 l",
+  "sku": "FICT-00192",
+  "offers": {
+   "price": 1.18,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Bebidas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00193",
+  "name": "Zumo de naranja Brick 1 l",
+  "sku": "FICT-00193",
+  "offers": {
+   "price": 1.28,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Bebidas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00194",
+  "name": "Cerveza Pack 6 latas",
+  "sku": "FICT-00194",
+  "offers": {
+   "price": 2.97,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Bebidas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00195",
+  "name": "Cerveza sin alcohol Pack 6 latas",
+  "sku": "FICT-00195",
+  "offers": {
+   "price": 3.4,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Bebidas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00196",
+  "name": "Vino tinto Botella 75 cl",
+  "sku": "FICT-00196",
+  "offers": {
+   "price": 3.25,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Bebidas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00197",
+  "name": "Vino blanco Botella 75 cl",
+  "sku": "FICT-00197",
+  "offers": {
+   "price": 2.75,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Bebidas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00198",
+  "name": "Bebida isotónica Botella 1,5 l",
+  "sku": "FICT-00198",
+  "offers": {
+   "price": 1.26,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Bebidas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00199",
+  "name": "Verduras para wok Bolsa 600 g",
+  "sku": "FICT-00199",
+  "offers": {
+   "price": 1.98,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Congelados",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00200",
+  "name": "Pizza congelada Pieza 400 g",
+  "sku": "FICT-00200",
+  "offers": {
+   "price": 2.58,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Congelados",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00201",
+  "name": "Croquetas de jamón Bolsa 500 g",
+  "sku": "FICT-00201",
+  "offers": {
+   "price": 2.2,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Congelados",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00202",
+  "name": "Patatas fritas congeladas Bolsa 1 kg",
+  "sku": "FICT-00202",
+  "offers": {
+   "price": 1.65,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Congelados",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00203",
+  "name": "Varitas de merluza Caja 400 g",
+  "sku": "FICT-00203",
+  "offers": {
+   "price": 1.95,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Congelados",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00204",
+  "name": "Empanadillas de atún Caja 8 ud",
+  "sku": "FICT-00204",
+  "offers": {
+   "price": 2.31,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Congelados",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00205",
+  "name": "Helado de vainilla Tarrina 1 l",
+  "sku": "FICT-00205",
+  "offers": {
+   "price": 2.38,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Congelados",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00206",
+  "name": "Cubitos de hielo Bolsa 2 kg",
+  "sku": "FICT-00206",
+  "offers": {
+   "price": 0.95,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Congelados",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00208",
+  "name": "Lavavajillas a mano Botella 750 ml",
+  "sku": "FICT-00208",
+  "offers": {
+   "price": 0.93,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Limpieza y hogar",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00209",
+  "name": "Detergente para ropa Botella 40 lavados",
+  "sku": "FICT-00209",
+  "offers": {
+   "price": 6.49,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Limpieza y hogar",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00210",
+  "name": "Suavizante Botella 2 l",
+  "sku": "FICT-00210",
+  "offers": {
+   "price": 2.27,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Limpieza y hogar",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00211",
+  "name": "Lejía Botella 2 l",
+  "sku": "FICT-00211",
+  "offers": {
+   "price": 0.95,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Limpieza y hogar",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00212",
+  "name": "Friegasuelos Botella 1,5 l",
+  "sku": "FICT-00212",
+  "offers": {
+   "price": 1.44,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Limpieza y hogar",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00213",
+  "name": "Limpiador multiusos Spray 750 ml",
+  "sku": "FICT-00213",
+  "offers": {
+   "price": 1.55,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Limpieza y hogar",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00214",
+  "name": "Papel higiénico Pack 12 rollos",
+  "sku": "FICT-00214",
+  "offers": {
+   "price": 4.84,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Limpieza y hogar",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00215",
+  "name": "Papel de cocina Pack 3 rollos",
+  "sku": "FICT-00215",
+  "offers": {
+   "price": 2.04,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Limpieza y hogar",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00216",
+  "name": "Servilletas Paquete 100 ud",
+  "sku": "FICT-00216",
+  "offers": {
+   "price": 0.99,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Limpieza y hogar",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00217",
+  "name": "Bolsas de basura Rollo 15 ud",
+  "sku": "FICT-00217",
+  "offers": {
+   "price": 1.54,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Limpieza y hogar",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00218",
+  "name": "Estropajos Pack 3 ud",
+  "sku": "FICT-00218",
+  "offers": {
+   "price": 1.07,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Limpieza y hogar",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00219",
+  "name": "Papel de aluminio Rollo 30 m",
+  "sku": "FICT-00219",
+  "offers": {
+   "price": 1.6,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Limpieza y hogar",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00220",
+  "name": "Film transparente Rollo 30 m",
+  "sku": "FICT-00220",
+  "offers": {
+   "price": 1.16,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Limpieza y hogar",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00221",
+  "name": "Gel de ducha Botella 750 ml",
+  "sku": "FICT-00221",
+  "offers": {
+   "price": 1.47,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Higiene y cuidado personal",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00222",
+  "name": "Champú Botella 400 ml",
+  "sku": "FICT-00222",
+  "offers": {
+   "price": 1.7,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Higiene y cuidado personal",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00223",
+  "name": "Pasta de dientes Tubo 75 ml",
+  "sku": "FICT-00223",
+  "offers": {
+   "price": 1.26,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Higiene y cuidado personal",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00224",
+  "name": "Cepillo de dientes Pack 2 ud",
+  "sku": "FICT-00224",
+  "offers": {
+   "price": 1.65,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Higiene y cuidado personal",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00225",
+  "name": "Desodorante Spray 200 ml",
+  "sku": "FICT-00225",
+  "offers": {
+   "price": 1.35,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Higiene y cuidado personal",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00226",
+  "name": "Jabón de manos Dosificador 500 ml",
+  "sku": "FICT-00226",
+  "offers": {
+   "price": 1.13,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Higiene y cuidado personal",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00227",
+  "name": "Crema corporal Bote 400 ml",
+  "sku": "FICT-00227",
+  "offers": {
+   "price": 2.5,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Higiene y cuidado personal",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00228",
+  "name": "Compresas Paquete 16 ud",
+  "sku": "FICT-00228",
+  "offers": {
+   "price": 1.6,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Higiene y cuidado personal",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00229",
+  "name": "Maquinillas de afeitar Pack 4 ud",
+  "sku": "FICT-00229",
+  "offers": {
+   "price": 2.8,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Higiene y cuidado personal",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00231",
+  "name": "Pañales talla 4 Paquete 44 ud",
+  "sku": "FICT-00231",
+  "offers": {
+   "price": 7.65,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Bebé",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00232",
+  "name": "Toallitas de bebé Paquete 80 ud",
+  "sku": "FICT-00232",
+  "offers": {
+   "price": 1.61,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Bebé",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00233",
+  "name": "Potito de frutas Pack 2 tarritos",
+  "sku": "FICT-00233",
+  "offers": {
+   "price": 1.84,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Bebé",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00234",
+  "name": "Pienso para perro Saco 4 kg",
+  "sku": "FICT-00234",
+  "offers": {
+   "price": 7.73,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Mascotas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00235",
+  "name": "Pienso para gato Saco 1,5 kg",
+  "sku": "FICT-00235",
+  "offers": {
+   "price": 4.46,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Mascotas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00236",
+  "name": "Arena para gatos Saco 5 kg",
+  "sku": "FICT-00236",
+  "offers": {
+   "price": 2.99,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Mascotas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00237",
+  "name": "Pimentón dulce Bote 75 g",
+  "sku": "FICT-00237",
+  "offers": {
+   "price": 1.18,
+   "priceCurrency": "EUR"
+  },
+  "brand": "Marca ficticia",
+  "category": "Aceite, especias y salsas",
+  "available": true,
+  "scrapedAt": "2026-11-26T12:00:00.000Z",
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00002",
+  "name": "Precio absurdo",
+  "sku": "FICT-00002",
+  "offers": {
+   "price": 295.0,
+   "priceCurrency": "EUR"
+  },
+  "_ficticio": true
+ },
+ {
+  "url": "https://tienda.ejemplo/producto/FICT-00003",
+  "name": "Precio a cero",
+  "sku": "FICT-00003",
+  "offers": {
+   "price": 0,
+   "priceCurrency": "EUR"
+  },
+  "_ficticio": true
+ }
+]

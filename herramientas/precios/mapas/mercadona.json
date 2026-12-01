@@ -1,0 +1,953 @@
+{
+ "_ayuda": "producto de la app -> referencia del súper. 'factor' convierte el envase del súper al de la app (p. ej. 2 si la app usa 1 kg y el súper vende 500 g).",
+ "productos": {
+  "pechuga": {
+   "ref": "FICT-00001",
+   "factor": 1
+  },
+  "muslos": {
+   "ref": "FICT-00002",
+   "factor": 1
+  },
+  "picada": {
+   "ref": "FICT-00003",
+   "factor": 1
+  },
+  "lomo": {
+   "ref": "FICT-00004",
+   "factor": 1
+  },
+  "huevos": {
+   "ref": "FICT-00005",
+   "factor": 1
+  },
+  "patata": {
+   "ref": "FICT-00006",
+   "factor": 1
+  },
+  "cebolla": {
+   "ref": "FICT-00007",
+   "factor": 1
+  },
+  "zanahoria": {
+   "ref": "FICT-00008",
+   "factor": 1
+  },
+  "tomate": {
+   "ref": "FICT-00009",
+   "factor": 1
+  },
+  "calabacin": {
+   "ref": "FICT-00010",
+   "factor": 1
+  },
+  "pimiento": {
+   "ref": "FICT-00011",
+   "factor": 1
+  },
+  "lechuga": {
+   "ref": "FICT-00012",
+   "factor": 1
+  },
+  "pepino": {
+   "ref": "FICT-00013",
+   "factor": 1
+  },
+  "champi": {
+   "ref": "FICT-00014",
+   "factor": 1
+  },
+  "merluza": {
+   "ref": "FICT-00015",
+   "factor": 1
+  },
+  "brocoli": {
+   "ref": "FICT-00016",
+   "factor": 1
+  },
+  "judias": {
+   "ref": "FICT-00017",
+   "factor": 1
+  },
+  "guisantes": {
+   "ref": "FICT-00018",
+   "factor": 1
+  },
+  "lentejas": {
+   "ref": "FICT-00019",
+   "factor": 1
+  },
+  "arroz": {
+   "ref": "FICT-00020",
+   "factor": 1
+  },
+  "macarrones": {
+   "ref": "FICT-00021",
+   "factor": 1
+  },
+  "espaguetis": {
+   "ref": "FICT-00022",
+   "factor": 1
+  },
+  "garbanzos": {
+   "ref": "FICT-00023",
+   "factor": 1
+  },
+  "atun": {
+   "ref": "FICT-00024",
+   "factor": 1
+  },
+  "tomatetri": {
+   "ref": "FICT-00025",
+   "factor": 1
+  },
+  "pan": {
+   "ref": "FICT-00026",
+   "factor": 1
+  },
+  "tortillas": {
+   "ref": "FICT-00027",
+   "factor": 1
+  },
+  "queso": {
+   "ref": "FICT-00028",
+   "factor": 1
+  },
+  "aceite": {
+   "ref": "FICT-00029",
+   "factor": 1
+  },
+  "fideos": {
+   "ref": "FICT-00030",
+   "factor": 1
+  },
+  "pavo": {
+   "ref": "FICT-00031",
+   "factor": 1
+  },
+  "salchichas": {
+   "ref": "FICT-00032",
+   "factor": 1
+  },
+  "hamburguesas": {
+   "ref": "FICT-00033",
+   "factor": 1
+  },
+  "chorizo": {
+   "ref": "FICT-00034",
+   "factor": 1
+  },
+  "alubias": {
+   "ref": "FICT-00035",
+   "factor": 1
+  },
+  "bacalao": {
+   "ref": "FICT-00036",
+   "factor": 1
+  },
+  "espinacas": {
+   "ref": "FICT-00037",
+   "factor": 1
+  },
+  "berenjena": {
+   "ref": "FICT-00038",
+   "factor": 1
+  },
+  "nata": {
+   "ref": "FICT-00039",
+   "factor": 1
+  },
+  "mozzarella": {
+   "ref": "FICT-00040",
+   "factor": 1
+  },
+  "panhamb": {
+   "ref": "FICT-00041",
+   "factor": 1
+  },
+  "masapizza": {
+   "ref": "FICT-00042",
+   "factor": 1
+  },
+  "entrecot": {
+   "ref": "FICT-00043",
+   "factor": 1
+  },
+  "ajo": {
+   "ref": "FICT-00044",
+   "factor": 1
+  },
+  "calabaza": {
+   "ref": "FICT-00045",
+   "factor": 1
+  },
+  "puerro": {
+   "ref": "FICT-00046",
+   "factor": 1
+  },
+  "bacon": {
+   "ref": "FICT-00047",
+   "factor": 1
+  },
+  "york": {
+   "ref": "FICT-00048",
+   "factor": 1
+  },
+  "lasana": {
+   "ref": "FICT-00049",
+   "factor": 1
+  },
+  "fideosg": {
+   "ref": "FICT-00050",
+   "factor": 1
+  },
+  "caldo": {
+   "ref": "FICT-00051",
+   "factor": 1
+  },
+  "pesto": {
+   "ref": "FICT-00052",
+   "factor": 1
+  },
+  "salmon": {
+   "ref": "FICT-00053",
+   "factor": 1
+  },
+  "langostinos": {
+   "ref": "FICT-00054",
+   "factor": 1
+  },
+  "solomillo": {
+   "ref": "FICT-00055",
+   "factor": 1
+  },
+  "jamon": {
+   "ref": "FICT-00056",
+   "factor": 1
+  },
+  "manchego": {
+   "ref": "FICT-00057",
+   "factor": 1
+  },
+  "aguacate": {
+   "ref": "FICT-00058",
+   "factor": 1
+  },
+  "platano": {
+   "ref": "FICT-00059",
+   "factor": 1
+  },
+  "manzana": {
+   "ref": "FICT-00060",
+   "factor": 1
+  },
+  "naranja": {
+   "ref": "FICT-00061",
+   "factor": 1
+  },
+  "naranjazumo": {
+   "ref": "FICT-00062",
+   "factor": 1
+  },
+  "mandarina": {
+   "ref": "FICT-00063",
+   "factor": 1
+  },
+  "limon": {
+   "ref": "FICT-00064",
+   "factor": 1
+  },
+  "pera": {
+   "ref": "FICT-00065",
+   "factor": 1
+  },
+  "kiwi": {
+   "ref": "FICT-00066",
+   "factor": 1
+  },
+  "fresas": {
+   "ref": "FICT-00067",
+   "factor": 1
+  },
+  "uvas": {
+   "ref": "FICT-00068",
+   "factor": 1
+  },
+  "arandanos": {
+   "ref": "FICT-00069",
+   "factor": 1
+  },
+  "frambuesas": {
+   "ref": "FICT-00070",
+   "factor": 1
+  },
+  "melon": {
+   "ref": "FICT-00071",
+   "factor": 1
+  },
+  "sandia": {
+   "ref": "FICT-00072",
+   "factor": 1
+  },
+  "pina": {
+   "ref": "FICT-00073",
+   "factor": 1
+  },
+  "mango": {
+   "ref": "FICT-00074",
+   "factor": 1
+  },
+  "melocoton": {
+   "ref": "FICT-00075",
+   "factor": 1
+  },
+  "cherry": {
+   "ref": "FICT-00076",
+   "factor": 1
+  },
+  "rucula": {
+   "ref": "FICT-00077",
+   "factor": 1
+  },
+  "canonigos": {
+   "ref": "FICT-00078",
+   "factor": 1
+  },
+  "espinacafresca": {
+   "ref": "FICT-00079",
+   "factor": 1
+  },
+  "esparragos": {
+   "ref": "FICT-00080",
+   "factor": 1
+  },
+  "coliflor": {
+   "ref": "FICT-00081",
+   "factor": 1
+  },
+  "lombarda": {
+   "ref": "FICT-00082",
+   "factor": 1
+  },
+  "boniato": {
+   "ref": "FICT-00083",
+   "factor": 1
+  },
+  "cebollaroja": {
+   "ref": "FICT-00084",
+   "factor": 1
+  },
+  "cebolleta": {
+   "ref": "FICT-00085",
+   "factor": 1
+  },
+  "perejil": {
+   "ref": "FICT-00086",
+   "factor": 1
+  },
+  "cilantro": {
+   "ref": "FICT-00087",
+   "factor": 1
+  },
+  "jengibre": {
+   "ref": "FICT-00088",
+   "factor": 1
+  },
+  "setas": {
+   "ref": "FICT-00089",
+   "factor": 1
+  },
+  "maiz": {
+   "ref": "FICT-00090",
+   "factor": 1
+  },
+  "panmolde": {
+   "ref": "FICT-00091",
+   "factor": 1
+  },
+  "panintegral": {
+   "ref": "FICT-00092",
+   "factor": 1
+  },
+  "picos": {
+   "ref": "FICT-00093",
+   "factor": 1
+  },
+  "croissants": {
+   "ref": "FICT-00094",
+   "factor": 1
+  },
+  "magdalenas": {
+   "ref": "FICT-00095",
+   "factor": 1
+  },
+  "bizcocho": {
+   "ref": "FICT-00096",
+   "factor": 1
+  },
+  "alitas": {
+   "ref": "FICT-00097",
+   "factor": 1
+  },
+  "pollo": {
+   "ref": "FICT-00098",
+   "factor": 1
+  },
+  "ternera": {
+   "ref": "FICT-00099",
+   "factor": 1
+  },
+  "costillas": {
+   "ref": "FICT-00100",
+   "factor": 1
+  },
+  "cordero": {
+   "ref": "FICT-00101",
+   "factor": 1
+  },
+  "picadavacuno": {
+   "ref": "FICT-00102",
+   "factor": 1
+  },
+  "pavofiambre": {
+   "ref": "FICT-00103",
+   "factor": 1
+  },
+  "salchichon": {
+   "ref": "FICT-00104",
+   "factor": 1
+  },
+  "fuet": {
+   "ref": "FICT-00105",
+   "factor": 1
+  },
+  "lomoembuchado": {
+   "ref": "FICT-00106",
+   "factor": 1
+  },
+  "sobrasada": {
+   "ref": "FICT-00107",
+   "factor": 1
+  },
+  "salchichasfrankfurt": {
+   "ref": "FICT-00108",
+   "factor": 1
+  },
+  "dorada": {
+   "ref": "FICT-00109",
+   "factor": 1
+  },
+  "lubina": {
+   "ref": "FICT-00110",
+   "factor": 1
+  },
+  "sardinas": {
+   "ref": "FICT-00111",
+   "factor": 1
+  },
+  "boquerones": {
+   "ref": "FICT-00112",
+   "factor": 1
+  },
+  "mejillones": {
+   "ref": "FICT-00113",
+   "factor": 1
+  },
+  "salmonahumado": {
+   "ref": "FICT-00114",
+   "factor": 1
+  },
+  "surimi": {
+   "ref": "FICT-00115",
+   "factor": 1
+  },
+  "lecheentera": {
+   "ref": "FICT-00116",
+   "factor": 1
+  },
+  "lechesemi": {
+   "ref": "FICT-00117",
+   "factor": 1
+  },
+  "lechesinlactosa": {
+   "ref": "FICT-00118",
+   "factor": 1
+  },
+  "avena": {
+   "ref": "FICT-00119",
+   "factor": 1
+  },
+  "mantequilla": {
+   "ref": "FICT-00120",
+   "factor": 1
+  },
+  "natamontar": {
+   "ref": "FICT-00121",
+   "factor": 1
+  },
+  "kefir": {
+   "ref": "FICT-00122",
+   "factor": 1
+  },
+  "quesofresco": {
+   "ref": "FICT-00123",
+   "factor": 1
+  },
+  "quesolonchas": {
+   "ref": "FICT-00124",
+   "factor": 1
+  },
+  "quesocabra": {
+   "ref": "FICT-00125",
+   "factor": 1
+  },
+  "parmesano": {
+   "ref": "FICT-00126",
+   "factor": 1
+  },
+  "quesountar": {
+   "ref": "FICT-00127",
+   "factor": 1
+  },
+  "feta": {
+   "ref": "FICT-00128",
+   "factor": 1
+  },
+  "yogurnatural": {
+   "ref": "FICT-00129",
+   "factor": 1
+  },
+  "yogurgriego": {
+   "ref": "FICT-00130",
+   "factor": 1
+  },
+  "yogurfrutas": {
+   "ref": "FICT-00131",
+   "factor": 1
+  },
+  "quesobatido": {
+   "ref": "FICT-00132",
+   "factor": 1
+  },
+  "natillas": {
+   "ref": "FICT-00133",
+   "factor": 1
+  },
+  "flan": {
+   "ref": "FICT-00134",
+   "factor": 1
+  },
+  "arrozconleche": {
+   "ref": "FICT-00135",
+   "factor": 1
+  },
+  "gelatina": {
+   "ref": "FICT-00136",
+   "factor": 1
+  },
+  "cafe": {
+   "ref": "FICT-00137",
+   "factor": 1
+  },
+  "capsulas": {
+   "ref": "FICT-00138",
+   "factor": 1
+  },
+  "cacao": {
+   "ref": "FICT-00139",
+   "factor": 1
+  },
+  "cereales": {
+   "ref": "FICT-00140",
+   "factor": 1
+  },
+  "muesli": {
+   "ref": "FICT-00141",
+   "factor": 1
+  },
+  "copos": {
+   "ref": "FICT-00142",
+   "factor": 1
+  },
+  "galletas": {
+   "ref": "FICT-00143",
+   "factor": 1
+  },
+  "galletaschoco": {
+   "ref": "FICT-00144",
+   "factor": 1
+  },
+  "tortitas": {
+   "ref": "FICT-00145",
+   "factor": 1
+  },
+  "mermelada": {
+   "ref": "FICT-00146",
+   "factor": 1
+  },
+  "miel": {
+   "ref": "FICT-00147",
+   "factor": 1
+  },
+  "cremacacao": {
+   "ref": "FICT-00148",
+   "factor": 1
+  },
+  "crecacahuete": {
+   "ref": "FICT-00149",
+   "factor": 1
+  },
+  "azucar": {
+   "ref": "FICT-00150",
+   "factor": 1
+  },
+  "chocolate": {
+   "ref": "FICT-00151",
+   "factor": 1
+  },
+  "te": {
+   "ref": "FICT-00152",
+   "factor": 1
+  },
+  "infusion": {
+   "ref": "FICT-00153",
+   "factor": 1
+  },
+  "quinoa": {
+   "ref": "FICT-00154",
+   "factor": 1
+  },
+  "basmati": {
+   "ref": "FICT-00155",
+   "factor": 1
+  },
+  "cuscus": {
+   "ref": "FICT-00156",
+   "factor": 1
+  },
+  "harina": {
+   "ref": "FICT-00157",
+   "factor": 1
+  },
+  "panrallado": {
+   "ref": "FICT-00158",
+   "factor": 1
+  },
+  "tallarines": {
+   "ref": "FICT-00159",
+   "factor": 1
+  },
+  "garbanzossecos": {
+   "ref": "FICT-00160",
+   "factor": 1
+  },
+  "tomatefrito": {
+   "ref": "FICT-00161",
+   "factor": 1
+  },
+  "aceitunas": {
+   "ref": "FICT-00162",
+   "factor": 1
+  },
+  "piquillo": {
+   "ref": "FICT-00163",
+   "factor": 1
+  },
+  "esparragosblancos": {
+   "ref": "FICT-00164",
+   "factor": 1
+  },
+  "sardinaslata": {
+   "ref": "FICT-00165",
+   "factor": 1
+  },
+  "mejillonesesc": {
+   "ref": "FICT-00166",
+   "factor": 1
+  },
+  "alcachofas": {
+   "ref": "FICT-00167",
+   "factor": 1
+  },
+  "gazpacho": {
+   "ref": "FICT-00168",
+   "factor": 1
+  },
+  "caldoverduras": {
+   "ref": "FICT-00169",
+   "factor": 1
+  },
+  "girasol": {
+   "ref": "FICT-00170",
+   "factor": 1
+  },
+  "vinagre": {
+   "ref": "FICT-00171",
+   "factor": 1
+  },
+  "sal": {
+   "ref": "FICT-00172",
+   "factor": 1
+  },
+  "pimientanegra": {
+   "ref": "FICT-00173",
+   "factor": 1
+  },
+  "oregano": {
+   "ref": "FICT-00174",
+   "factor": 1
+  },
+  "comino": {
+   "ref": "FICT-00175",
+   "factor": 1
+  },
+  "curry": {
+   "ref": "FICT-00176",
+   "factor": 1
+  },
+  "mayonesa": {
+   "ref": "FICT-00177",
+   "factor": 1
+  },
+  "ketchup": {
+   "ref": "FICT-00178",
+   "factor": 1
+  },
+  "mostaza": {
+   "ref": "FICT-00179",
+   "factor": 1
+  },
+  "soja": {
+   "ref": "FICT-00180",
+   "factor": 1
+  },
+  "patatasbolsa": {
+   "ref": "FICT-00181",
+   "factor": 1
+  },
+  "frutossecos": {
+   "ref": "FICT-00182",
+   "factor": 1
+  },
+  "almendras": {
+   "ref": "FICT-00183",
+   "factor": 1
+  },
+  "nachos": {
+   "ref": "FICT-00184",
+   "factor": 1
+  },
+  "hummus": {
+   "ref": "FICT-00185",
+   "factor": 1
+  },
+  "guacamole": {
+   "ref": "FICT-00186",
+   "factor": 1
+  },
+  "palomitas": {
+   "ref": "FICT-00187",
+   "factor": 1
+  },
+  "agua": {
+   "ref": "FICT-00188",
+   "factor": 1
+  },
+  "aguagas": {
+   "ref": "FICT-00189",
+   "factor": 1
+  },
+  "cola": {
+   "ref": "FICT-00190",
+   "factor": 1
+  },
+  "colazero": {
+   "ref": "FICT-00191",
+   "factor": 1
+  },
+  "naranjada": {
+   "ref": "FICT-00192",
+   "factor": 1
+  },
+  "zumo": {
+   "ref": "FICT-00193",
+   "factor": 1
+  },
+  "cerveza": {
+   "ref": "FICT-00194",
+   "factor": 1
+  },
+  "cervezasin": {
+   "ref": "FICT-00195",
+   "factor": 1
+  },
+  "vinotinto": {
+   "ref": "FICT-00196",
+   "factor": 1
+  },
+  "vinoblanco": {
+   "ref": "FICT-00197",
+   "factor": 1
+  },
+  "isotonica": {
+   "ref": "FICT-00198",
+   "factor": 1
+  },
+  "wok": {
+   "ref": "FICT-00199",
+   "factor": 1
+  },
+  "pizzacong": {
+   "ref": "FICT-00200",
+   "factor": 1
+  },
+  "croquetas": {
+   "ref": "FICT-00201",
+   "factor": 1
+  },
+  "patatascong": {
+   "ref": "FICT-00202",
+   "factor": 1
+  },
+  "varitas": {
+   "ref": "FICT-00203",
+   "factor": 1
+  },
+  "empanadillas": {
+   "ref": "FICT-00204",
+   "factor": 1
+  },
+  "helado": {
+   "ref": "FICT-00205",
+   "factor": 1
+  },
+  "hielo": {
+   "ref": "FICT-00206",
+   "factor": 1
+  },
+  "pastillaslav": {
+   "ref": "FICT-00207",
+   "factor": 1
+  },
+  "lavavajillas": {
+   "ref": "FICT-00208",
+   "factor": 1
+  },
+  "detergente": {
+   "ref": "FICT-00209",
+   "factor": 1
+  },
+  "suavizante": {
+   "ref": "FICT-00210",
+   "factor": 1
+  },
+  "lejia": {
+   "ref": "FICT-00211",
+   "factor": 1
+  },
+  "friegasuelos": {
+   "ref": "FICT-00212",
+   "factor": 1
+  },
+  "multiusos": {
+   "ref": "FICT-00213",
+   "factor": 1
+  },
+  "papelhig": {
+   "ref": "FICT-00214",
+   "factor": 1
+  },
+  "papelcocina": {
+   "ref": "FICT-00215",
+   "factor": 1
+  },
+  "servilletas": {
+   "ref": "FICT-00216",
+   "factor": 1
+  },
+  "bolsasbasura": {
+   "ref": "FICT-00217",
+   "factor": 1
+  },
+  "estropajos": {
+   "ref": "FICT-00218",
+   "factor": 1
+  },
+  "aluminio": {
+   "ref": "FICT-00219",
+   "factor": 1
+  },
+  "film": {
+   "ref": "FICT-00220",
+   "factor": 1
+  },
+  "gel": {
+   "ref": "FICT-00221",
+   "factor": 1
+  },
+  "champu": {
+   "ref": "FICT-00222",
+   "factor": 1
+  },
+  "pastadientes": {
+   "ref": "FICT-00223",
+   "factor": 1
+  },
+  "cepillo": {
+   "ref": "FICT-00224",
+   "factor": 1
+  },
+  "desodorante": {
+   "ref": "FICT-00225",
+   "factor": 1
+  },
+  "jabonmanos": {
+   "ref": "FICT-00226",
+   "factor": 1
+  },
+  "cremacorporal": {
+   "ref": "FICT-00227",
+   "factor": 1
+  },
+  "compresas": {
+   "ref": "FICT-00228",
+   "factor": 1
+  },
+  "maquinillas": {
+   "ref": "FICT-00229",
+   "factor": 1
+  },
+  "bastoncillos": {
+   "ref": "FICT-00230",
+   "factor": 1
+  },
+  "panales": {
+   "ref": "FICT-00231",
+   "factor": 1
+  },
+  "toallitas": {
+   "ref": "FICT-00232",
+   "factor": 1
+  },
+  "potitos": {
+   "ref": "FICT-00233",
+   "factor": 1
+  },
+  "piensoperro": {
+   "ref": "FICT-00234",
+   "factor": 1
+  },
+  "piensogato": {
+   "ref": "FICT-00235",
+   "factor": 1
+  },
+  "arenagato": {
+   "ref": "FICT-00236",
+   "factor": 1
+  },
+  "pimenton": {
+   "ref": "FICT-00237",
+   "factor": 1
+  }
+ }
+}

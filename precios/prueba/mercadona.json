@@ -1,0 +1,1158 @@
+{
+ "super": "mercadona",
+ "nombre": "Mercadona",
+ "zona": "46001",
+ "fuente": "datos ficticios de prueba",
+ "ficticio": true,
+ "actualizado": "2026-11-26T12:52:23.161Z",
+ "aviso": "Precios FICTICIOS de prueba.",
+ "precios": {
+  "pechuga": 6.39,
+  "lomo": 3.7,
+  "huevos": 2.65,
+  "patata": 4.35,
+  "cebolla": 1.45,
+  "zanahoria": 1.02,
+  "tomate": 2.3,
+  "calabacin": 0.99,
+  "pimiento": 1.89,
+  "lechuga": 0.85,
+  "pepino": 0.55,
+  "champi": 1.31,
+  "merluza": 7.25,
+  "brocoli": 1.95,
+  "judias": 1.6,
+  "guisantes": 1.55,
+  "lentejas": 2.15,
+  "arroz": 1.42,
+  "macarrones": 1.3,
+  "espaguetis": 0.75,
+  "atun": 3.01,
+  "tomatetri": 0.95,
+  "pan": 0.63,
+  "tortillas": 1.6,
+  "queso": 1.7,
+  "aceite": 6.95,
+  "fideos": 0.94,
+  "pavo": 4.1,
+  "salchichas": 2.28,
+  "hamburguesas": 3.36,
+  "chorizo": 2.3,
+  "alubias": 0.88,
+  "bacalao": 5.95,
+  "espinacas": 1.28,
+  "berenjena": 0.94,
+  "nata": 0.7,
+  "mozzarella": 0.95,
+  "panhamb": 1.07,
+  "masapizza": 1.34,
+  "entrecot": 9.9,
+  "ajo": 1.09,
+  "calabaza": 1.3,
+  "bacon": 1.85,
+  "york": 2.04,
+  "lasana": 1.08,
+  "fideosg": 0.94,
+  "caldo": 1,
+  "pesto": 2.01,
+  "salmon": 7.65,
+  "langostinos": 5.58,
+  "solomillo": 5.77,
+  "jamon": 4.27,
+  "manchego": 4.07,
+  "aguacate": 2.4,
+  "platano": 2.09,
+  "manzana": 2.49,
+  "naranja": 2.65,
+  "naranjazumo": 4.39,
+  "mandarina": 1.79,
+  "limon": 1.33,
+  "pera": 2.06,
+  "kiwi": 2.28,
+  "fresas": 2.5,
+  "uvas": 2.2,
+  "frambuesas": 2.37,
+  "melon": 3.36,
+  "sandia": 3.5,
+  "pina": 2.05,
+  "mango": 1.5,
+  "melocoton": 2.24,
+  "cherry": 1.31,
+  "rucula": 1.15,
+  "canonigos": 1.25,
+  "espinacafresca": 1.43,
+  "esparragos": 1.84,
+  "coliflor": 1.75,
+  "lombarda": 1.39,
+  "boniato": 1.61,
+  "cebollaroja": 1.34,
+  "cebolleta": 0.99,
+  "perejil": 0.79,
+  "cilantro": 0.85,
+  "jengibre": 0.54,
+  "setas": 2.3,
+  "maiz": 1.85,
+  "panmolde": 1.19,
+  "picos": 0.99,
+  "croissants": 1.71,
+  "magdalenas": 1.73,
+  "bizcocho": 2.16,
+  "alitas": 3.5,
+  "pollo": 4.86,
+  "ternera": 5.56,
+  "costillas": 4.9,
+  "cordero": 8.5,
+  "picadavacuno": 3.78,
+  "pavofiambre": 2.1,
+  "salchichon": 1.84,
+  "fuet": 2.38,
+  "lomoembuchado": 2.4,
+  "sobrasada": 2.13,
+  "salchichasfrankfurt": 1.68,
+  "dorada": 4.41,
+  "lubina": 4.05,
+  "sardinas": 3.2,
+  "boquerones": 3.6,
+  "mejillones": 2.66,
+  "salmonahumado": 2.94,
+  "lecheentera": 1.07,
+  "lechesemi": 5.13,
+  "lechesinlactosa": 1.1,
+  "avena": 1.37,
+  "mantequilla": 2.59,
+  "natamontar": 1,
+  "kefir": 1.47,
+  "quesofresco": 1.65,
+  "quesolonchas": 2.31,
+  "quesocabra": 1.79,
+  "parmesano": 3.75,
+  "quesountar": 1.85,
+  "feta": 2.05,
+  "yogurnatural": 1.6,
+  "yogurgriego": 2.04,
+  "yogurfrutas": 1.7,
+  "quesobatido": 1.4,
+  "natillas": 1.17,
+  "flan": 1.2,
+  "arrozconleche": 1.57,
+  "gelatina": 1.04,
+  "cafe": 2.35,
+  "cacao": 3.5,
+  "cereales": 1.89,
+  "muesli": 2.64,
+  "copos": 1.02,
+  "galletas": 1.75,
+  "galletaschoco": 1.55,
+  "tortitas": 1.04,
+  "mermelada": 1.75,
+  "miel": 3.56,
+  "cremacacao": 2.86,
+  "crecacahuete": 2.42,
+  "azucar": 1.21,
+  "chocolate": 1.26,
+  "te": 1.26,
+  "infusion": 0.95,
+  "quinoa": 2.16,
+  "basmati": 1.94,
+  "cuscus": 1.35,
+  "harina": 0.73,
+  "panrallado": 0.85,
+  "tallarines": 1.26,
+  "garbanzossecos": 1.62,
+  "aceitunas": 2.1,
+  "piquillo": 1.65,
+  "esparragosblancos": 2.47,
+  "sardinaslata": 2.4,
+  "mejillonesesc": 3.2,
+  "alcachofas": 1.95,
+  "gazpacho": 2.2,
+  "caldoverduras": 1.21,
+  "girasol": 1.95,
+  "vinagre": 0.72,
+  "sal": 0.3,
+  "pimientanegra": 1.1,
+  "oregano": 0.82,
+  "comino": 1,
+  "curry": 1.05,
+  "mayonesa": 1.52,
+  "ketchup": 1.39,
+  "mostaza": 0.98,
+  "soja": 1.17,
+  "patatasbolsa": 1.2,
+  "frutossecos": 2.3,
+  "almendras": 2.34,
+  "hummus": 1.53,
+  "guacamole": 1.75,
+  "palomitas": 1.3,
+  "agua": 1.54,
+  "aguagas": 2.4,
+  "cola": 1.25,
+  "colazero": 3.15,
+  "naranjada": 1.18,
+  "zumo": 1.28,
+  "cerveza": 2.97,
+  "cervezasin": 3.4,
+  "vinotinto": 3.25,
+  "vinoblanco": 2.75,
+  "isotonica": 1.26,
+  "wok": 1.98,
+  "pizzacong": 2.58,
+  "croquetas": 2.2,
+  "patatascong": 1.65,
+  "varitas": 1.95,
+  "empanadillas": 2.31,
+  "helado": 2.38,
+  "hielo": 0.95,
+  "lavavajillas": 0.93,
+  "detergente": 6.49,
+  "suavizante": 2.27,
+  "lejia": 0.95,
+  "friegasuelos": 1.44,
+  "multiusos": 1.55,
+  "papelhig": 4.84,
+  "papelcocina": 2.04,
+  "servilletas": 0.99,
+  "bolsasbasura": 1.54,
+  "estropajos": 1.07,
+  "aluminio": 1.6,
+  "film": 1.16,
+  "gel": 1.47,
+  "champu": 1.7,
+  "pastadientes": 1.26,
+  "cepillo": 1.65,
+  "desodorante": 1.35,
+  "jabonmanos": 1.13,
+  "cremacorporal": 2.5,
+  "compresas": 1.6,
+  "maquinillas": 2.8,
+  "panales": 7.65,
+  "toallitas": 1.61,
+  "potitos": 1.84,
+  "piensoperro": 7.73,
+  "piensogato": 4.46,
+  "arenagato": 2.99,
+  "pimenton": 1.18
+ },
+ "cambios": {
+  "bajadas": [
+   {
+    "pid": "guacamole",
+    "antes": 1.95,
+    "ahora": 1.75,
+    "pct": -10.3
+   },
+   {
+    "pid": "palomitas",
+    "antes": 1.45,
+    "ahora": 1.3,
+    "pct": -10.3
+   },
+   {
+    "pid": "mandarina",
+    "antes": 1.99,
+    "ahora": 1.79,
+    "pct": -10.1
+   },
+   {
+    "pid": "boniato",
+    "antes": 1.79,
+    "ahora": 1.61,
+    "pct": -10.1
+   },
+   {
+    "pid": "cebollaroja",
+    "antes": 1.49,
+    "ahora": 1.34,
+    "pct": -10.1
+   },
+   {
+    "pid": "lasana",
+    "antes": 1.2,
+    "ahora": 1.08,
+    "pct": -10
+   },
+   {
+    "pid": "salmon",
+    "antes": 8.5,
+    "ahora": 7.65,
+    "pct": -10
+   },
+   {
+    "pid": "langostinos",
+    "antes": 6.2,
+    "ahora": 5.58,
+    "pct": -10
+   },
+   {
+    "pid": "pera",
+    "antes": 2.29,
+    "ahora": 2.06,
+    "pct": -10
+   },
+   {
+    "pid": "melocoton",
+    "antes": 2.49,
+    "ahora": 2.24,
+    "pct": -10
+   },
+   {
+    "pid": "jengibre",
+    "antes": 0.6,
+    "ahora": 0.54,
+    "pct": -10
+   },
+   {
+    "pid": "picos",
+    "antes": 1.1,
+    "ahora": 0.99,
+    "pct": -10
+   },
+   {
+    "pid": "pollo",
+    "antes": 5.4,
+    "ahora": 4.86,
+    "pct": -10
+   },
+   {
+    "pid": "picadavacuno",
+    "antes": 4.2,
+    "ahora": 3.78,
+    "pct": -10
+   },
+   {
+    "pid": "lubina",
+    "antes": 4.5,
+    "ahora": 4.05,
+    "pct": -10
+   },
+   {
+    "pid": "natillas",
+    "antes": 1.3,
+    "ahora": 1.17,
+    "pct": -10
+   },
+   {
+    "pid": "quinoa",
+    "antes": 2.4,
+    "ahora": 2.16,
+    "pct": -10
+   },
+   {
+    "pid": "garbanzossecos",
+    "antes": 1.8,
+    "ahora": 1.62,
+    "pct": -10
+   },
+   {
+    "pid": "soja",
+    "antes": 1.3,
+    "ahora": 1.17,
+    "pct": -10
+   },
+   {
+    "pid": "almendras",
+    "antes": 2.6,
+    "ahora": 2.34,
+    "pct": -10
+   },
+   {
+    "pid": "hummus",
+    "antes": 1.7,
+    "ahora": 1.53,
+    "pct": -10
+   },
+   {
+    "pid": "cerveza",
+    "antes": 3.3,
+    "ahora": 2.97,
+    "pct": -10
+   },
+   {
+    "pid": "desodorante",
+    "antes": 1.5,
+    "ahora": 1.35,
+    "pct": -10
+   },
+   {
+    "pid": "panales",
+    "antes": 8.5,
+    "ahora": 7.65,
+    "pct": -10
+   },
+   {
+    "pid": "miel",
+    "antes": 3.95,
+    "ahora": 3.56,
+    "pct": -9.9
+   },
+   {
+    "pid": "piensogato",
+    "antes": 4.95,
+    "ahora": 4.46,
+    "pct": -9.9
+   },
+   {
+    "pid": "mejillones",
+    "antes": 2.95,
+    "ahora": 2.66,
+    "pct": -9.8
+   },
+   {
+    "pid": "gelatina",
+    "antes": 1.1,
+    "ahora": 1.04,
+    "pct": -5.5
+   },
+   {
+    "pid": "toallitas",
+    "antes": 1.7,
+    "ahora": 1.61,
+    "pct": -5.3
+   },
+   {
+    "pid": "espinacas",
+    "antes": 1.35,
+    "ahora": 1.28,
+    "pct": -5.2
+   },
+   {
+    "pid": "zumo",
+    "antes": 1.35,
+    "ahora": 1.28,
+    "pct": -5.2
+   },
+   {
+    "pid": "jamon",
+    "antes": 4.5,
+    "ahora": 4.27,
+    "pct": -5.1
+   },
+   {
+    "pid": "lavavajillas",
+    "antes": 0.98,
+    "ahora": 0.93,
+    "pct": -5.1
+   },
+   {
+    "pid": "maquinillas",
+    "antes": 2.95,
+    "ahora": 2.8,
+    "pct": -5.1
+   },
+   {
+    "pid": "salchichas",
+    "antes": 2.4,
+    "ahora": 2.28,
+    "pct": -5
+   },
+   {
+    "pid": "naranja",
+    "antes": 2.79,
+    "ahora": 2.65,
+    "pct": -5
+   },
+   {
+    "pid": "kiwi",
+    "antes": 2.4,
+    "ahora": 2.28,
+    "pct": -5
+   },
+   {
+    "pid": "croissants",
+    "antes": 1.8,
+    "ahora": 1.71,
+    "pct": -5
+   },
+   {
+    "pid": "lechesemi",
+    "antes": 5.4,
+    "ahora": 5.13,
+    "pct": -5
+   },
+   {
+    "pid": "mayonesa",
+    "antes": 1.6,
+    "ahora": 1.52,
+    "pct": -5
+   },
+   {
+    "pid": "agua",
+    "antes": 1.62,
+    "ahora": 1.54,
+    "pct": -4.9
+   },
+   {
+    "pid": "panmolde",
+    "antes": 1.25,
+    "ahora": 1.19,
+    "pct": -4.8
+   },
+   {
+    "pid": "fuet",
+    "antes": 2.5,
+    "ahora": 2.38,
+    "pct": -4.8
+   },
+   {
+    "pid": "natamontar",
+    "antes": 1.05,
+    "ahora": 1,
+    "pct": -4.8
+   },
+   {
+    "pid": "arrozconleche",
+    "antes": 1.65,
+    "ahora": 1.57,
+    "pct": -4.8
+   },
+   {
+    "pid": "helado",
+    "antes": 2.5,
+    "ahora": 2.38,
+    "pct": -4.8
+   },
+   {
+    "pid": "cilantro",
+    "antes": 0.89,
+    "ahora": 0.85,
+    "pct": -4.5
+   },
+   {
+    "pid": "oregano",
+    "antes": 0.85,
+    "ahora": 0.82,
+    "pct": -3.5
+   },
+   {
+    "pid": "film",
+    "antes": 1.2,
+    "ahora": 1.16,
+    "pct": -3.3
+   },
+   {
+    "pid": "salchichon",
+    "antes": 1.9,
+    "ahora": 1.84,
+    "pct": -3.2
+   },
+   {
+    "pid": "sobrasada",
+    "antes": 2.2,
+    "ahora": 2.13,
+    "pct": -3.2
+   },
+   {
+    "pid": "quesocabra",
+    "antes": 1.85,
+    "ahora": 1.79,
+    "pct": -3.2
+   },
+   {
+    "pid": "potitos",
+    "antes": 1.9,
+    "ahora": 1.84,
+    "pct": -3.2
+   },
+   {
+    "pid": "pimiento",
+    "antes": 1.95,
+    "ahora": 1.89,
+    "pct": -3.1
+   },
+   {
+    "pid": "manchego",
+    "antes": 4.2,
+    "ahora": 4.07,
+    "pct": -3.1
+   },
+   {
+    "pid": "tallarines",
+    "antes": 1.3,
+    "ahora": 1.26,
+    "pct": -3.1
+   },
+   {
+    "pid": "isotonica",
+    "antes": 1.3,
+    "ahora": 1.26,
+    "pct": -3.1
+   },
+   {
+    "pid": "multiusos",
+    "antes": 1.6,
+    "ahora": 1.55,
+    "pct": -3.1
+   },
+   {
+    "pid": "pastadientes",
+    "antes": 1.3,
+    "ahora": 1.26,
+    "pct": -3.1
+   },
+   {
+    "pid": "judias",
+    "antes": 1.65,
+    "ahora": 1.6,
+    "pct": -3
+   },
+   {
+    "pid": "aluminio",
+    "antes": 1.65,
+    "ahora": 1.6,
+    "pct": -3
+   },
+   {
+    "pid": "atun",
+    "antes": 3.1,
+    "ahora": 3.01,
+    "pct": -2.9
+   },
+   {
+    "pid": "queso",
+    "antes": 1.75,
+    "ahora": 1.7,
+    "pct": -2.9
+   },
+   {
+    "pid": "york",
+    "antes": 2.1,
+    "ahora": 2.04,
+    "pct": -2.9
+   },
+   {
+    "pid": "yogurgriego",
+    "antes": 2.1,
+    "ahora": 2.04,
+    "pct": -2.9
+   },
+   {
+    "pid": "yogurfrutas",
+    "antes": 1.75,
+    "ahora": 1.7,
+    "pct": -2.9
+   },
+   {
+    "pid": "champu",
+    "antes": 1.75,
+    "ahora": 1.7,
+    "pct": -2.9
+   },
+   {
+    "pid": "platano",
+    "antes": 2.15,
+    "ahora": 2.09,
+    "pct": -2.8
+   },
+   {
+    "pid": "panhamb",
+    "antes": 1.1,
+    "ahora": 1.07,
+    "pct": -2.7
+   },
+   {
+    "pid": "harina",
+    "antes": 0.75,
+    "ahora": 0.73,
+    "pct": -2.7
+   },
+   {
+    "pid": "estropajos",
+    "antes": 1.1,
+    "ahora": 1.07,
+    "pct": -2.7
+   }
+  ],
+  "subidas": [
+   {
+    "pid": "fideos",
+    "antes": 0.85,
+    "ahora": 0.94,
+    "pct": 10.6
+   },
+   {
+    "pid": "berenjena",
+    "antes": 0.85,
+    "ahora": 0.94,
+    "pct": 10.6
+   },
+   {
+    "pid": "fideosg",
+    "antes": 0.85,
+    "ahora": 0.94,
+    "pct": 10.6
+   },
+   {
+    "pid": "lentejas",
+    "antes": 1.95,
+    "ahora": 2.15,
+    "pct": 10.3
+   },
+   {
+    "pid": "lecheentera",
+    "antes": 0.97,
+    "ahora": 1.07,
+    "pct": 10.3
+   },
+   {
+    "pid": "papelcocina",
+    "antes": 1.85,
+    "ahora": 2.04,
+    "pct": 10.3
+   },
+   {
+    "pid": "frambuesas",
+    "antes": 2.15,
+    "ahora": 2.37,
+    "pct": 10.2
+   },
+   {
+    "pid": "mantequilla",
+    "antes": 2.35,
+    "ahora": 2.59,
+    "pct": 10.2
+   },
+   {
+    "pid": "vinotinto",
+    "antes": 2.95,
+    "ahora": 3.25,
+    "pct": 10.2
+   },
+   {
+    "pid": "patata",
+    "antes": 3.95,
+    "ahora": 4.35,
+    "pct": 10.1
+   },
+   {
+    "pid": "ajo",
+    "antes": 0.99,
+    "ahora": 1.09,
+    "pct": 10.1
+   },
+   {
+    "pid": "calabacin",
+    "antes": 0.9,
+    "ahora": 0.99,
+    "pct": 10
+   },
+   {
+    "pid": "alubias",
+    "antes": 0.8,
+    "ahora": 0.88,
+    "pct": 10
+   },
+   {
+    "pid": "naranjazumo",
+    "antes": 3.99,
+    "ahora": 4.39,
+    "pct": 10
+   },
+   {
+    "pid": "espinacafresca",
+    "antes": 1.3,
+    "ahora": 1.43,
+    "pct": 10
+   },
+   {
+    "pid": "muesli",
+    "antes": 2.4,
+    "ahora": 2.64,
+    "pct": 10
+   },
+   {
+    "pid": "cremacacao",
+    "antes": 2.6,
+    "ahora": 2.86,
+    "pct": 10
+   },
+   {
+    "pid": "caldoverduras",
+    "antes": 1.1,
+    "ahora": 1.21,
+    "pct": 10
+   },
+   {
+    "pid": "wok",
+    "antes": 1.8,
+    "ahora": 1.98,
+    "pct": 10
+   },
+   {
+    "pid": "patatascong",
+    "antes": 1.5,
+    "ahora": 1.65,
+    "pct": 10
+   },
+   {
+    "pid": "empanadillas",
+    "antes": 2.1,
+    "ahora": 2.31,
+    "pct": 10
+   },
+   {
+    "pid": "detergente",
+    "antes": 5.9,
+    "ahora": 6.49,
+    "pct": 10
+   },
+   {
+    "pid": "papelhig",
+    "antes": 4.4,
+    "ahora": 4.84,
+    "pct": 10
+   },
+   {
+    "pid": "servilletas",
+    "antes": 0.9,
+    "ahora": 0.99,
+    "pct": 10
+   },
+   {
+    "pid": "cepillo",
+    "antes": 1.5,
+    "ahora": 1.65,
+    "pct": 10
+   },
+   {
+    "pid": "tortitas",
+    "antes": 0.95,
+    "ahora": 1.04,
+    "pct": 9.5
+   },
+   {
+    "pid": "avena",
+    "antes": 1.3,
+    "ahora": 1.37,
+    "pct": 5.4
+   },
+   {
+    "pid": "caldo",
+    "antes": 0.95,
+    "ahora": 1,
+    "pct": 5.3
+   },
+   {
+    "pid": "comino",
+    "antes": 0.95,
+    "ahora": 1,
+    "pct": 5.3
+   },
+   {
+    "pid": "arroz",
+    "antes": 1.35,
+    "ahora": 1.42,
+    "pct": 5.2
+   },
+   {
+    "pid": "crecacahuete",
+    "antes": 2.3,
+    "ahora": 2.42,
+    "pct": 5.2
+   },
+   {
+    "pid": "azucar",
+    "antes": 1.15,
+    "ahora": 1.21,
+    "pct": 5.2
+   },
+   {
+    "pid": "merluza",
+    "antes": 6.9,
+    "ahora": 7.25,
+    "pct": 5.1
+   },
+   {
+    "pid": "pan",
+    "antes": 0.6,
+    "ahora": 0.63,
+    "pct": 5
+   },
+   {
+    "pid": "hamburguesas",
+    "antes": 3.2,
+    "ahora": 3.36,
+    "pct": 5
+   },
+   {
+    "pid": "melon",
+    "antes": 3.2,
+    "ahora": 3.36,
+    "pct": 5
+   },
+   {
+    "pid": "salchichasfrankfurt",
+    "antes": 1.6,
+    "ahora": 1.68,
+    "pct": 5
+   },
+   {
+    "pid": "dorada",
+    "antes": 4.2,
+    "ahora": 4.41,
+    "pct": 5
+   },
+   {
+    "pid": "salmonahumado",
+    "antes": 2.8,
+    "ahora": 2.94,
+    "pct": 5
+   },
+   {
+    "pid": "kefir",
+    "antes": 1.4,
+    "ahora": 1.47,
+    "pct": 5
+   },
+   {
+    "pid": "quesolonchas",
+    "antes": 2.2,
+    "ahora": 2.31,
+    "pct": 5
+   },
+   {
+    "pid": "cereales",
+    "antes": 1.8,
+    "ahora": 1.89,
+    "pct": 5
+   },
+   {
+    "pid": "chocolate",
+    "antes": 1.2,
+    "ahora": 1.26,
+    "pct": 5
+   },
+   {
+    "pid": "te",
+    "antes": 1.2,
+    "ahora": 1.26,
+    "pct": 5
+   },
+   {
+    "pid": "gel",
+    "antes": 1.4,
+    "ahora": 1.47,
+    "pct": 5
+   },
+   {
+    "pid": "basmati",
+    "antes": 1.85,
+    "ahora": 1.94,
+    "pct": 4.9
+   },
+   {
+    "pid": "champi",
+    "antes": 1.25,
+    "ahora": 1.31,
+    "pct": 4.8
+   },
+   {
+    "pid": "cherry",
+    "antes": 1.25,
+    "ahora": 1.31,
+    "pct": 4.8
+   },
+   {
+    "pid": "magdalenas",
+    "antes": 1.65,
+    "ahora": 1.73,
+    "pct": 4.8
+   },
+   {
+    "pid": "mostaza",
+    "antes": 0.95,
+    "ahora": 0.98,
+    "pct": 3.2
+   },
+   {
+    "pid": "pizzacong",
+    "antes": 2.5,
+    "ahora": 2.58,
+    "pct": 3.2
+   },
+   {
+    "pid": "suavizante",
+    "antes": 2.2,
+    "ahora": 2.27,
+    "pct": 3.2
+   },
+   {
+    "pid": "pechuga",
+    "antes": 6.2,
+    "ahora": 6.39,
+    "pct": 3.1
+   },
+   {
+    "pid": "masapizza",
+    "antes": 1.3,
+    "ahora": 1.34,
+    "pct": 3.1
+   },
+   {
+    "pid": "pesto",
+    "antes": 1.95,
+    "ahora": 2.01,
+    "pct": 3.1
+   },
+   {
+    "pid": "limon",
+    "antes": 1.29,
+    "ahora": 1.33,
+    "pct": 3.1
+   },
+   {
+    "pid": "quesofresco",
+    "antes": 1.6,
+    "ahora": 1.65,
+    "pct": 3.1
+   },
+   {
+    "pid": "piensoperro",
+    "antes": 7.5,
+    "ahora": 7.73,
+    "pct": 3.1
+   },
+   {
+    "pid": "arenagato",
+    "antes": 2.9,
+    "ahora": 2.99,
+    "pct": 3.1
+   },
+   {
+    "pid": "zanahoria",
+    "antes": 0.99,
+    "ahora": 1.02,
+    "pct": 3
+   },
+   {
+    "pid": "solomillo",
+    "antes": 5.6,
+    "ahora": 5.77,
+    "pct": 3
+   },
+   {
+    "pid": "pina",
+    "antes": 1.99,
+    "ahora": 2.05,
+    "pct": 3
+   },
+   {
+    "pid": "lombarda",
+    "antes": 1.35,
+    "ahora": 1.39,
+    "pct": 3
+   },
+   {
+    "pid": "ternera",
+    "antes": 5.4,
+    "ahora": 5.56,
+    "pct": 3
+   },
+   {
+    "pid": "copos",
+    "antes": 0.99,
+    "ahora": 1.02,
+    "pct": 3
+   },
+   {
+    "pid": "ketchup",
+    "antes": 1.35,
+    "ahora": 1.39,
+    "pct": 3
+   },
+   {
+    "pid": "coliflor",
+    "antes": 1.7,
+    "ahora": 1.75,
+    "pct": 2.9
+   },
+   {
+    "pid": "bizcocho",
+    "antes": 2.1,
+    "ahora": 2.16,
+    "pct": 2.9
+   },
+   {
+    "pid": "galletas",
+    "antes": 1.7,
+    "ahora": 1.75,
+    "pct": 2.9
+   },
+   {
+    "pid": "esparragosblancos",
+    "antes": 2.4,
+    "ahora": 2.47,
+    "pct": 2.9
+   },
+   {
+    "pid": "vinagre",
+    "antes": 0.7,
+    "ahora": 0.72,
+    "pct": 2.9
+   },
+   {
+    "pid": "friegasuelos",
+    "antes": 1.4,
+    "ahora": 1.44,
+    "pct": 2.9
+   },
+   {
+    "pid": "esparragos",
+    "antes": 1.79,
+    "ahora": 1.84,
+    "pct": 2.8
+   },
+   {
+    "pid": "bolsasbasura",
+    "antes": 1.5,
+    "ahora": 1.54,
+    "pct": 2.7
+   },
+   {
+    "pid": "jabonmanos",
+    "antes": 1.1,
+    "ahora": 1.13,
+    "pct": 2.7
+   },
+   {
+    "pid": "naranjada",
+    "antes": 1.15,
+    "ahora": 1.18,
+    "pct": 2.6
+   },
+   {
+    "pid": "pimenton",
+    "antes": 1.15,
+    "ahora": 1.18,
+    "pct": 2.6
+   }
+  ]
+ },
+ "revisar": [
+  {
+   "pid": "muslos",
+   "ref": "FICT-00002",
+   "precio": 295,
+   "anterior": 2.95,
+   "motivo": "precio demasiado alto"
+  },
+  {
+   "pid": "picada",
+   "ref": "FICT-00003",
+   "precio": 0,
+   "anterior": 3.9,
+   "motivo": "precio vacío o a cero"
+  }
+ ],
+ "sinDato": [
+  "garbanzos",
+  "puerro",
+  "arandanos",
+  "panintegral",
+  "surimi",
+  "capsulas",
+  "tomatefrito",
+  "nachos",
+  "pastillaslav",
+  "bastoncillos"
+ ]
+}

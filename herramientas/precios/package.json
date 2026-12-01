@@ -1,0 +1,11 @@
+{
+  "name": "mi-compra-precios",
+  "private": true,
+  "type": "module",
+  "description": "Recoge precios (Apify), los limpia, guarda el historial en Supabase y publica el archivo que lee la app",
+  "scripts": {
+    "actualizar": "node actualizar.mjs",
+    "emparejar": "node emparejar.mjs",
+    "test": "node --test test.mjs"
+  }
+}

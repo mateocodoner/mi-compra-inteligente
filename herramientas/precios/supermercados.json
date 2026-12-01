@@ -1,0 +1,15 @@
+{
+  "_ayuda": "Un supermercado por bloque. 'activo': false = no se publican sus precios reales aunque haya datos. Las claves NO van aquí: van en GitHub Secrets.",
+  "supermercados": [
+    {
+      "id": "mercadona",
+      "nombre": "Mercadona",
+      "web": "tienda.mercadona.es",
+      "zona": "46001",
+      "activo": false,
+      "apify": { "actor": "", "tarea": "" },
+      "mapa": "mapas/mercadona.json",
+      "ficticio": "datos-ficticios/apify-mercadona.json"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Panel · Mi Compra Inteligente</title>
+<style>
+:root{--bg:#F4FBF6;--card:#FFFFFF;--ink:#10261A;--muted:#4A5D52;--line:#D5EADC;--green:#10934F;--soft:#E3F5E9;--leaf:#FFB627}
+@media (prefers-color-scheme:dark){:root{--bg:#0E1A13;--card:#16261C;--ink:#EAF5EE;--muted:#A9C2B3;--line:#24402F;--soft:#1C3527}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 48px;display:grid;gap:16px}
+h1{font-size:26px;margin:0}
+.sub{color:var(--muted);margin:0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.k{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.k b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.k span{color:var(--muted);font-size:14px}
+.meta{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;gap:8px}
+.bar{height:14px;border-radius:9px;background:var(--soft);overflow:hidden}.bar i{display:block;height:100%;background:var(--green);border-radius:9px}
+.fila{display:grid;grid-template-columns:110px 1fr 40px;gap:10px;align-items:center;font-size:14px}
+.fila .bar{height:10px}
+.err{background:#FDECEC;color:#8A1C1C;border-radius:12px;padding:12px}
+small{color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+  <div><h1>Panel de Mi Compra Inteligente</h1><p class="sub" id="cuando">Cargando…</p></div>
+  <div class="meta"><b id="meta-t">Objetivo: 50 opiniones</b><div class="bar"><i id="meta-b" style="width:0"></i></div><small id="meta-s"></small></div>
+  <div class="kpis" id="kpis"></div>
+  <div class="meta"><b>Notas</b><div id="notas"></div></div>
+  <div class="meta"><b>Supermercados</b><div id="supers"></div></div>
+  <p class="sub"><small>Solo números, sin datos personales. Los comentarios y los emails se leen en Supabase → Table Editor → opiniones.</small></p>
+</main>
+<script>
+const CRM_API={url:'https://ugofryfbjcapifmwgcms.supabase.co', clave:'sb_publishable_ufxfYW_N39ecBhJxV12mJg_voaj4td2'};   // la misma URL y clave pública que la app
+try{ if(location.hostname==='localhost'){ const d=JSON.parse(localStorage.getItem('mci-crm-pruebas')||'null'); if(d) Object.assign(CRM_API,d); } }catch(e){}
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const filas=(obj,orden)=>{ const e=Object.entries(obj||{}); if(orden) e.sort(orden); const mx=Math.max(1,...e.map(x=>x[1]));
+  return e.length?e.map(([k,v])=>`<div class="fila"><span>${esc(k)}</span><div class="bar"><i style="width:${v/mx*100}%"></i></div><b>${v}</b></div>`).join(''):'<small>Aún no hay datos</small>'; };
+async function cargar(){
+  if(!CRM_API.url){ $('cuando').innerHTML='<span class="err">Falta conectar Supabase.</span>'; return; }
+  try{
+    const r=await fetch(CRM_API.url.replace(/\/$/,'')+'/rest/v1/rpc/resumen',{method:'POST',cache:'no-store',
+      headers:Object.assign({'Content-Type':'application/json',apikey:CRM_API.clave},/^sb_publishable_/.test(CRM_API.clave)?{}:{Authorization:'Bearer '+CRM_API.clave}),body:'{}'});
+    if(!r.ok) throw new Error(r.status);
+    const d=await r.json();
+    $('cuando').textContent='Actualizado a las '+new Date().toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});
+    const op=d.personas_opinan??d.opiniones??0;
+    $('meta-b').style.width=Math.min(100,op/50*100)+'%';
+    $('meta-t').textContent=`Objetivo: 50 opiniones · llevas ${op}`;
+    $('meta-s').textContent=op>=50?'¡Objetivo cumplido!':`Faltan ${50-op}`;
+    const k=[['Usuarios',d.usuarios],['Activos esta semana',d.activos_7_dias],['Vuelven otro día',d.vuelven],['Hicieron la lista',d.hicieron_lista],['Terminaron una compra',d.terminaron_compra],['Nota media',d.nota_media!=null?String(d.nota_media).replace('.',',')+' / 5':'—'],['Opiniones',d.opiniones],['Aceptan que les escribas',d.con_contacto]];
+    $('kpis').innerHTML=k.map(([t,v])=>`<div class="k"><b>${v??0}</b><span>${t}</span></div>`).join('');
+    const notas={}; for(let n=5;n>=1;n--) notas['★'.repeat(n)]=(d.notas||{})[n]||0;
+    $('notas').innerHTML=filas(notas);
+    $('supers').innerHTML=filas(d.supermercados,(a,b)=>b[1]-a[1]);
+  }catch(e){ $('cuando').innerHTML='<span class="err">No se han podido cargar los datos. Revisa la conexión y que el SQL esté ejecutado.</span>'; }
+}
+cargar(); setInterval(cargar,60000);
+</script>
+</body>
+</html>

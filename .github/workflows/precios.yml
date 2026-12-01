@@ -1,0 +1,44 @@
+# Actualiza los precios cada 6 horas.
+# Mientras la variable PRECIOS_REALES no valga "si", solo usa datos FICTICIOS y los publica en precios/prueba/.
+# Secretos (Settings → Secrets and variables → Actions → Secrets): APIFY_TOKEN, SUPABASE_SECRET_KEY
+# Variables (misma pantalla → Variables): PRECIOS_REALES (vacía = apagado), SUPABASE_URL
+name: Precios
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: precios
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Pruebas
+        working-directory: herramientas/precios
+        run: npm test
+      - name: Actualizar precios
+        working-directory: herramientas/precios
+        env:
+          PRECIOS_REALES: ${{ vars.PRECIOS_REALES }}
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: npm run actualizar
+      - name: Publicar si ha cambiado algo
+        run: |
+          git config user.name "mateocodoner"
+          git config user.email "mateocodoner@users.noreply.github.com"
+          git add precios
+          if git diff --cached --quiet; then echo "Sin cambios"; else git commit -m "Precios actualizados $(date -u +%Y-%m-%dT%H:%MZ)" && git push; fi
