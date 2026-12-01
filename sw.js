@@ -6,7 +6,7 @@
    - Actualizaciones: al publicar un cambio, sube VERSION (y VERSION_APP en index.html). Los móviles
      instalados la detectan solos, se activa al momento (skipWaiting + clients.claim), se borra la
      copia antigua y la app enseña «Hay una versión nueva, toca para actualizar». */
-const VERSION = 'mci-v24-2026-12-01';
+const VERSION = 'mci-v28-2026-12-01';
 const CORE = [
   './',
   './index.html',
@@ -19,6 +19,8 @@ const CORE = [
   './icons/favicon-48.png',
   './icons/favicon-96.png',
   './icons/logo.svg',
+  './icons/logo-cabecera.webp',
+  './icons/logo-cabecera.png',
   './aparatos/fuegos.webp', './aparatos/horno.webp', './aparatos/freidora.webp',
   './aparatos/micro.webp', './aparatos/olla.webp', './aparatos/robot.webp',
 ];
