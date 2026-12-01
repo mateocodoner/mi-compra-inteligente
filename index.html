@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#10934F">
+<meta name="theme-color" content="#1D5A3D">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Mi Compra">
 <meta name="mobile-web-app-capable" content="yes">
@@ -18,19 +18,20 @@
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Young+Serif&display=swap">
 <style>
 /* Layout: columna móvil de 560px máx · cabecera fija con el estado de la cesta · contenido por pestañas · navegación inferior fija */
 :root{
   /* Tema único, claro y vivo (a petición: nada de fondos negros, aunque el móvil esté en modo oscuro) */
-  --bg:#F4FBF6; --surface:#FFFFFF; --ink:#16352A; --muted:#5B7367; --line:#D5EADC;
-  --green:#10934F; --green-strong:#0A7440; --green-soft:#DCF4E5; --on-green:#FFFFFF; --leaf:#FFB627; --plate-bg:#E8F6EC;
-  --head:linear-gradient(120deg,#0E8A4A 0%,#13A55C 60%,#22B86E 100%);
-  --table:#EAF5EC; --table-line:rgba(16,147,79,.05); --warn:#A35F00; --warn-soft:#FFF1D6; --bad:#C62A1F; --bad-soft:#FFE7E3;
-  --shadow:0 1px 2px rgba(16,60,35,.06),0 6px 20px rgba(16,60,35,.07);
-  --f-display:"Bricolage Grotesque",ui-rounded,"Segoe UI",system-ui,sans-serif;
-  --f-body:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --f-accent:"Instrument Serif",Georgia,serif; --lime:#C6F16A;
+  --bg:#F6F1E7; --surface:#FFFCF6; --ink:#1E2A22; --muted:#6B6D62; --line:#E6DDCB;
+  --green:#1F6B47; --green-strong:#16513A; --green-soft:#E2ECDA; --on-green:#FFFCF6; --leaf:#E6A933; --plate-bg:#F1E9D8;
+  --head:#1D5A3D;
+  --table:#F0E8D7; --table-line:rgba(120,90,40,.04); --warn:#94590A; --warn-soft:#FBEBCB; --bad:#C0432B; --bad-soft:#F9E1D8;
+  --shadow:0 1px 0 rgba(70,50,20,.04),0 10px 28px -14px rgba(70,50,20,.22);
+  --f-display:"Young Serif",Georgia,"Times New Roman",serif;
+  --f-body:"Onest",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --f-accent:var(--f-display); --lime:#F2CE6B;
+  --tomate:#D9603F; --mostaza:#E6A933; --mostaza-clara:#F5D98A;
   color-scheme:light;
 }
 
@@ -48,7 +49,7 @@ header.top{background:var(--head);color:var(--on-green)}
 header.top .wrap{padding-block:8px 2px;display:grid;gap:6px}
 .statusbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--head);color:var(--on-green);box-shadow:0 6px 14px -10px rgba(10,30,18,.45)}
 .statusbar .wrap{padding-block:4px 9px}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--green)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--head)}
 .brand{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .logo{display:flex;align-items:center;gap:10px;min-width:0}
 .logo .mark{width:34px;height:34px;flex:none;border-radius:9px;box-shadow:0 0 0 2px rgba(255,255,255,.85),0 4px 10px rgba(0,40,20,.3)}
@@ -507,6 +508,128 @@ nav.bottom button span{white-space:nowrap}
 .btn.gold{background:var(--leaf);color:#3A2600}
 .btn.gold:hover{background:color-mix(in srgb,var(--leaf) 85%,#000)}
 .pill.premium{background:color-mix(in srgb,var(--leaf) 25%,transparent);color:var(--ink)}
+
+/* ================= Identidad v24 · «cuaderno de mercado» =================
+   Papel crema, verde bosque, terracota y mostaza. Titulares en Young Serif (sin cursivas),
+   texto en Onest. Superficies planas con bordes cálidos, sin degradados. */
+html{font-synthesis-weight:none}
+body::before{background:var(--head)}
+body{letter-spacing:-.005em}
+header.top,.statusbar{background:var(--head)}
+header.top .wrap{padding-block:10px 4px}
+.brand h1{font-family:var(--f-display);font-weight:400;font-size:19px;letter-spacing:0}
+.logo .mark{border-radius:10px;box-shadow:0 0 0 1.5px rgba(255,252,246,.7)}
+.gear{background:rgba(255,252,246,.1);border-radius:50%}
+.statusbar{box-shadow:none;border-bottom:3px solid var(--mostaza)}
+.st-total strong{font-family:var(--f-display);font-weight:400;font-size:26px}
+.meter{background:rgba(255,252,246,.18);height:5px}
+.meter i{background:var(--mostaza)}
+.meter.over i{background:var(--tomate)}
+.view-head h2,.dayttl,.bigtxt .name,.today-dish .name,.sheet h3,.w-hero h3,.ob-head h2,.big,.ma-total,.ah-big,.total-bar strong,.bigstep output,.presu-big,.ob-presu output,.ob-presu span,.status-row strong,.q-title,.ob-super b,.day-name,.ob-mono,.tile.freq .t-emo{font-family:var(--f-display);font-weight:400!important;letter-spacing:-.01em}
+.view-head h2{font-size:30px;line-height:1.1}
+.view-head p{font-size:14.5px}
+.label{letter-spacing:.12em;font-size:10.5px;color:var(--muted)}
+.card,.today,.sec,.ssec,.gasto-link,.buscar-rec,.xtile,.rcard,.bigcard{border-color:var(--line);border-radius:20px}
+.card{padding:16px}
+.bigcard,.rcard{box-shadow:var(--shadow)}
+.btn{border-radius:14px;font-weight:600;letter-spacing:.005em}
+.btn.ghost{border-color:var(--line);background:var(--surface)}
+.chip{border-color:var(--line)}
+.chip[aria-pressed="true"],.dsel[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--surface)}
+.pill{background:var(--green-soft);color:var(--green-strong)}
+.sec-head,.ssec-head{background:transparent;border-bottom:1px solid var(--line);font-family:var(--f-display);font-weight:400;font-size:17px;color:var(--ink);padding:14px 14px 10px}
+.total-bar{background:var(--ink);border-radius:20px}
+.bigpic,.thumb.xl{background:radial-gradient(120% 90% at 50% 40%,#FFFCF6 0%,var(--table) 70%)}
+.rpic{background:radial-gradient(100% 90% at 50% 40%,#FFFCF6 0%,var(--table) 75%)}
+.badge{border-radius:99px;font-weight:600}
+.rpic .badge.enm{background:var(--ink)}
+.hoy{background:var(--tomate);color:#fff}
+.wk{border-width:1.5px;border-radius:16px}
+.wk[aria-pressed="true"]{border-color:var(--ink);background:var(--surface);box-shadow:0 0 0 1.5px var(--ink)}
+.cat,.tile,.ptile,.ob-sup,.ob-dia{border-width:1.5px;border-radius:18px}
+.cat[aria-pressed="true"],.tile[aria-pressed="true"]{border-color:var(--ink);background:var(--surface);color:var(--ink);box-shadow:0 0 0 1.5px var(--ink)}
+.seg{background:var(--table);border-radius:16px}
+.seg button{color:var(--muted)}
+.seg button[aria-pressed="true"]{color:var(--ink)}
+.efic,.efic.warn,.ahorro,.premium-card{background:var(--surface)}
+.ahorro{border:1px solid var(--line);box-shadow:none;position:relative;overflow:hidden}
+.ahorro::before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:var(--mostaza)}
+.ah-chips span{background:var(--table)}
+.aviso-ah,.aviso-desp{background:#FBF1DA;border:1px solid #EBCB85}
+.aviso-ah .ae,.aviso-desp .ae{background:var(--mostaza)}
+.demo-bar{background:#FBF1DA;color:#6B4A00;border-radius:16px}
+.guide{background:var(--table)}
+.guide li::before{background:var(--ink);font-family:var(--f-display);font-weight:400}
+.toast{background:var(--ink);border-radius:99px;box-shadow:0 10px 30px -10px rgba(30,25,10,.5)}
+.nueva-version{background:var(--ink)}
+.nueva-version .ae{background:var(--mostaza)}
+nav.bottom{background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+nav.bottom button{padding:8px 2px 10px;gap:2px}
+nav.bottom button svg{width:52px;height:30px;padding:4px 14px;border-radius:99px;transition:background .2s}
+nav.bottom button[aria-current="page"]{color:var(--ink)}
+nav.bottom button[aria-current="page"] svg{background:var(--green-soft);color:var(--green-strong)}
+.sheet{background:var(--bg);border-radius:24px 24px 0 0}
+.sheet-back{background:rgba(30,25,12,.42)}
+.prod,.thumb,.wkpic{background:var(--table)}
+.item.done,.srow.done{background:color-mix(in srgb,var(--table) 60%,transparent)}
+.estrellas button[aria-pressed="true"]{color:var(--mostaza)}
+.ma-b i{background:var(--green)}
+
+/* Cuestionario de inicio */
+.ob{gap:16px!important}
+.ob-prog span{height:4px;background:var(--line)}
+.ob-prog span.hecho{background:var(--green)}
+.ob-prog span.ahora{background:var(--ink)}
+.ob-head h2{font-size:34px;line-height:1.08;font-weight:400}
+.ob-head h2 em,.welcome h2 em{font-family:inherit;font-style:normal;color:inherit;font-size:1em;background:linear-gradient(transparent 60%,var(--mostaza-clara) 60%,var(--mostaza-clara) 92%,transparent 92%);padding:0 2px}
+.ob-bloque{display:grid;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:16px 18px 18px}
+.ob-preg{font-weight:600;font-size:15.5px}
+.ob-mesa{margin:-6px -6px -4px}.ob-mesa svg{max-height:124px}
+.ob-ilus{display:block;width:100%;height:auto}
+.mesa .nuevo{animation:obPop .45s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes obPop{from{transform:scale(0)}to{transform:scale(1)}}
+.ob-presu-fila{display:grid;grid-template-columns:100px 1fr;align-items:center;gap:10px}
+.ob-presu{justify-content:flex-start;margin:0}
+.ob-presu::before{display:none}
+.ob-presu output{font-size:64px;font-weight:400;letter-spacing:-.03em}
+.ob-presu span{font-size:28px;margin-top:8px}
+.ob-presu-info{margin:4px 0 0;color:var(--muted);font-size:13.5px}
+.cesta path,.cesta rect,.cesta circle,.cesta ellipse{transition:opacity .2s}
+#ob-range{accent-color:var(--green)}
+.ob-sugeridos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ob-sug{display:grid;gap:1px;justify-items:center;border:1.5px solid var(--line);background:var(--bg);border-radius:16px;padding:8px 4px}
+.ob-sug small{font-size:11.5px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.ob-sug b{font-size:16px}
+.ob-sug[aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:var(--surface)}
+.ob-sug[aria-pressed="true"] small{color:color-mix(in srgb,var(--surface) 75%,transparent)}
+.bigstep button{background:var(--table);color:var(--ink)}
+.bigstep button:hover{background:var(--ink);color:var(--surface)}
+.ob-switch input:checked+.sw{background:var(--green)}
+.ob-sup.on{border-color:var(--ink);background:var(--surface);box-shadow:0 0 0 1.5px var(--ink)}
+.ob-sup i{background:var(--ink)}
+.ob-dia[aria-pressed="true"]{border-color:var(--ink);background:var(--surface)}
+.ob-dia[aria-pressed="true"] i{border-color:var(--ink);background:var(--mostaza)}
+.ob-fotos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ob-foto{position:relative;display:grid;grid-template-rows:auto 1fr;padding:0;text-align:left;border:1.5px solid var(--line);background:var(--surface);border-radius:22px;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.ob-foto:active{transform:scale(.98)}
+.ob-foto-img{display:grid;place-items:center;aspect-ratio:4/3;background:var(--t,#F3E6CC)}
+.ob-foto-img img{width:78%;height:auto;max-height:92%;object-fit:contain;filter:drop-shadow(0 8px 10px rgba(60,40,10,.18));transition:transform .25s}
+.ob-foto.coc .ob-foto-img img,.coc .ob-foto-img img{width:66%}
+.ob-foto-txt{display:grid;gap:2px;padding:10px 12px 12px}
+.ob-foto-txt b{font-size:15px;line-height:1.2}
+.ob-foto-txt small{font-size:12.5px;color:var(--muted);line-height:1.25}
+.ob-foto i{position:absolute;top:10px;right:10px;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:rgba(255,252,246,.92);color:var(--muted);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.ob-foto[aria-pressed="true"]{border-color:var(--ink);box-shadow:0 0 0 1.5px var(--ink)}
+.ob-foto[aria-pressed="true"] i{background:var(--ink);color:var(--surface)}
+.ob-foto[aria-pressed="true"] .ob-foto-img img{transform:scale(1.06) rotate(-3deg)}
+.coc .ob-foto:not([aria-pressed="true"]) .ob-foto-img img{filter:grayscale(.85) opacity(.6)}
+.ob-chip.solo{padding:10px 10px 10px 16px;font-size:15.5px}
+.ob-chip[aria-pressed="true"]{border-color:var(--ink);background:var(--surface);box-shadow:0 0 0 1px var(--ink)}
+.ob-chip[aria-pressed="true"] i{background:var(--ink)}
+.ob-foot{background:linear-gradient(transparent,var(--bg) 35%)}
+.ob-go{background:var(--ink)}
+.ob-go:hover{background:#000}
+@media (max-width:360px){.ob-presu output{font-size:58px}.ob-presu-fila{grid-template-columns:96px 1fr}}
 </style>
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-size:14px}[hidden]{display:none!important}img{max-width:100%}img.dish{display:block;object-fit:contain;-webkit-user-drag:none;user-select:none}</style>
 </head>
@@ -2116,7 +2239,7 @@ function render(){
 
 const aviso=`<p class="aviso">Precios orientativos de demostración. App independiente, sin relación con ningún supermercado.</p>`;
 
-const VERSION_APP='23 · 1 dic';  // súbela en cada cambio: sirve para saber qué versión tiene cada móvil
+const VERSION_APP='24 · 1 dic';  // súbela en cada cambio: sirve para saber qué versión tiene cada móvil
 const PRESU_MIN=20, PRESU_MAX=400;
 const FRECUENCIAS=[[7,'Toda la semana','De lunes a domingo'],[4,'4 días','Desde hoy'],[3,'3 días','Desde hoy'],[2,'2 días','Desde hoy']];
 function vHogar(){
@@ -2571,23 +2694,94 @@ function obCab(titulo,acento,sub){
     <span class="small muted num">${obPaso+1}/${OB_PASOS}</span></div>
     <div class="ob-head"><h2 id="wtit">${titulo} <em>${acento}</em></h2>${sub?`<p>${sub}</p>`:''}</div>`;
 }
+/* Ilustraciones propias (SVG) del cuestionario de inicio */
+let obPersAntes=0;
+function mesaSVG(n){
+  const cx=160,cy=92,rx=104,ry=50;
+  let sillas='',platos='';
+  for(let i=0;i<n;i++){
+    const a=-Math.PI/2+i*2*Math.PI/n, c=Math.cos(a), s=Math.sin(a);
+    const nuevo=i>=obPersAntes&&obPersAntes>0?' nuevo':'';
+    const sx=cx+c*(rx+18), sy=cy+s*(ry+16), px=cx+c*(rx-26), py=cy+s*(ry-17), rot=a*180/Math.PI+90;
+    sillas+=`<g class="silla${nuevo}" style="transform-origin:${sx}px ${sy}px"><rect x="${sx-14}" y="${sy-8}" width="28" height="16" rx="7" fill="#1F6B47" transform="rotate(${rot} ${sx} ${sy})"/></g>`;
+    platos+=`<g class="plato${nuevo}" style="transform-origin:${px}px ${py}px"><circle cx="${px}" cy="${py}" r="15" fill="#FFFCF6" stroke="#E2D6BE" stroke-width="1.5"/><circle cx="${px}" cy="${py}" r="9" fill="none" stroke="#EBE1CD" stroke-width="1.5"/></g>`;
+  }
+  return `<svg class="ob-ilus mesa" viewBox="0 0 320 184" aria-hidden="true">
+    <ellipse cx="${cx}" cy="${cy+10}" rx="${rx+30}" ry="${ry+30}" fill="#EFE6D4"/>
+    ${sillas}
+    <ellipse cx="${cx}" cy="${cy+5}" rx="${rx+6}" ry="${ry+6}" fill="#B9804E"/>
+    <ellipse cx="${cx}" cy="${cy}" rx="${rx+6}" ry="${ry+6}" fill="#D8A26E"/>
+    <ellipse cx="${cx}" cy="${cy}" rx="${rx-46}" ry="${ry-24}" fill="#F6F1E7" opacity=".55"/>
+    ${platos}
+    <g transform="translate(${cx} ${cy})"><circle r="13" fill="#D9603F"/><ellipse cy="-3" rx="13" ry="5" fill="#E9785A"/><rect x="-3" y="-11" width="6" height="4" rx="2" fill="#B44A2E"/></g>
+  </svg>`;
+}
+function cestaSVG(presu){
+  const nivel=Math.max(1,Math.min(8,Math.round(1+(presu-20)/230*7)));
+  const cosas=[
+    '<rect x="44" y="18" width="16" height="62" rx="8" fill="#D9A25F" transform="rotate(-24 52 49)"/><path d="M40 34l10 4M44 46l10 4M48 58l10 4" stroke="#B57A3A" stroke-width="2.5" stroke-linecap="round" transform="rotate(-24 52 49)"/>',
+    '<circle cx="96" cy="50" r="15" fill="#D9603F"/><path d="M96 36c1-6 5-9 9-9" stroke="#3C6B3A" stroke-width="3" fill="none" stroke-linecap="round"/>',
+    '<rect x="66" y="22" width="22" height="40" rx="3" fill="#FFFCF6" stroke="#D8CDB6" stroke-width="2"/><path d="M66 30h22l-4-10h-14z" fill="#5B8DB8"/><rect x="70" y="40" width="14" height="10" rx="2" fill="#E4EDDC"/>',
+    '<path d="M112 58c-4-22 4-36 16-42-2 18-6 32-16 42z" fill="#6FA35A"/><path d="M118 58c2-20 12-30 24-32-6 14-12 26-24 32z" fill="#4F8A45"/>',
+    '<path d="M28 60l30-10-6 10-28 8z" fill="#E98B3A"/><path d="M58 50c4-4 8-4 10-2M58 50c2-6 6-8 9-8" stroke="#4F8A45" stroke-width="3" stroke-linecap="round" fill="none"/>',
+    '<rect x="128" y="14" width="14" height="46" rx="5" fill="#3F7A55"/><rect x="131" y="6" width="8" height="10" rx="2" fill="#2C5A3E"/><rect x="128" y="32" width="14" height="12" fill="#F3E6CC"/>',
+    '<ellipse cx="80" cy="64" rx="12" ry="9" fill="#EDC84A"/><ellipse cx="80" cy="64" rx="5" ry="3" fill="#F6DD7E"/>',
+    '<circle cx="54" cy="68" r="13" fill="#B97A45"/><path d="M46 64c5 3 11 3 16 0" stroke="#8E5A2E" stroke-width="2.5" fill="none" stroke-linecap="round"/>'
+  ];
+  return `<svg class="ob-ilus cesta" viewBox="0 0 170 132" aria-hidden="true">
+    <path d="M34 66c0-40 102-40 102 0" fill="none" stroke="#9C6A3C" stroke-width="7" stroke-linecap="round"/>
+    ${cosas.slice(0,nivel).join('')}
+    <path d="M18 66h134l-14 52c-2 6-7 10-13 10H45c-6 0-11-4-13-10z" fill="#C98E5A"/>
+    <path d="M18 66h134v10H18z" fill="#B47A49"/>
+    <path d="M30 88h110M34 104h102" stroke="#A86F40" stroke-width="3" stroke-linecap="round"/>
+    <path d="M58 78l-4 44M85 78v46M112 78l4 44" stroke="#A86F40" stroke-width="3" stroke-linecap="round"/>
+  </svg>`;
+}
+const presuSugeridos=p=>[['Justo',15],['Normal',22],['Holgado',30]].map(([t,k])=>[t,Math.min(250,Math.max(20,Math.round(p*k/5)*5))]);
+function obPresuInfo(){
+  const h=state.hogar, d=h.presupuesto/(h.personas*7);
+  return `${eur(d)} por persona y día`;
+}
+function obPresuRefresh(){
+  const h=state.hogar;
+  const o=document.getElementById('ob-presu-n'); if(o) o.textContent=h.presupuesto;
+  const c=document.getElementById('ob-cesta'); if(c) c.innerHTML=cestaSVG(h.presupuesto);
+  const i=document.getElementById('ob-presu-info'); if(i) i.textContent=obPresuInfo();
+  const r=document.getElementById('ob-range'); if(r&&Number(r.value)!==h.presupuesto) r.value=h.presupuesto;
+  document.querySelectorAll('[data-act="ob-presu"]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.v)===h.presupuesto)));
+}
+const PREF_TXT={proteina:'Pollo, huevos, pescado',saludable:'Ligero y equilibrado',verdura:'Más huerta en el plato',rapido:'Listo en media hora',ninos:'Lo que gusta a los peques',cuchara:'Lentejas, cocidos, cremas',pocohc:'Menos pasta y pan'};
+const PREF_FOTO=Object.assign({},PREF_IMG,{rapido:'tortilla-francesa-jamon'});
+const COC_TXT={fuegos:'Sartén y cazuela',horno:'Asados y gratinados',freidora:'Crujiente, sin aceite',micro:'Calentar y al vapor',olla:'Guisos en la mitad de tiempo',robot:'Cremas, masas y salsas'};
+const TINTES=['#E4EDDC','#F3E6CC','#F6DDD2','#F7E8BE','#DDE6E8','#EDE3F0','#E8EEDC'];
+const fotoCard=(act,k,titulo,sub,img,on,i)=>`<button class="ob-foto" data-act="${act}" data-v="${k}" aria-pressed="${on}" style="--t:${TINTES[i%TINTES.length]}">
+  <span class="ob-foto-img"><img src="${img}" alt="" loading="lazy"></span>
+  <span class="ob-foto-txt"><b>${titulo}</b><small>${sub}</small></span>
+  <i aria-hidden="true">${icon(on?'ok':'mas',16)}</i></button>`;
 function pintarBienvenida(){
   const h=state.hogar; h.prefs=h.prefs||[]; h.cocina=Object.assign({},COCINA_DEF,h.cocina||{});
   let cuerpo='', boton=`<button class="btn block xl ob-go" data-act="ob-sig">Continuar ${icon('flecha-der',20)}</button>`;
   if(obPaso===0){
+    cuerpo=obCab('¿Para cuántos','compramos?','Empezamos por lo básico: quién come y cuánto queréis gastar.')+`
+      <div class="ob-bloque">
+        <div class="ob-mesa">${mesaSVG(h.personas)}</div>
+        <div class="row between"><span class="ob-preg">Personas en casa</span>
+          <div class="bigstep sm"><button data-act="ob-pers" data-v="-1" aria-label="Quitar persona">−</button><output class="num">${h.personas}</output><button data-act="ob-pers" data-v="1" aria-label="Añadir persona">+</button></div></div>
+        <label class="row between ob-switch"><span>Hay niños en casa</span><input type="checkbox" id="ob-ninos" ${h.ninos?'checked':''}><span class="sw" aria-hidden="true"></span></label>
+      </div>
+      <div class="ob-bloque">
+        <span class="ob-preg">Presupuesto a la semana</span>
+        <div class="ob-presu-fila"><div id="ob-cesta">${cestaSVG(h.presupuesto)}</div>
+          <div><div class="ob-presu"><output id="ob-presu-n" class="num">${h.presupuesto}</output><span>€</span></div><p class="ob-presu-info" id="ob-presu-info">${obPresuInfo()}</p></div></div>
+        <input id="ob-range" type="range" min="20" max="250" step="5" value="${h.presupuesto}" aria-label="Presupuesto semanal en euros">
+        <div class="ob-sugeridos">${presuSugeridos(h.personas).map(([t,v])=>`<button class="ob-sug" data-act="ob-presu" data-v="${v}" aria-pressed="${h.presupuesto===v}"><small>${t}</small><b class="num">${v} €</b></button>`).join('')}</div>
+      </div>`;
+    boton+=`<button class="linkbtn" data-act="ob-ejemplo">Ver una demostración</button>`;
+  } else if(obPaso===1){
     cuerpo=obCab('¿Dónde haces','la compra?','La lista sale ordenada por los pasillos de tu súper.')+`
       <div class="ob-supers">
         ${SUPERS.map(n=>supTile(n,'ob-super')).join('')}
       </div>${miSuper()!=='Mercadona'?`<p class="small muted" style="margin:0;text-align:center">Los precios y envases son orientativos: tomamos como referencia los de Mercadona.</p>`:''}`;
-    boton+=`<button class="linkbtn" data-act="ob-ejemplo">Ver una demostración</button>`;
-  } else if(obPaso===1){
-    cuerpo=obCab('Fija tu','presupuesto','Lo máximo que queréis gastar a la semana.')+`
-      <div class="ob-presu"><output id="ob-presu-n" class="num">${h.presupuesto}</output><span>€</span></div>
-      <input id="ob-range" type="range" min="20" max="250" step="5" value="${h.presupuesto}" aria-label="Presupuesto semanal en euros">
-      <div class="row between small muted"><span>20 €</span><span>250 €</span></div>
-      <div class="card ob-card"><div class="row between"><span class="row" style="gap:10px">${icon('personas',22)}<b>¿Cuántos coméis?</b></span>
-        <div class="bigstep sm"><button data-act="ob-pers" data-v="-1" aria-label="Quitar persona">−</button><output class="num">${h.personas}</output><button data-act="ob-pers" data-v="1" aria-label="Añadir persona">+</button></div></div>
-        <label class="row between ob-switch"><span>Hay niños en casa</span><input type="checkbox" id="ob-ninos" ${h.ninos?'checked':''}><span class="sw" aria-hidden="true"></span></label></div>`;
   } else if(obPaso===2){
     const n=diasCompra().length;
     cuerpo=obCab('¿Para qué días','compras?','Toca los días que quieres en el menú.')+`
@@ -2595,19 +2789,20 @@ function pintarBienvenida(){
       ${FRECUENCIAS.some(([k])=>cadaDias()===k&&sonSeguidos())?'':`<p class="ob-cuenta">${n+(n===1?' día':' días')}</p>`}
       <div class="quick" style="justify-content:center">${FRECUENCIAS.map(([k,t])=>`<button class="chip" data-act="ob-cada" data-v="${k}" aria-pressed="${cadaDias()===k&&sonSeguidos()}">${t}</button>`).join('')}</div>`;
   } else if(obPaso===3){
-    cuerpo=obCab('¿Qué te','importa?','Elige las que quieras: le dan forma a tus menús.')+`
-      <div class="ob-chips">${PREFS.map(([k,t,e])=>`<button class="ob-chip" data-act="ob-pref" data-v="${k}" aria-pressed="${h.prefs.includes(k)||(k==='ninos'&&!!h.ninos)}">${prefIcono(k)}${t}<i>${icon(h.prefs.includes(k)||(k==='ninos'&&h.ninos)?'ok':'mas',16)}</i></button>`).join('')}</div>`;
+    cuerpo=obCab('¿Cómo os gusta','comer?','Elige las que quieras: le dan forma a tus menús.')+`
+      <div class="ob-fotos">${PREFS.map(([k,t],i)=>{ const on=h.prefs.includes(k)||(k==='ninos'&&!!h.ninos); return fotoCard('ob-pref',k,t,PREF_TXT[k]||'',`platos/${PREF_FOTO[k]}.webp`,on,i); }).join('')}</div>`;
   } else if(obPaso===4){
     cuerpo=obCab('¿Algo que','no comáis?','Esos platos no saldrán nunca en el menú.')+`
-      <div class="ob-chips">${Object.entries(ALERGENOS).map(([k,l])=>`<button class="ob-chip" data-act="ob-alerg" data-v="${k}" aria-pressed="${h.alergias.includes(k)}"><span aria-hidden="true">${ALERG_EMO[k]}</span>Sin ${l.toLowerCase()}<i>${icon(h.alergias.includes(k)?'ok':'mas',16)}</i></button>`).join('')}
-        <button class="ob-chip" data-act="ob-veg" aria-pressed="${h.vegetariano}"><span aria-hidden="true">🥕</span>Vegetariano<i>${icon(h.vegetariano?'ok':'mas',16)}</i></button></div>
+      <div class="ob-chips">${Object.entries(ALERGENOS).map(([k,l])=>`<button class="ob-chip solo" data-act="ob-alerg" data-v="${k}" aria-pressed="${h.alergias.includes(k)}">Sin ${l.toLowerCase()}<i>${icon(h.alergias.includes(k)?'ok':'mas',16)}</i></button>`).join('')}
+        <button class="ob-chip solo" data-act="ob-veg" aria-pressed="${h.vegetariano}">Vegetariano<i>${icon(h.vegetariano?'ok':'mas',16)}</i></button></div>
       <p class="small muted" style="text-align:center;margin:0">Si no hay nada, continúa.</p>`;
   } else {
-    cuerpo=obCab('¿Con qué','cocinas?','Adaptamos cada receta a lo que tengas.')+`
-      <div class="ob-cocina">${COCINA.map(([k,t])=>`<button class="ob-aparato" data-act="ob-coc" data-v="${k}" aria-pressed="${!!h.cocina[k]}"><img src="aparatos/${k}.webp" alt="" width="120" height="120"><span>${t}</span><i>${icon(h.cocina[k]?'ok':'mas',16)}</i></button>`).join('')}</div>`;
+    cuerpo=obCab('¿Con qué','cocinas?','Marca lo que tienes y adaptamos cada receta.')+`
+      <div class="ob-fotos coc">${COCINA.map(([k,t],i)=>fotoCard('ob-coc',k,t,COC_TXT[k],`aparatos/${k}.webp`,!!h.cocina[k],i+1)).join('')}</div>`;
     boton=`<button class="btn block xl ob-go" data-act="ob-crear">Crear mi menú ${icon('flecha-der',20)}</button>`;
   }
   document.getElementById('layer').innerHTML=`<div class="welcome-back"><div class="sheet welcome ob" role="dialog" aria-modal="true" aria-labelledby="wtit">${cuerpo}<div class="ob-foot">${boton}</div></div></div>`;
+  obPersAntes=h.personas;
 }
 function pintarPreparando(){
   const platos=['paella-mixta','lentejas','salmon-plancha','pasta-gambas'];
@@ -2805,7 +3000,7 @@ document.addEventListener('click',e=>{
     case 'msuper': state.modoSuper=v==='1'; save(); render(); scrollTo(0,0); if(state.modoSuper) pedirPantalla(); else soltarPantalla(); return;
     case 'decero': obPaso=0; state.nuevo=true; state.despensa=EJEMPLO().despensa; state.hogar=Object.assign(EJEMPLO().hogar,{alergias:[]}); pintarBienvenida(); return;
     case 'ob-pers': h.personas=Math.min(10,Math.max(1,h.personas+Number(v))); pintarBienvenida(); return;
-    case 'ob-presu': h.presupuesto=Number(v); pintarBienvenida(); return;
+    case 'ob-presu': h.presupuesto=Number(v); obPresuRefresh(); return;
     case 'ob-alerg': h.alergias=h.alergias.includes(v)?h.alergias.filter(x=>x!==v):[...h.alergias,v]; pintarBienvenida(); return;
     case 'ob-veg': h.vegetariano=!h.vegetariano; pintarBienvenida(); return;
     case 'ob-sig': obPaso=Math.min(OB_PASOS-1,obPaso+1); pintarBienvenida(); document.querySelector('.welcome-back')?.scrollTo(0,0); return;
@@ -2868,7 +3063,7 @@ document.addEventListener('change',e=>{
   if(t.id==='presu-n'){ h.presupuesto=Math.min(PRESU_MAX,Math.max(PRESU_MIN,Number(t.value)||100)); commit(); }
 });
 document.addEventListener('input',e=>{
-  if(e.target.id==='ob-range'){ state.hogar.presupuesto=Number(e.target.value); const o=document.getElementById('ob-presu-n'); if(o) o.textContent=e.target.value; return; }
+  if(e.target.id==='ob-range'){ state.hogar.presupuesto=Number(e.target.value); obPresuRefresh(); return; }
   if(e.target.id==='buscar'){ busq=e.target.value; const r=document.getElementById('res'); if(r) r.innerHTML=resultadosHTML(); return; }
   if(e.target.id==='buscar-alt'&&hoja){ hoja.q=e.target.value; const r=document.getElementById('alt-res'); if(r) r.innerHTML=altsHTML(altsCache); return; }
   if(e.target.id==='buscar-ext'&&extrasHoja){ extrasHoja.q=e.target.value; const r=document.getElementById('ext-res'); if(r) r.innerHTML=extrasHTML(); return; }
