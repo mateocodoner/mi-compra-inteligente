@@ -724,6 +724,62 @@ section[data-view="menu"]>.btn.xl{box-shadow:0 12px 22px -12px rgba(174,86,54,.8
 .rcard{border-radius:22px}.rpic{height:136px}
 .cat{border-radius:20px;box-shadow:var(--shadow);border:0}
 .cat[aria-pressed="true"]{box-shadow:0 0 0 2px var(--green),var(--shadow);background:var(--green-soft)}
+
+/* ===== v33 · exactamente el boceto ===== */
+.view-head{background:none;box-shadow:none;border-radius:0;padding:0;min-height:0;overflow:visible}
+.view-head::after{display:none}
+.view-head h2{font-size:32px!important;max-width:none;color:var(--ink)}
+.view-head p{max-width:none}
+.mhero{position:relative;margin:-22px -16px 0;padding:30px 20px 0;min-height:372px;overflow:visible;
+  background:radial-gradient(90% 70% at 78% 62%,#FFFDF8 0%,#EEDFBE 55%,#DFCB9E 100%);border-radius:0 0 30px 30px}
+.mhero::before{content:"";position:absolute;inset:0;border-radius:inherit;background:repeating-linear-gradient(100deg,rgba(120,90,40,.05) 0 2px,transparent 2px 9px)}
+.mhero>*{position:relative}
+.mhero h2{font-family:var(--f-display);font-weight:700!important;font-size:42px;line-height:1;margin:0;color:var(--ink);max-width:7ch;letter-spacing:-.02em}
+.mhero p{margin:10px 0 0;max-width:18ch;color:#4D5143;font-size:16px;line-height:1.35}
+.m-rama{position:absolute;right:-18px;top:-14px;width:150px;height:auto;pointer-events:none}
+.m-plato{position:absolute;right:-34px;top:120px;width:230px;height:230px;filter:drop-shadow(0 18px 16px rgba(80,55,20,.32));pointer-events:none}
+.m-plato svg,.m-plato img{width:230px;height:230px}
+.m-semana{position:absolute;left:18px;right:18px;bottom:-30px;display:flex;align-items:center;justify-content:space-between;background:var(--surface);border:0;border-radius:18px;padding:14px 18px;text-align:left;box-shadow:0 14px 26px -16px rgba(60,40,10,.5)}
+.m-semana small{display:block;color:var(--muted);font-size:13px}.m-semana b{font-family:var(--f-display);font-size:21px;font-weight:700}.m-semana i{font-style:normal;font-size:26px;color:var(--ink)}
+.atajos{margin-top:34px;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:var(--surface);border-radius:24px;padding:12px 6px;box-shadow:var(--shadow)}
+.atajo{border:0;background:none;display:grid;justify-items:center;gap:6px;font-size:11.5px;font-weight:600;line-height:1.15;text-align:center;color:var(--ink);padding:2px}
+.atajo-ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:#F3E9D2;color:var(--green)}
+.atajo.on .atajo-ic{background:var(--green-soft);box-shadow:0 0 0 2px #CBD9B4}
+.sec-ttl{font-family:var(--f-display);font-weight:700!important;font-size:24px;margin:6px 0 -6px;color:var(--ink)}
+.rdest{display:grid;grid-template-columns:84px 1fr auto;gap:14px;align-items:center;width:100%;border:0;background:var(--surface);border-radius:22px;padding:10px 16px 10px 10px;box-shadow:var(--shadow);text-align:left}
+.rdest-pic{width:84px;height:84px;border-radius:16px;background:radial-gradient(100% 100% at 50% 40%,#FFFDF8,#EADBB8);display:grid;place-items:center;overflow:hidden}
+.rdest-pic svg,.rdest-pic img{width:74px;height:74px}
+.rdest-txt b{font-family:var(--f-display);font-size:19px;display:block;line-height:1.15}
+.rdest-txt small{display:block;margin-top:6px;color:var(--muted);font-size:13px}
+.rdest i{font-style:normal;font-size:26px}
+section[data-view="menu"]{gap:18px}
+/* Lista */
+.sec-head{background:#F3E7C3;color:var(--ink);border-radius:16px;margin:10px 10px 2px;padding:12px 14px;font-family:var(--f-display);font-weight:700;font-size:18px}
+.sec-head .num{color:var(--ink);font-family:var(--f-body);font-size:15px}
+.item{padding:13px 16px}
+.prod{width:28px;height:28px;border-radius:8px;border:2px solid #C3C9B3;background:#fff;font-size:0}
+.prod .tick{position:static;inset:auto;background:none;color:#fff;font-size:17px;border-radius:6px}
+.item.done .prod{background:var(--green);border-color:var(--green)}
+.item .qtybig{color:var(--ink);font-weight:600}
+.total-bar{position:sticky;bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:4;background:var(--green);border-radius:20px;padding:16px 20px;box-shadow:0 16px 28px -14px rgba(15,50,30,.7)}
+.total-bar span{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:16px}
+/* Presupuesto */
+.p-top{display:flex;align-items:center;gap:14px;background:#F3E7C3;border-radius:22px;padding:14px 16px}
+.p-coin{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--oro);color:var(--ink)}
+.p-top small,.p-gasto small{display:block;color:var(--muted);font-size:13px}
+.p-top b{font-family:var(--f-display);font-size:30px;font-weight:700}
+.p-top>div{flex:1}
+.p-edit{border:1.5px solid #CDBF98;background:transparent;border-radius:99px;padding:8px 16px;font-weight:600}
+.p-gasto{display:grid;gap:10px}
+.p-big{font-family:var(--f-display);font-size:34px;font-weight:700;display:block}
+.p-quedan{font-family:var(--f-display);font-size:24px;font-weight:700;color:var(--green);display:block}.p-quedan.over{color:var(--bad)}
+.p-cat{display:flex;gap:12px;align-items:center;padding:9px 0}
+.p-cat-ic{width:40px;height:40px;border-radius:50%;background:#F3E7C3;display:grid;place-items:center;font-size:20px;flex:none}
+.p-cat .track{height:6px;border-radius:99px;background:var(--green-soft);margin-top:6px;overflow:hidden}.p-cat .track i{display:block;height:100%;background:var(--terracota);border-radius:99px}
+.p-cat small{color:var(--muted)}
+.p-consejo{display:flex;gap:14px;align-items:flex-start;background:#F6EACB;border-radius:22px;padding:16px 18px}
+.p-consejo p{margin:4px 0 0;color:#5B5F50;font-size:14px}.p-bulb{color:var(--oro);flex:none}
+.atajo-ic .ic{--is:24px}
 </style>
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-size:14px}[hidden]{display:none!important}img{max-width:100%}img.dish{display:block;object-fit:contain;-webkit-user-drag:none;user-select:none}</style>
 </head>
@@ -2381,7 +2437,7 @@ function render(){
 
 const aviso=`<p class="aviso">Precios orientativos de demostración. App independiente, sin relación con ningún supermercado.</p>`;
 
-const VERSION_APP='32 · 1 dic';  // súbela en cada cambio: sirve para saber qué versión tiene cada móvil
+const VERSION_APP='33 · 1 dic';  // súbela en cada cambio: sirve para saber qué versión tiene cada móvil
 const PRESU_MIN=20, PRESU_MAX=400;
 const FRECUENCIAS=[[7,'Toda la semana','De lunes a domingo'],[4,'4 días','Desde hoy'],[3,'3 días','Desde hoy'],[2,'2 días','Desde hoy']];
 function vHogar(){
@@ -2513,11 +2569,17 @@ function vMenu(){
   calcularCesta();
   const costeDia=MOMENTOS.reduce((s,m)=>s+(REC[d[m]]&&!REC[d[m]].aprov?costeRacion(REC[d[m]])*h.personas:0),0);
   return `<section data-view="menu">
-    <div class="hero"><svg class="rama" viewBox="0 0 160 130" aria-hidden="true"><path d="M150 6C118 22 84 54 52 118" fill="none" stroke="#6C8750" stroke-width="3" stroke-linecap="round"/>
-        <g fill="#6C8750"><ellipse cx="128" cy="26" rx="18" ry="7" transform="rotate(-38 128 26)"/><ellipse cx="104" cy="44" rx="18" ry="7" transform="rotate(-46 104 44)"/><ellipse cx="86" cy="66" rx="17" ry="6.5" transform="rotate(-56 86 66)"/><ellipse cx="70" cy="92" rx="16" ry="6" transform="rotate(-66 70 92)"/></g>
-        <g fill="#A8B77A"><ellipse cx="142" cy="44" rx="16" ry="6.5" transform="rotate(22 142 44)"/><ellipse cx="118" cy="64" rx="16" ry="6.5" transform="rotate(14 118 64)"/><ellipse cx="98" cy="88" rx="15" ry="6" transform="rotate(6 98 88)"/></g>
-        <g fill="#3F4B2C"><ellipse cx="131" cy="56" rx="6" ry="8"/><ellipse cx="112" cy="82" rx="5.5" ry="7.5"/></g></svg><h2>Menú semanal</h2><p>Recetas sencillas, equilibradas y ajustadas a tu presupuesto.</p>${(()=>{const dd=state.menu[Math.min(Math.max(diaSel,0),6)]||{};const id=[dd.comida,dd.cena].find(x=>REC[x]&&!REC[x].aprov);return id?`<span class="hero-plato">${dishSVG(id,true)}</span>`:'';})()}
-      <button class="hero-semana" data-tab="recetas"><span><small>Esta semana</small><b>${numPlatos()} platos distintos</b></span><i aria-hidden="true">›</i></button></div>
+    <div class="mhero">
+      <svg class="m-rama" viewBox="0 0 160 130" aria-hidden="true"><path d="M150 6C118 22 84 54 52 118" fill="none" stroke="#6C8750" stroke-width="3" stroke-linecap="round"/><g fill="#6C8750"><ellipse cx="128" cy="26" rx="18" ry="7" transform="rotate(-38 128 26)"/><ellipse cx="104" cy="44" rx="18" ry="7" transform="rotate(-46 104 44)"/><ellipse cx="86" cy="66" rx="17" ry="6.5" transform="rotate(-56 86 66)"/></g><g fill="#A8B77A"><ellipse cx="142" cy="44" rx="16" ry="6.5" transform="rotate(22 142 44)"/><ellipse cx="118" cy="64" rx="16" ry="6.5" transform="rotate(14 118 64)"/></g><g fill="#3F4B2C"><ellipse cx="131" cy="56" rx="6" ry="8"/></g></svg>
+      ${(()=>{const dd=state.menu[diaSel]||{};const id=[dd.comida,dd.cena].find(x=>REC[x]&&!REC[x].aprov);return id?`<span class="m-plato">${dishSVG(id,true)}</span>`:'';})()}
+      <h2>Menú semanal</h2><p>Recetas sencillas, equilibradas y ajustadas a tu presupuesto</p>
+      <button class="m-semana" data-tab="recetas"><span><small>Esta semana</small><b>${numPlatos()} platos distintos</b></span><i aria-hidden="true">›</i></button>
+    </div>
+    <div class="atajos" role="navigation" aria-label="Atajos">
+      ${[['menu','Menú semanal','menu',true],['lista','Lista de la compra','lista',false],['presupuesto','Presupuesto','euro',false],['recetas','Recetas','recetas',false]].map(([t,n,ico,on])=>`<button class="atajo${on?' on':''}" data-tab="${t}"><span class="atajo-ic">${ic(ico,22)}</span><span>${n}</span></button>`).join('')}
+    </div>
+    ${(()=>{const dd=state.menu[diaSel]||{};const m=['comida','cena'].find(x=>REC[dd[x]]&&!REC[dd[x]].aprov);const r=m&&REC[dd[m]];return r?`<h3 class="sec-ttl">Receta destacada</h3><button class="rdest" data-act="abrir" data-d="${diaSel}" data-m="${m}"><span class="rdest-pic">${dishSVG(r.id)}</span><span class="rdest-txt"><b>${esc(r.nombre)}</b><small>${ic('reloj',14)} ${r.min} min · ${ic('personas',14)} ${h.personas} raciones</small></span><i aria-hidden="true">›</i></button>`:'';})()}
+    <h3 class="sec-ttl">Tu semana</h3>
     ${avisoAyuda()}
     ${state.instalarVisto?'':tarjetaInstalar(true)}
     ${cadaDias()<7?`<div class="card compra-act">${icon('carro',22)}<span class="grow"><b>Compra de ${cadaDias()} días: ${textoCompra()}</b></span></div>`:''}
@@ -2548,7 +2610,7 @@ function vLista(c){
   const pct=comprar.length?Math.round(marcados/comprar.length*100):0;
   const grupos=SECCIONES.map(s=>[s,comprar.filter(l=>l.p.seccion===s).sort((a,b)=>a.p.nombre.localeCompare(b.p.nombre))]).filter(([,ls])=>ls.length);
   const sup=!!state.modoSuper;
-  const segLista=`<div class="seg" role="group" aria-label="Vista de la lista"><button data-act="msuper" data-v="0" aria-pressed="${!sup}">${ic('lista',16)}Lista completa</button><button data-act="msuper" data-v="1" aria-pressed="${sup}">${ic('carro',16)}Modo súper</button></div>`;
+  const segLista=`<div class="seg" role="group" aria-label="Vista de la lista"><button data-act="msuper" data-v="0" aria-pressed="${!sup}">${ic('lista',16)}Por categorías</button><button data-act="msuper" data-v="1" aria-pressed="${sup}">${ic('carro',16)}Modo súper</button></div>`;
   if(sup) return vSuper(c,comprar,marcados,pct,grupos,segLista);
   return `<section data-view="lista">
     ${segLista}
@@ -2556,7 +2618,6 @@ function vLista(c){
     <button class="aviso-desp" data-tab="despensa"><span class="ae">${icon('hogar',22)}</span><span><b>Antes de comprar, revisa tu DESPENSA</b><small>Marca lo que ya tienes en casa y no lo compras dos veces.</small></span><span class="ir">›</span></button>
     <button class="gasto-link" data-tab="presupuesto"><span>${ic('euro',18)}<b>Tu gasto</b> ${eur(c.total)} de ${eur(state.hogar.presupuesto)}</span><span class="muted">Ver detalle ›</span></button>
     <div class="acciones"><button class="accion" data-act="extras"><span class="ae">🥜</span><span><b>Añade tus aperitivos y meriendas</b><small>${nExtras()?nExtras()+' añadidas · y otras cosas':'Y otras cosas: fruta, café, limpieza…'}</small></span></button></div>
-    ${formOpinion()}
     <div class="card progress">
       <div class="row between"><b>${marcados===comprar.length&&comprar.length?'¡Compra completa!':`${marcados} de ${comprar.length} en el carro`}</b><span class="num muted">${pct}%</span></div>
       <div class="gauge"><i style="width:${pct}%"></i></div>
@@ -2573,8 +2634,9 @@ function vLista(c){
         <div class="price num">${eur(l.coste)}<small>${precioUnit(l.p)}</small></div>
       </label>`).join('')}</div>`).join('')}
     ${cubiertos.length?`<details class="covered card"><summary>Ya lo tienes en casa (${cubiertos.length})</summary><ul>${cubiertos.map(l=>`<li>${emo(l.pid)} ${esc(l.p.nombre)}</li>`).join('')}</ul></details>`:''}
-    <div class="total-bar"><span>Total estimado<br><span class="small">${comprar.reduce((a,l)=>a+l.envases,0)} productos</span></span><strong class="num">${eur(c.total)}</strong></div>
+    <div class="total-bar"><span>${ic('ok',18)} ${marcados} de ${comprar.length} productos</span><strong class="num">${eur(c.total)}</strong></div>
     <button class="btn ghost block" data-act="semana">${cadaDias()===7?'Semana terminada: hacer menú nuevo':`Compra hecha: preparar la siguiente (${nombresDias(seguidosDesde((diasCompra().at(-1)+1)%7,cadaDias()))})`}</button>
+    ${formOpinion()}
     ${aviso}
   </section>`;
 }
@@ -2622,15 +2684,14 @@ function vPresupuesto(c){
   const sug=sugerencias().slice(0,5), prem=mejoras().slice(0,4);
   return `<section data-view="presupuesto">
     <button class="volver" data-tab="lista">‹ Volver a la compra</button>
-    <div class="view-head"><h2>Tu gasto</h2></div>
+    <div class="p-top"><span class="p-coin">${ic('euro',26)}</span><div><small>Tu presupuesto</small><b class="num">${eur(L)}</b></div><button class="p-edit" data-tab="hogar">Editar</button></div>
+    <div class="p-gasto card"><div class="row between"><div><small>Gasto actual</small><b class="num p-big">${eur(c.total)}</b></div><div style="text-align:right"><small>${over?'Te pasas':'Quedan'}</small><b class="num p-quedan${over?' over':''}">${eur(Math.abs(L-c.total))}</b></div></div>
+      <div class="gauge ${over?'over':''}"><i style="width:${pct}%"></i></div><small class="muted">${Math.round(c.total/L*100)} % del presupuesto</small></div>
+    <div class="card p-cats"><h3 class="sec-ttl" style="margin:0 0 6px">Gasto por categoría</h3>
+      ${porSeccion.map(([sc,v])=>`<div class="p-cat"><span class="p-cat-ic">${SEC_EMO[sc]||'🛒'}</span><div class="grow"><div class="row between"><b>${sc}</b><span class="num"><b>${eur(v)}</b> <small>${Math.round(v/c.total*100)} %</small></span></div><div class="track"><i style="width:${v/maxS*100}%"></i></div></div></div>`).join('')}</div>
+    <div class="p-consejo"><span class="p-bulb">${ic('idea',24)}</span><div><b>Consejo de la semana</b><p>Aprovecha los productos de temporada: más sabor y mejor precio.</p></div></div>
     ${tarjetaAhorro(c)}
     ${tarjetaMiAhorro()}
-    <div class="card" style="display:grid;gap:12px;text-align:center">
-            <div class="big num">${eur(c.total)}</div>
-      <span class="pill ${over?'bad':''}" style="justify-self:center">${over?'Te pasas '+eur(c.total-L):'Te sobran '+eur(L-c.total)} · límite ${eur(L)}${cadaDias()<7?' para '+cadaDias()+' días':''}</span>
-      <div class="gauge ${over?'over':''}"><i style="width:${pct}%"></i></div>
-      <div class="row between small num muted"><span>Por persona y día</span><span>${eur(c.total/h.personas/cadaDias())}</span></div>
-    </div>
     ${tarjetaAhorro(c,'gasto')}
     <div class="seg" role="group" aria-label="Tipo de cambios"><button data-act="pmodo" data-v="ahorro" aria-pressed="${presuModo==='ahorro'}">${ic('idea',16)}Ahorrar</button><button data-act="pmodo" data-v="premium" aria-pressed="${presuModo==='premium'}">${ic('estrella',16)}Capricho</button></div>
     ${presuModo==='ahorro'&&over&&sug.length?`<button class="btn block xl" data-act="ajustar">${ic('varita',20)}Ajustar a mi presupuesto</button>`:''}
@@ -2651,8 +2712,6 @@ function vPresupuesto(c){
         <button class="btn sm gold" data-act="aplicar" data-d="${s.dia}" data-m="${s.momento}" data-v="${s.a}">${s.delta>0?'Darme el capricho · +'+eur(s.delta):'Capricho y ahorras '+eur(-s.delta)}</button></div>`;}).join('')}</div>`
       :`<p class="small muted" style="margin:0">Ya tienes todos los platos especiales en tu menú.</p>`}
     </div>`:''}
-    <div class="card" style="display:grid;gap:10px"><div class="label">¿En qué se va el dinero?</div>
-      <div class="bars">${porSeccion.map(([s,v])=>`<div class="bar-row"><span>${SEC_EMO[s]||''} ${s}</span><span class="track"><i style="width:${v/maxS*100}%"></i></span><span class="num">${eur(v)}</span></div>`).join('')}</div></div>
     <div class="card" style="display:grid;gap:8px"><div class="label">Los platos más caros</div>
       ${platos.slice(0,4).map(p=>`<button class="alt" data-act="abrir" data-d="${p.dia}" data-m="${p.m}"><span class="thumb">${dishSVG(p.r.id)}</span><span style="min-width:0"><b>${esc(p.r.nombre)}</b><br><span class="small muted">${DIAS[p.dia]} · ${p.m}</span></span><span class="num">${eur(p.coste)}</span></button>`).join('')}
     </div>
