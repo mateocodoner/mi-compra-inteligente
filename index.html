@@ -630,6 +630,18 @@ nav.bottom button[aria-current="page"] svg{background:var(--green-soft);color:va
 .ob-go{background:var(--ink)}
 .ob-go:hover{background:#000}
 @media (max-width:360px){.ob-presu output{font-size:58px}.ob-presu-fila{grid-template-columns:96px 1fr}}
+
+/* Fotos reales de platos */
+img.dish.foto{object-fit:cover;border-radius:50%}
+.bigpic,.rpic,.thumb,.thumb.xl{overflow:hidden}
+.thumb.xl{position:relative}
+.bigpic img.dish.foto,.rpic img.dish.foto,.thumb.xl img.dish.foto{position:absolute;inset:0;width:100%;height:100%;border-radius:0}
+.bigpic .badge,.rpic .badge{z-index:1}
+.thumb img.dish.foto,.wkpic img.dish.foto{width:100%;height:100%;border-radius:inherit}
+.ob-platos img{border-radius:50%;object-fit:cover}
+.ob-foto-img img.foto{width:100%;height:100%;max-height:none;object-fit:cover;filter:none}
+.ob-foto[aria-pressed="true"] .ob-foto-img img.foto{transform:scale(1.05)}
+.creditos-link{display:block;text-align:center;font-size:12px;color:var(--muted)}
 </style>
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-size:14px}[hidden]{display:none!important}img{max-width:100%}img.dish{display:block;object-fit:contain;-webkit-user-drag:none;user-select:none}</style>
 </head>
@@ -2096,9 +2108,11 @@ const DEFS_PLATOS=`<svg width="0" height="0" style="position:absolute" aria-hidd
 const RADIO_COMIDA={paella:37,bowl:35,crema:35,pisto:35,salad:35,rice:28,pasta:27,balls:28,tortilla:29.5,sausage:26,bigpizza:31};
 // Imagen de cada plato (ilustraciones en platos/*.webp). Si una imagen no carga, se pinta el dibujo sencillo.
 function idImagen(id){ if(id==='aprovechar') return (DISH.aprovechar&&DISH.aprovechar.k==='tortilla')?'aprovechar-tortilla':'aprovechar-salteado'; return id; }
+// Platos con foto real (Wikimedia Commons, créditos en creditos.html); el resto son ilustraciones
+const FOTOS=new Set(["albondigas", "alitas-horno", "aprovechar-tortilla", "arroz-caldoso", "arroz-cubana", "arroz-pollo", "bacalao-tomate", "carbonara", "crema-calabacin", "crema-calabaza", "crema-champi", "crema-puerros", "crema-zanahoria", "ensalada-atun", "espaguetis-ajo", "fajitas", "fideua", "hamburguesas", "huevos-rotos", "lasana", "lasana-verduras", "mini-pizzas", "paella-marisco", "paella-pollo", "pasta-pesto", "patatas-riojana", "pisto", "pizza-casera", "pollo-agridulce", "pollo-ajillo", "pollo-horno-verduras", "pollo-limon", "pollo-mostaza", "quesadillas", "risotto", "sopa-ajo", "sopa-cocido", "sopa-fideos", "sopa-pescado", "sopa-verduras", "tortilla-patata", "tostas-aguacate"]);
 function dishSVG(id,rico=false){
   if(!REC[id]&&id!=='aprovechar') return svgPlato(id,rico);
-  return `<img class="dish" src="platos/${idImagen(id)}.webp" alt="${esc(REC[id]?.nombre||'Plato')}" loading="lazy" decoding="async" data-id="${id}" data-rico="${rico?1:0}">`;
+  return `<img class="dish${FOTOS.has(idImagen(id))?' foto':''}" src="platos/${idImagen(id)}.webp" alt="${esc(REC[id]?.nombre||'Plato')}" loading="lazy" decoding="async" data-id="${id}" data-rico="${rico?1:0}">`;
 }
 document.addEventListener('error',e=>{ const t=e.target; if(t&&t.classList&&t.classList.contains('dish')) t.outerHTML=svgPlato(t.dataset.id,t.dataset.rico==='1'); },true);
 function svgPlato(id,rico=false){
@@ -2239,7 +2253,7 @@ function render(){
 
 const aviso=`<p class="aviso">Precios orientativos de demostración. App independiente, sin relación con ningún supermercado.</p>`;
 
-const VERSION_APP='24 · 1 dic';  // súbela en cada cambio: sirve para saber qué versión tiene cada móvil
+const VERSION_APP='25 · 1 dic';  // súbela en cada cambio: sirve para saber qué versión tiene cada móvil
 const PRESU_MIN=20, PRESU_MAX=400;
 const FRECUENCIAS=[[7,'Toda la semana','De lunes a domingo'],[4,'4 días','Desde hoy'],[3,'3 días','Desde hoy'],[2,'2 días','Desde hoy']];
 function vHogar(){
@@ -2291,7 +2305,7 @@ function vHogar(){
     ${formOpinion()}
     <div class="row" style="gap:8px"><button class="btn ghost grow" data-act="decero">Empezar de cero</button><button class="btn ghost grow" data-act="reset">Ver el ejemplo</button></div>
     ${aviso}
-    <p class="version">Versión ${VERSION_APP}</p>
+    <p class="version">Versión ${VERSION_APP}</p><a class="creditos-link" href="creditos.html">Créditos de las fotos</a>
   </section>`;
 }
 
@@ -2755,7 +2769,7 @@ const PREF_FOTO=Object.assign({},PREF_IMG,{rapido:'tortilla-francesa-jamon'});
 const COC_TXT={fuegos:'Sartén y cazuela',horno:'Asados y gratinados',freidora:'Crujiente, sin aceite',micro:'Calentar y al vapor',olla:'Guisos en la mitad de tiempo',robot:'Cremas, masas y salsas'};
 const TINTES=['#E4EDDC','#F3E6CC','#F6DDD2','#F7E8BE','#DDE6E8','#EDE3F0','#E8EEDC'];
 const fotoCard=(act,k,titulo,sub,img,on,i)=>`<button class="ob-foto" data-act="${act}" data-v="${k}" aria-pressed="${on}" style="--t:${TINTES[i%TINTES.length]}">
-  <span class="ob-foto-img"><img src="${img}" alt="" loading="lazy"></span>
+  <span class="ob-foto-img"><img src="${img}" alt="" loading="lazy" class="${FOTOS.has((img.match(/platos\/(.+)\.webp/)||[])[1])?'foto':''}"></span>
   <span class="ob-foto-txt"><b>${titulo}</b><small>${sub}</small></span>
   <i aria-hidden="true">${icon(on?'ok':'mas',16)}</i></button>`;
 function pintarBienvenida(){
@@ -2805,7 +2819,7 @@ function pintarBienvenida(){
   obPersAntes=h.personas;
 }
 function pintarPreparando(){
-  const platos=['paella-mixta','lentejas','salmon-plancha','pasta-gambas'];
+  const platos=['paella-marisco','albondigas','carbonara','huevos-rotos'];
   document.getElementById('layer').innerHTML=`<div class="welcome-back"><div class="sheet welcome ob ob-prep" role="status" aria-live="polite">
     <div class="ob-head" style="text-align:center"><h2>Preparando <em>tu semana</em></h2><p>Un momento, nos encargamos.</p></div>
     <div class="ob-platos">${platos.map((p,i)=>`<img src="platos/${p}.webp" alt="" style="animation-delay:${i*0.55}s">`).join('')}</div>
