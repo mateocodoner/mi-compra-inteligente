@@ -6,7 +6,7 @@
    - Actualizaciones: al publicar un cambio, sube VERSION (y VERSION_APP en index.html). Los móviles
      instalados la detectan solos, se activa al momento (skipWaiting + clients.claim), se borra la
      copia antigua y la app enseña «Hay una versión nueva, toca para actualizar». */
-const VERSION = 'mci-v24-2026-12-01';
+const VERSION = 'mci-v28-2026-12-01';
 const CORE = [
   './',
   './index.html',
