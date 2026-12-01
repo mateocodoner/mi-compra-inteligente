@@ -1,0 +1,905 @@
+[
+{
+"slug": "tom-yum-goong",
+"nombre": "Tom yum goong",
+"nativo": "ต้มยำกุ้ง",
+"pais": "TH",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "moussaka",
+"nombre": "Moussaka",
+"nativo": "Μουσακάς",
+"pais": "GR",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "gong-bao-chicken",
+"nombre": "Gong bao chicken",
+"nativo": "宫保鸡丁",
+"pais": "CN",
+"tenia_foto_dudosa": true
+},
+{
+"slug": "rinderrouladen",
+"nombre": "Rinderrouladen",
+"nativo": "Rinderrouladen",
+"pais": "DE",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "schwaebischer-kartoffelsalat",
+"nombre": "Swabian potato salad",
+"nativo": "Schwäbischer Kartoffelsalat",
+"pais": "DE",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "feijoada",
+"nombre": "Feijoada",
+"nativo": "Feijoada",
+"pais": "BR",
+"tenia_foto_dudosa": true
+},
+{
+"slug": "harira",
+"nombre": "Harira",
+"nativo": "حريرة",
+"pais": "MA",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "kanelbullar",
+"nombre": "Kanelbullar",
+"nativo": "Kanelbullar",
+"pais": "SE",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "kibbeh-nayyeh",
+"nombre": "Kibbeh nayyeh",
+"nativo": "كبة نية",
+"pais": "LB",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "lasagne-alla-bolognese",
+"nombre": "Lasagne alla bolognese",
+"nativo": "Lasagne alla bolognese",
+"pais": "IT",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "roti-canai",
+"nombre": "Roti canai",
+"nativo": "Roti canai",
+"pais": "MY",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "misir-wat",
+"nombre": "Misir wat",
+"nativo": "ምስር ወጥ",
+"pais": "ET",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "arepas",
+"nombre": "Arepas",
+"nativo": "Arepas",
+"pais": "CO",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "croissant",
+"nombre": "Croissant",
+"nativo": "Croissant",
+"pais": "FR",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "karjalanpiirakka",
+"nombre": "Karelian pies",
+"nativo": "Karjalanpiirakka",
+"pais": "FI",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "gravlaks",
+"nombre": "Gravlaks",
+"nativo": "Gravlaks",
+"pais": "NO",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "saltenas",
+"nombre": "Salteñas",
+"nativo": "Salteñas",
+"pais": "BO",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "pelekie-zirni-ar-speki",
+"nombre": "Grey peas with speck",
+"nativo": "Pelēkie zirņi ar speķi",
+"pais": "LV",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "rupjmaizes-kartojums",
+"nombre": "Rye bread layer dessert",
+"nativo": "Rupjmaizes kārtojums",
+"pais": "LV",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "machanka",
+"nombre": "Machanka",
+"nativo": "Мачанка",
+"pais": "BY",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "sukuma-wiki",
+"nombre": "Sukuma wiki",
+"nativo": "Sukuma wiki",
+"pais": "KE",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "yassa-poulet",
+"nombre": "Chicken yassa",
+"nativo": "Yassa ginaar",
+"pais": "SN",
+"tenia_foto_dudosa": true
+},
+{
+"slug": "plokkfiskur",
+"nombre": "Plokkfiskur",
+"nativo": "Plokkfiskur",
+"pais": "IS",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "meat-pie-australian",
+"nombre": "Australian meat pie",
+"nativo": "Meat pie",
+"pais": "AU",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "tourtiere",
+"nombre": "Tourtière",
+"nativo": "Tourtière",
+"pais": "CA",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "kibbeh-bil-sanieh",
+"nombre": "Kibbeh bil sanieh",
+"nativo": "كبة بالصينية",
+"pais": "SY",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "shuwa",
+"nombre": "Shuwa",
+"nativo": "شواء",
+"pais": "OM",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "omani-mishkak",
+"nombre": "Mishkak",
+"nativo": "مشكاك",
+"pais": "OM",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "ful-sudani",
+"nombre": "Sudanese ful",
+"nativo": "فول سوداني",
+"pais": "SD",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "asida-sudanese",
+"nombre": "Asida with mulah",
+"nativo": "عصيدة",
+"pais": "SD",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "ndizi-nyama",
+"nombre": "Ndizi na nyama",
+"nativo": "Ndizi na nyama",
+"pais": "TZ",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "halloumi-grilled",
+"nombre": "Grilled halloumi with watermelon",
+"nativo": "Χαλλούμι",
+"pais": "CY",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "milanesa-a-la-napolitana",
+"nombre": "Milanesa a la napolitana",
+"nativo": "Milanesa a la napolitana",
+"pais": "UY",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "mangu",
+"nombre": "Mangú",
+"nativo": "Mangú",
+"pais": "DO",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "doubles",
+"nombre": "Doubles",
+"nativo": "Doubles",
+"pais": "TT",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "zeama",
+"nombre": "Zeamă",
+"nativo": "Zeamă",
+"pais": "MD",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "judd-mat-gaardebounen",
+"nombre": "Judd mat Gaardebounen",
+"nativo": "Judd mat Gaardebounen",
+"pais": "LU",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "gromperekichelcher",
+"nombre": "Gromperekichelcher",
+"nativo": "Gromperekichelcher",
+"pais": "LU",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "dograma",
+"nombre": "Dograma",
+"nativo": "Dogroma",
+"pais": "TM",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "ichlekli",
+"nombre": "Ichlekli",
+"nativo": "Içlekli",
+"pais": "TM",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "jareesh",
+"nombre": "Jareesh",
+"nativo": "جريش",
+"pais": "SA",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "machboos",
+"nombre": "Machboos",
+"nativo": "مجبوس",
+"pais": "AE",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "luqaimat",
+"nombre": "Luqaimat",
+"nativo": "لقيمات",
+"pais": "AE",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "murabyan",
+"nombre": "Murabyan",
+"nativo": "مربيان",
+"pais": "KW",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "harees",
+"nombre": "Harees",
+"nativo": "هريس",
+"pais": "KW",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "matapa",
+"nombre": "Matapa",
+"nativo": "Matapa",
+"pais": "MZ",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "sancocho-panameno",
+"nombre": "Panamanian sancocho",
+"nativo": "Sancocho de gallina",
+"pais": "PA",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "njeguski-steak",
+"nombre": "Njeguški steak",
+"nativo": "Njeguški stek",
+"pais": "ME",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "ema-datshi",
+"nombre": "Ema datshi",
+"nativo": "ཨེ་མ་དར་ཚིལ།",
+"pais": "BT",
+"tenia_foto_dudosa": true
+},
+{
+"slug": "jasha-maroo",
+"nombre": "Jasha maroo",
+"nativo": "ཇ་ཤ་མ་རུ།",
+"pais": "BT",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "garudhiya",
+"nombre": "Garudhiya",
+"nativo": "ގަރުދިޔަ",
+"pais": "MV",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "matoke",
+"nombre": "Matoke",
+"nativo": "Matoke",
+"pais": "UG",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "rolex-uganda",
+"nombre": "Rolex",
+"nativo": "Rolex",
+"pais": "UG",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "sadza-ne-nyama",
+"nombre": "Sadza ne nyama",
+"nativo": "Sadza ne nyama",
+"pais": "ZW",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "muriwo-unedovi",
+"nombre": "Muriwo unedovi",
+"nativo": "Muriwo unedovi",
+"pais": "ZW",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "liboke-de-poisson",
+"nombre": "Liboke de poisson",
+"nativo": "Liboke",
+"pais": "CD",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "capitaine-braise",
+"nombre": "Grilled capitaine",
+"nativo": "Capitaine braisé",
+"pais": "ML",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "melanzane-alla-parmigiana",
+"nombre": "Melanzane alla parmigiana",
+"nativo": "Melanzane alla parmigiana",
+"pais": "IT",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "hong-shao-rou",
+"nombre": "Hong shao rou",
+"nativo": "红烧肉",
+"pais": "CN",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "qingzheng-yu",
+"nombre": "Cantonese steamed fish",
+"nativo": "清蒸鱼",
+"pais": "CN",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "tarte-tatin",
+"nombre": "Tarte Tatin",
+"nativo": "Tarte Tatin",
+"pais": "FR",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "chawanmushi",
+"nombre": "Chawanmushi",
+"nativo": "茶碗蒸し",
+"pais": "JP",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "cochinita-pibil",
+"nombre": "Cochinita pibil",
+"nativo": "Cochinita pibil",
+"pais": "MX",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "joojeh-kabab",
+"nombre": "Joojeh kabab",
+"nativo": "جوجه کباب",
+"pais": "IR",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "soto-ayam",
+"nombre": "Soto ayam",
+"nativo": "Soto ayam",
+"pais": "ID",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "salo-po-ukrainski",
+"nombre": "Home-cured salo",
+"nativo": "Сало",
+"pais": "UA",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "kyivskyi-tort",
+"nombre": "Kyiv cake",
+"nativo": "Київський торт",
+"pais": "UA",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "satsivi",
+"nombre": "Satsivi",
+"nativo": "საცივი",
+"pais": "GE",
+"tenia_foto_dudosa": true
+},
+{
+"slug": "sabich",
+"nombre": "Sabich",
+"nativo": "סביח",
+"pais": "IL",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "malabi",
+"nombre": "Malabi",
+"nativo": "מלבי",
+"pais": "IL",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "kunafa",
+"nombre": "Kunafa",
+"nativo": "كنافة",
+"pais": "EG",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "asado-argentino",
+"nombre": "Asado",
+"nativo": "Asado",
+"pais": "AR",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "sachertorte",
+"nombre": "Sachertorte",
+"nativo": "Sachertorte",
+"pais": "AT",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "toast-skagen",
+"nombre": "Toast Skagen",
+"nativo": "Toast Skagen",
+"pais": "SE",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "guinness-beef-stew",
+"nombre": "Beef and stout stew",
+"nativo": "Beef and Guinness stew",
+"pais": "IE",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "shurpa",
+"nombre": "Shurpa",
+"nativo": "Shorva",
+"pais": "UZ",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "chuchvara",
+"nombre": "Chuchvara",
+"nativo": "Chuchvara",
+"pais": "UZ",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "armenian-tolma",
+"nombre": "Pasuts tolma",
+"nativo": "Պասուց տոլմա",
+"pais": "AM",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "egusi-soup",
+"nombre": "Egusi soup",
+"nativo": "Egusi soup",
+"pais": "NG",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "jamaican-patty",
+"nombre": "Jamaican patties",
+"nativo": "Jamaican beef patty",
+"pais": "JM",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "ruisleipa",
+"nombre": "Ruisleipä",
+"nativo": "Ruisleipä",
+"pais": "FI",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "zuercher-geschnetzeltes",
+"nombre": "Zürcher Geschnetzeltes",
+"nativo": "Zürcher Geschnetzeltes",
+"pais": "CH",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "birchermuesli",
+"nombre": "Bircher muesli",
+"nativo": "Birchermüesli",
+"pais": "CH",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "peka",
+"nombre": "Peka",
+"nativo": "Ispod peke",
+"pais": "HR",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "gibanica",
+"nombre": "Gibanica",
+"nativo": "Gibanica",
+"pais": "RS",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "papanasi",
+"nombre": "Papanași",
+"nativo": "Papanași",
+"pais": "RO",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "kavarma",
+"nombre": "Kavarma",
+"nativo": "Каварма",
+"pais": "BG",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "sri-lankan-fish-curry",
+"nombre": "Sri Lankan fish curry",
+"nativo": "Malu kariya",
+"pais": "LK",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "gundruk-soup",
+"nombre": "Gundruk soup",
+"nativo": "Gundruk ko jhol",
+"pais": "NP",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "sancocho-colombiano",
+"nombre": "Colombian sancocho",
+"nativo": "Sancocho de gallina",
+"pais": "CO",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "kuyrdak",
+"nombre": "Kuyrdak",
+"nativo": "Қуырдақ",
+"pais": "KZ",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "shelpek",
+"nombre": "Shelpek",
+"nativo": "Шелпек",
+"pais": "KZ",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "dolma-azerbaijani",
+"nombre": "Azerbaijani dolma",
+"nativo": "Yarpaq dolması",
+"pais": "AZ",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "kleicha",
+"nombre": "Kleicha",
+"nativo": "كليجة",
+"pais": "IQ",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "shakshuka-tunisian",
+"nombre": "Tunisian chakchouka",
+"nativo": "Chakchouka",
+"pais": "TN",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "ojja-merguez",
+"nombre": "Ojja with merguez",
+"nativo": "Ojja bel merguez",
+"pais": "TN",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "barramundi-on-the-barbie",
+"nombre": "Grilled barramundi",
+"nativo": "Barramundi on the barbie",
+"pais": "AU",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "afghan-biscuits",
+"nombre": "Afghan biscuits",
+"nativo": "Afghan biscuits",
+"pais": "NZ",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "whitebait-fritters",
+"nombre": "Whitebait fritters",
+"nativo": "Whitebait fritters",
+"pais": "NZ",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "montreal-bagels",
+"nombre": "Montreal bagels",
+"nativo": "Montreal bagels",
+"pais": "CA",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "pollo-guisado-dominicano",
+"nombre": "Pollo guisado",
+"nativo": "Pollo guisado dominicano",
+"pais": "DO",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "pelau",
+"nombre": "Pelau",
+"nativo": "Pelau",
+"pais": "TT",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "api-morado",
+"nombre": "Api morado",
+"nativo": "Api morado",
+"pais": "BO",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "fanesca",
+"nombre": "Fanesca",
+"nativo": "Fanesca",
+"pais": "EC",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "skabu-putra",
+"nombre": "Skābputra",
+"nativo": "Skābputra",
+"pais": "LV",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "kolduny",
+"nombre": "Kalduny",
+"nativo": "Калдуны",
+"pais": "BY",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "kholodnik",
+"nombre": "Kholodnik",
+"nativo": "Халаднік",
+"pais": "BY",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "zemiakove-placky",
+"nombre": "Zemiakové placky",
+"nativo": "Zemiakové placky",
+"pais": "SK",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "tufahije",
+"nombre": "Tufahije",
+"nativo": "Tufahije",
+"pais": "BA",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "montucas",
+"nombre": "Montucas",
+"nativo": "Montucas",
+"pais": "HN",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "pastelitos-hondurenos",
+"nombre": "Pastelitos",
+"nativo": "Pastelitos de perro",
+"pais": "HN",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "galayet-bandora",
+"nombre": "Galayet bandora",
+"nativo": "قلاية بندورة",
+"pais": "JO",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "maqdeed",
+"nombre": "Maqdeed",
+"nativo": "مقديد",
+"pais": "OM",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "fahsa",
+"nombre": "Fahsa",
+"nativo": "فحسة",
+"pais": "YE",
+"tenia_foto_dudosa": true
+},
+{
+"slug": "kuwaiti-jireesh",
+"nombre": "Kuwaiti gereesh",
+"nativo": "قريش",
+"pais": "KW",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "kuwaiti-darabeel",
+"nombre": "Darabeel",
+"nativo": "درابيل",
+"pais": "KW",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "makroud",
+"nombre": "Makroud",
+"nativo": "مقروض",
+"pais": "DZ",
+"tenia_foto_dudosa": true
+},
+{
+"slug": "gurasa",
+"nombre": "Gurasa",
+"nativo": "قراصة",
+"pais": "SD",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "salata-aswad",
+"nombre": "Salata aswad",
+"nativo": "سلطة أسود",
+"pais": "SD",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "mchuzi-wa-samaki",
+"nombre": "Mchuzi wa samaki",
+"nativo": "Mchuzi wa samaki",
+"pais": "TZ",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "koki-corn",
+"nombre": "Koki",
+"nativo": "Koki",
+"pais": "CM",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "koupepia",
+"nombre": "Koupepia",
+"nativo": "Κουπέπια",
+"pais": "CY",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "lampuki-pie",
+"nombre": "Lampuki pie",
+"nativo": "Torta tal-lampuki",
+"pais": "MT",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "imqaret",
+"nombre": "Imqaret",
+"nativo": "Imqaret",
+"pais": "MT",
+"tenia_foto_dudosa": true
+},
+{
+"slug": "sarmale-moldovenesti",
+"nombre": "Moldovan sarmale",
+"nativo": "Sarmale",
+"pais": "MD",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "mucenici",
+"nombre": "Mucenici",
+"nativo": "Mucenici",
+"pais": "MD",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "boorsok",
+"nombre": "Boorsok",
+"nativo": "Боорсок",
+"pais": "KG",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "tushbera",
+"nombre": "Tushbera",
+"nativo": "Тушбера",
+"pais": "TJ",
+"tenia_foto_dudosa": false
+},
+{
+"slug": "ashak",
+"nombre": "Ashak",
+"nativo": "آشک",
+"pais": "AF",
+"tenia_foto_dudosa": false
+}
+]

@@ -1,0 +1,31 @@
+{
+ "rechazadas": {
+  "moussaka": "no es moussaka: parece tortilla/gratinado de patata",
+  "schwaebischer-kartoffelsalat": "muestra puré con maultaschen, no ensalada de patata",
+  "harira": "muestra espaguetis con tomate, no harira (sopa)",
+  "kanelbullar": "muestra un croissant/cruffin, no un bollo de canela",
+  "kibbeh-nayyeh": "muestra kibbeh frito; el kibbeh nayyeh es crudo",
+  "arepas": "solo masa cruda sobre una plancha, no se ve la arepa",
+  "croissant": "sobre todo patatas; el croissant apenas se ve",
+  "saltenas": "muestra empanadas colombianas amarillas, no salteñas",
+  "sukuma-wiki": "solo verdura cruda en un cuenco; no es el plato terminado",
+  "tourtiere": "no se identifica una tourtière",
+  "judd-mat-gaardebounen": "solo cervezas sobre una mesa; no hay plato",
+  "rolex-uganda": "imagen borrosa y poco clara; no se reconoce el rolex",
+  "liboke-de-poisson": "solo un manojo de hojas; no es el plato terminado",
+  "pelau": "muestra carne glaseada, no pelau (arroz)",
+  "gurasa": "no es el pan gurasa: parece una ensalada",
+  "mucenici": "muestra rebozados, no mucenici"
+ },
+ "dudosas": {
+  "gong-bao-chicken": "sin cacahuetes: no se reconoce como gong bao",
+  "feijoada": "imagen oscura y borrosa",
+  "yassa-poulet": "plato muy pequeño y lejano",
+  "ema-datshi": "primer plano borroso",
+  "satsivi": "podría ser hummus o baba ganoush",
+  "fahsa": "se ve el pan pero el guiso no está claro",
+  "makroud": "trozos fritos; no se reconoce el makroud",
+  "imqaret": "se ve el postre pero no el imqaret claramente"
+ },
+ "revisado": "2026-12-01 · revisión visual de las 396 fotos por Claude, comparando cada foto con su receta"
+}

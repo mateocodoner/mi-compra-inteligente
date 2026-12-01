@@ -7,7 +7,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "risotto-alla-milanese",
@@ -17,7 +18,8 @@
   "ancho": 900,
   "calidad": 68,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "ratatouille",
@@ -27,7 +29,8 @@
   "ancho": 900,
   "calidad": 75,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "french-onion-soup",
@@ -37,7 +40,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "borscht",
@@ -47,7 +51,8 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "khachapuri-imeruli",
@@ -57,7 +62,8 @@
   "ancho": 900,
   "calidad": 83,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "miso-soup",
@@ -67,7 +73,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "guacamole",
@@ -77,7 +84,8 @@
   "ancho": 900,
   "calidad": 80,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "tom-yum-goong",
@@ -92,7 +100,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "paella-valenciana",
@@ -102,7 +111,8 @@
   "ancho": 900,
   "calidad": 63,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "tortilla-espanola",
@@ -112,17 +122,19 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "moussaka",
   "nombre": "Moussaka",
-  "estado": "ok",
+  "estado": "rechazada_revision",
   "kb": 79.7,
   "ancho": 900,
   "calidad": 32,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "motivo": "no es moussaka: parece tortilla/gratinado de patata"
  },
  {
   "slug": "horiatiki-salata",
@@ -132,7 +144,8 @@
   "ancho": 900,
   "calidad": 81,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "pho-bo",
@@ -142,7 +155,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "banh-mi",
@@ -152,7 +166,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "pesto-alla-genovese",
@@ -162,7 +177,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "tacos-al-pastor",
@@ -172,7 +188,8 @@
   "ancho": 900,
   "calidad": 74,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "menemen",
@@ -182,7 +199,8 @@
   "ancho": 900,
   "calidad": 79,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "mercimek-corbasi",
@@ -192,7 +210,8 @@
   "ancho": 900,
   "calidad": 83,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "khinkali",
@@ -202,7 +221,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "murgh-makhani",
@@ -212,7 +232,8 @@
   "ancho": 900,
   "calidad": 85,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "katsudon",
@@ -222,7 +243,8 @@
   "ancho": 900,
   "calidad": 83,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "syrniki",
@@ -232,7 +254,8 @@
   "ancho": 900,
   "calidad": 84,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "pad-thai",
@@ -242,7 +265,8 @@
   "ancho": 900,
   "calidad": 71,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "tiramisu",
@@ -252,7 +276,8 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "gazpacho",
@@ -262,7 +287,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "croquetas-de-jamon",
@@ -272,7 +298,8 @@
   "ancho": 900,
   "calidad": 84,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "ceviche",
@@ -282,7 +309,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "lomo-saltado",
@@ -292,7 +320,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "mapo-tofu",
@@ -302,7 +331,8 @@
   "ancho": 900,
   "calidad": 78,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "gong-bao-chicken",
@@ -312,7 +342,9 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "dudosa",
+  "motivo": "sin cacahuetes: no se reconoce como gong bao"
  },
  {
   "slug": "coq-au-vin",
@@ -322,7 +354,8 @@
   "ancho": 900,
   "calidad": 76,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "creme-brulee",
@@ -332,7 +365,8 @@
   "ancho": 900,
   "calidad": 82,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kaesespaetzle",
@@ -342,7 +376,8 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "rinderrouladen",
@@ -357,7 +392,8 @@
   "ancho": 900,
   "calidad": 84,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kimchi-jjigae",
@@ -367,7 +403,8 @@
   "ancho": 900,
   "calidad": 63,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "souvlaki",
@@ -377,7 +414,8 @@
   "ancho": 900,
   "calidad": 55,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "chicken-biryani",
@@ -387,7 +425,8 @@
   "ancho": 900,
   "calidad": 83,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "shoyu-ramen",
@@ -397,7 +436,8 @@
   "ancho": 900,
   "calidad": 86,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "pierogi-ruskie",
@@ -407,7 +447,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "zurek",
@@ -417,7 +458,8 @@
   "ancho": 900,
   "calidad": 68,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "sauerbraten",
@@ -427,17 +469,19 @@
   "ancho": 900,
   "calidad": 86,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "schwaebischer-kartoffelsalat",
   "nombre": "Swabian potato salad",
-  "estado": "ok",
+  "estado": "rechazada_revision",
   "kb": 76.5,
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "motivo": "muestra puré con maultaschen, no ensalada de patata"
  },
  {
   "slug": "bucatini-all-amatriciana",
@@ -447,7 +491,8 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "shakshuka",
@@ -457,7 +502,8 @@
   "ancho": 900,
   "calidad": 85,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "hummus",
@@ -467,7 +513,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "feijoada",
@@ -477,7 +524,9 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "dudosa",
+  "motivo": "imagen oscura y borrosa"
  },
  {
   "slug": "pao-de-queijo",
@@ -487,7 +536,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "pad-krapow-moo",
@@ -497,7 +547,8 @@
   "ancho": 900,
   "calidad": 79,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "gyudon",
@@ -507,7 +558,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "solyanka",
@@ -517,7 +569,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "tagine-de-poulet",
@@ -527,17 +580,19 @@
   "ancho": 900,
   "calidad": 62,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "harira",
   "nombre": "Harira",
-  "estado": "ok",
+  "estado": "rechazada_revision",
   "kb": 79.3,
   "ancho": 900,
   "calidad": 81,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "motivo": "muestra espaguetis con tomate, no harira (sopa)"
  },
  {
   "slug": "goulash",
@@ -547,7 +602,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "langos",
@@ -557,7 +613,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "fish-and-chips",
@@ -567,7 +624,8 @@
   "ancho": 900,
   "calidad": 86,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "shepherds-pie",
@@ -577,7 +635,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "wiener-schnitzel",
@@ -587,7 +646,8 @@
   "ancho": 900,
   "calidad": 82,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "apfelstrudel",
@@ -597,7 +657,8 @@
   "ancho": 900,
   "calidad": 84,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "bacalhau-a-bras",
@@ -607,7 +668,8 @@
   "ancho": 900,
   "calidad": 80,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "pastel-de-nata",
@@ -617,7 +679,8 @@
   "ancho": 900,
   "calidad": 77,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "empanadas-argentinas",
@@ -627,7 +690,8 @@
   "ancho": 900,
   "calidad": 85,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "chimichurri",
@@ -637,7 +701,8 @@
   "ancho": 900,
   "calidad": 86,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "nasi-goreng",
@@ -647,7 +712,8 @@
   "ancho": 900,
   "calidad": 81,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "rendang",
@@ -657,7 +723,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "adobo",
@@ -667,7 +734,8 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "sinigang",
@@ -677,7 +745,8 @@
   "ancho": 900,
   "calidad": 68,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "borshch-ukrainskyi",
@@ -687,7 +756,8 @@
   "ancho": 900,
   "calidad": 81,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "varenyky-z-vyshnyamy",
@@ -697,7 +767,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "svickova",
@@ -707,7 +778,8 @@
   "ancho": 900,
   "calidad": 83,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "trdelnik",
@@ -717,7 +789,8 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "koettbullar",
@@ -727,17 +800,19 @@
   "ancho": 900,
   "calidad": 63,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kanelbullar",
   "nombre": "Kanelbullar",
-  "estado": "ok",
+  "estado": "rechazada_revision",
   "kb": 79.7,
   "ancho": 900,
   "calidad": 85,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "motivo": "muestra un croissant/cruffin, no un bollo de canela"
  },
  {
   "slug": "koshari",
@@ -747,7 +822,8 @@
   "ancho": 900,
   "calidad": 81,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "ful-medames",
@@ -757,7 +833,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "tabbouleh",
@@ -767,17 +844,19 @@
   "ancho": 900,
   "calidad": 81,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kibbeh-nayyeh",
   "nombre": "Kibbeh nayyeh",
-  "estado": "ok",
+  "estado": "rechazada_revision",
   "kb": 78.9,
   "ancho": 900,
   "calidad": 78,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "motivo": "muestra kibbeh frito; el kibbeh nayyeh es crudo"
  },
  {
   "slug": "ghormeh-sabzi",
@@ -787,7 +866,8 @@
   "ancho": 900,
   "calidad": 79,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "tahdig",
@@ -797,7 +877,8 @@
   "ancho": 900,
   "calidad": 76,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "plov-uzbekskiy",
@@ -807,7 +888,8 @@
   "ancho": 900,
   "calidad": 80,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "samsa",
@@ -817,7 +899,8 @@
   "ancho": 900,
   "calidad": 84,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "clam-chowder",
@@ -827,7 +910,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "buffalo-wings",
@@ -837,7 +921,8 @@
   "ancho": 900,
   "calidad": 76,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "pizza-margherita",
@@ -847,7 +932,8 @@
   "ancho": 900,
   "calidad": 76,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "lasagne-alla-bolognese",
@@ -862,7 +948,8 @@
   "ancho": 900,
   "calidad": 80,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "samosa",
@@ -872,7 +959,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "jiaozi",
@@ -882,7 +970,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "yangzhou-fried-rice",
@@ -892,7 +981,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "chiles-en-nogada",
@@ -902,7 +992,8 @@
   "ancho": 900,
   "calidad": 77,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "pozole-rojo",
@@ -912,7 +1003,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "nihari",
@@ -922,7 +1014,8 @@
   "ancho": 900,
   "calidad": 65,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "chapli-kebab",
@@ -932,7 +1025,8 @@
   "ancho": 900,
   "calidad": 81,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "laksa-lemak",
@@ -942,7 +1036,8 @@
   "ancho": 900,
   "calidad": 85,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "roti-canai",
@@ -960,7 +1055,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "poffertjes",
@@ -970,7 +1066,8 @@
   "ancho": 900,
   "calidad": 85,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "doro-wat",
@@ -980,7 +1077,8 @@
   "ancho": 900,
   "calidad": 46,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "misir-wat",
@@ -995,7 +1093,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "moros-y-cristianos",
@@ -1005,7 +1104,8 @@
   "ancho": 900,
   "calidad": 83,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "jerk-chicken",
@@ -1015,7 +1115,8 @@
   "ancho": 900,
   "calidad": 79,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "ackee-and-saltfish",
@@ -1025,7 +1126,8 @@
   "ancho": 900,
   "calidad": 85,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "jollof-rice",
@@ -1035,7 +1137,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "suya",
@@ -1045,17 +1148,19 @@
   "ancho": 900,
   "calidad": 85,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "arepas",
   "nombre": "Arepas",
-  "estado": "ok",
+  "estado": "rechazada_revision",
   "kb": 77.7,
   "ancho": 900,
   "calidad": 82,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "motivo": "solo masa cruda sobre una plancha, no se ve la arepa"
  },
  {
   "slug": "ajiaco-bogotano",
@@ -1065,7 +1170,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "quiche-lorraine",
@@ -1075,17 +1181,19 @@
   "ancho": 900,
   "calidad": 83,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "croissant",
   "nombre": "Croissant",
-  "estado": "ok",
+  "estado": "rechazada_revision",
   "kb": 77.3,
   "ancho": 900,
   "calidad": 83,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "motivo": "sobre todo patatas; el croissant apenas se ve"
  },
  {
   "slug": "tempura",
@@ -1095,7 +1203,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "okonomiyaki",
@@ -1105,7 +1214,8 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "lahmacun",
@@ -1115,7 +1225,8 @@
   "ancho": 900,
   "calidad": 84,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "baklava",
@@ -1125,7 +1236,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "spanakopita",
@@ -1135,7 +1247,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "patatas-bravas",
@@ -1145,7 +1258,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "momo",
@@ -1155,7 +1269,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "dal-bhat",
@@ -1165,7 +1280,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kottu-roti",
@@ -1175,7 +1291,8 @@
   "ancho": 900,
   "calidad": 73,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "pol-sambol",
@@ -1185,7 +1302,8 @@
   "ancho": 900,
   "calidad": 73,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "cevapi",
@@ -1195,7 +1313,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "ajvar",
@@ -1205,7 +1324,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "frikadeller",
@@ -1215,7 +1335,8 @@
   "ancho": 900,
   "calidad": 82,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "smorrebrod",
@@ -1225,7 +1346,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "sarmale",
@@ -1235,7 +1357,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "mamaliga",
@@ -1245,7 +1368,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "shopska-salata",
@@ -1255,7 +1379,8 @@
   "ancho": 900,
   "calidad": 84,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "banitsa",
@@ -1265,7 +1390,8 @@
   "ancho": 900,
   "calidad": 86,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "lohikeitto",
@@ -1275,7 +1401,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "karjalanpiirakka",
@@ -1293,7 +1420,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "soda-bread",
@@ -1303,7 +1431,8 @@
   "ancho": 900,
   "calidad": 80,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "crni-rizot",
@@ -1313,7 +1442,8 @@
   "ancho": 900,
   "calidad": 77,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "zagorski-strukli",
@@ -1323,7 +1453,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "gravlaks",
@@ -1338,7 +1469,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "moules-marinieres",
@@ -1348,7 +1480,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "carbonade-flamande",
@@ -1358,7 +1491,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "fondue-moitie-moitie",
@@ -1368,7 +1502,8 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "roesti",
@@ -1378,7 +1513,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "ghapama",
@@ -1388,7 +1524,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "spas",
@@ -1398,7 +1535,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "shah-plov",
@@ -1408,7 +1546,8 @@
   "ancho": 900,
   "calidad": 82,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kufta-bozbash",
@@ -1418,7 +1557,8 @@
   "ancho": 900,
   "calidad": 85,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "beshbarmak",
@@ -1428,7 +1568,8 @@
   "ancho": 900,
   "calidad": 38,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "baursaki",
@@ -1438,7 +1579,8 @@
   "ancho": 900,
   "calidad": 76,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "bryndzove-halusky",
@@ -1448,7 +1590,8 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kapustnica",
@@ -1458,7 +1601,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "pastel-de-choclo",
@@ -1468,7 +1612,8 @@
   "ancho": 900,
   "calidad": 79,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "empanadas-de-pino",
@@ -1478,7 +1623,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "pabellon-criollo",
@@ -1488,7 +1634,8 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "cachapas",
@@ -1498,17 +1645,19 @@
   "ancho": 900,
   "calidad": 84,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "saltenas",
   "nombre": "Salteñas",
-  "estado": "ok",
+  "estado": "rechazada_revision",
   "kb": 76.6,
   "ancho": 900,
   "calidad": 82,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "motivo": "muestra empanadas colombianas amarillas, no salteñas"
  },
  {
   "slug": "silpancho",
@@ -1518,7 +1667,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "encebollado",
@@ -1528,7 +1678,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "llapingachos",
@@ -1538,7 +1689,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "masgouf",
@@ -1548,7 +1700,8 @@
   "ancho": 900,
   "calidad": 78,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "dolma-iraqi",
@@ -1558,7 +1711,8 @@
   "ancho": 900,
   "calidad": 70,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "mansaf",
@@ -1568,7 +1722,8 @@
   "ancho": 900,
   "calidad": 71,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "maqluba",
@@ -1578,7 +1733,8 @@
   "ancho": 900,
   "calidad": 80,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "brik",
@@ -1588,7 +1744,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "shakshuka-tunisienne",
@@ -1598,7 +1755,8 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "couscous-algerien",
@@ -1608,7 +1766,8 @@
   "ancho": 900,
   "calidad": 79,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "chorba-frik",
@@ -1618,7 +1777,8 @@
   "ancho": 900,
   "calidad": 86,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "cepelinai",
@@ -1628,7 +1788,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "saltibarsciai",
@@ -1638,7 +1799,8 @@
   "ancho": 900,
   "calidad": 79,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "pelekie-zirni-ar-speki",
@@ -1658,7 +1820,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kama",
@@ -1668,7 +1831,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "draniki",
@@ -1678,7 +1842,8 @@
   "ancho": 900,
   "calidad": 73,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "machanka",
@@ -1693,7 +1858,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "lahpet-thoke",
@@ -1703,7 +1869,8 @@
   "ancho": 900,
   "calidad": 81,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "fish-amok",
@@ -1713,7 +1880,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "lok-lak",
@@ -1723,7 +1891,8 @@
   "ancho": 900,
   "calidad": 77,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "hainanese-chicken-rice",
@@ -1733,7 +1902,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "chilli-crab",
@@ -1743,7 +1913,8 @@
   "ancho": 900,
   "calidad": 86,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "lu-rou-fan",
@@ -1753,7 +1924,8 @@
   "ancho": 900,
   "calidad": 79,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "beef-noodle-soup-taiwan",
@@ -1763,7 +1935,8 @@
   "ancho": 900,
   "calidad": 64,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "nyama-choma",
@@ -1773,17 +1946,19 @@
   "ancho": 900,
   "calidad": 41,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "sukuma-wiki",
   "nombre": "Sukuma wiki",
-  "estado": "ok",
+  "estado": "rechazada_revision",
   "kb": 77.9,
   "ancho": 900,
   "calidad": 85,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "motivo": "solo verdura cruda en un cuenco; no es el plato terminado"
  },
  {
   "slug": "waakye",
@@ -1793,7 +1968,8 @@
   "ancho": 900,
   "calidad": 85,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "banku-with-tilapia",
@@ -1803,7 +1979,8 @@
   "ancho": 900,
   "calidad": 80,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "thieboudienne",
@@ -1813,7 +1990,8 @@
   "ancho": 900,
   "calidad": 62,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "yassa-poulet",
@@ -1823,7 +2001,9 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "dudosa",
+  "motivo": "plato muy pequeño y lejano"
  },
  {
   "slug": "bobotie",
@@ -1833,7 +2013,8 @@
   "ancho": 900,
   "calidad": 86,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "chakalaka",
@@ -1843,7 +2024,8 @@
   "ancho": 900,
   "calidad": 86,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "plokkfiskur",
@@ -1858,7 +2040,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "potica",
@@ -1868,7 +2051,8 @@
   "ancho": 900,
   "calidad": 85,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "jota",
@@ -1878,7 +2062,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "bosanski-lonac",
@@ -1888,7 +2073,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "burek-bosanski",
@@ -1898,7 +2084,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "tavce-gravce",
@@ -1908,7 +2095,8 @@
   "ancho": 900,
   "calidad": 84,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "selsko-meso",
@@ -1918,7 +2106,8 @@
   "ancho": 900,
   "calidad": 69,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "lamingtons",
@@ -1928,7 +2117,8 @@
   "ancho": 900,
   "calidad": 46,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "meat-pie-australian",
@@ -1946,7 +2136,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "hangi-style-chicken",
@@ -1956,7 +2147,8 @@
   "ancho": 900,
   "calidad": 83,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "poutine",
@@ -1966,17 +2158,19 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "tourtiere",
   "nombre": "Tourtière",
-  "estado": "ok",
+  "estado": "rechazada_revision",
   "kb": 79.8,
   "ancho": 900,
   "calidad": 83,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "motivo": "no se identifica una tourtière"
  },
  {
   "slug": "gallo-pinto",
@@ -1986,7 +2180,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "casado",
@@ -1996,7 +2191,8 @@
   "ancho": 900,
   "calidad": 82,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "buuz",
@@ -2006,7 +2202,8 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "tsuivan",
@@ -2016,7 +2213,8 @@
   "ancho": 900,
   "calidad": 60,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "beshbarmak-kyrgyz",
@@ -2026,7 +2224,8 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "lagman",
@@ -2036,7 +2235,8 @@
   "ancho": 900,
   "calidad": 79,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kurutob",
@@ -2046,7 +2246,8 @@
   "ancho": 900,
   "calidad": 72,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "oshi-plov-tajik",
@@ -2056,7 +2257,8 @@
   "ancho": 900,
   "calidad": 65,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kabuli-pulao",
@@ -2066,7 +2268,8 @@
   "ancho": 900,
   "calidad": 86,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "mantu-afghan",
@@ -2076,7 +2279,8 @@
   "ancho": 900,
   "calidad": 77,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "fattoush",
@@ -2086,7 +2290,8 @@
   "ancho": 900,
   "calidad": 79,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kibbeh-bil-sanieh",
@@ -2123,7 +2328,8 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "ndizi-nyama",
@@ -2138,7 +2344,8 @@
   "ancho": 900,
   "calidad": 73,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "bhuna-khichuri",
@@ -2148,7 +2355,8 @@
   "ancho": 900,
   "calidad": 75,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "larb-lao",
@@ -2158,7 +2366,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "tam-mak-hoong",
@@ -2168,7 +2377,8 @@
   "ancho": 900,
   "calidad": 80,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "souvla",
@@ -2178,7 +2388,8 @@
   "ancho": 900,
   "calidad": 62,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "halloumi-grilled",
@@ -2193,7 +2404,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "pastizzi",
@@ -2203,7 +2415,8 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "chivito",
@@ -2213,7 +2426,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "milanesa-a-la-napolitana",
@@ -2228,7 +2442,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "tamales-guatemaltecos",
@@ -2238,7 +2453,8 @@
   "ancho": 900,
   "calidad": 79,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "sancocho-dominicano",
@@ -2248,7 +2464,8 @@
   "ancho": 900,
   "calidad": 79,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "mangu",
@@ -2271,7 +2488,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "tave-kosi",
@@ -2281,7 +2499,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "byrek-me-spinaq",
@@ -2291,7 +2510,8 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "placinta",
@@ -2301,7 +2521,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "zeama",
@@ -2311,12 +2532,13 @@
  {
   "slug": "judd-mat-gaardebounen",
   "nombre": "Judd mat Gaardebounen",
-  "estado": "ok",
+  "estado": "rechazada_revision",
   "kb": 78.0,
   "ancho": 900,
   "calidad": 81,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "motivo": "solo cervezas sobre una mesa; no hay plato"
  },
  {
   "slug": "gromperekichelcher",
@@ -2341,7 +2563,8 @@
   "ancho": 900,
   "calidad": 83,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "jareesh",
@@ -2356,7 +2579,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "bint-al-sahn",
@@ -2366,7 +2590,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "machboos",
@@ -2396,7 +2621,8 @@
   "ancho": 900,
   "calidad": 86,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "poulet-dg",
@@ -2406,7 +2632,8 @@
   "ancho": 900,
   "calidad": 79,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "attieke-poisson",
@@ -2416,7 +2643,8 @@
   "ancho": 900,
   "calidad": 76,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kedjenou",
@@ -2426,7 +2654,8 @@
   "ancho": 900,
   "calidad": 82,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "matapa",
@@ -2441,7 +2670,8 @@
   "ancho": 900,
   "calidad": 66,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "romazava",
@@ -2451,7 +2681,8 @@
   "ancho": 900,
   "calidad": 76,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "ravitoto",
@@ -2461,7 +2692,8 @@
   "ancho": 900,
   "calidad": 86,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "baleadas",
@@ -2471,7 +2703,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "sopa-de-caracol",
@@ -2481,7 +2714,8 @@
   "ancho": 900,
   "calidad": 85,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "gallo-pinto-nicaraguense",
@@ -2491,7 +2725,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "nacatamal",
@@ -2501,7 +2736,8 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "sancocho-panameno",
@@ -2518,7 +2754,8 @@
   "ancho": 900,
   "calidad": 78,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "sopa-paraguaya",
@@ -2528,7 +2765,8 @@
   "ancho": 900,
   "calidad": 82,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "chipa",
@@ -2538,7 +2776,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "flia",
@@ -2548,7 +2787,8 @@
   "ancho": 900,
   "calidad": 71,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "tave-elbasani",
@@ -2558,7 +2798,8 @@
   "ancho": 900,
   "calidad": 83,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "njeguski-steak",
@@ -2573,7 +2814,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "ema-datshi",
@@ -2583,7 +2825,9 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "dudosa",
+  "motivo": "primer plano borroso"
  },
  {
   "slug": "jasha-maroo",
@@ -2598,7 +2842,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "garudhiya",
@@ -2613,12 +2858,13 @@
  {
   "slug": "rolex-uganda",
   "nombre": "Rolex",
-  "estado": "ok",
+  "estado": "rechazada_revision",
   "kb": 67.8,
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "motivo": "imagen borrosa y poco clara; no se reconoce el rolex"
  },
  {
   "slug": "sadza-ne-nyama",
@@ -2638,17 +2884,19 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "liboke-de-poisson",
   "nombre": "Liboke de poisson",
-  "estado": "ok",
+  "estado": "rechazada_revision",
   "kb": 69.6,
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "motivo": "solo un manojo de hojas; no es el plato terminado"
  },
  {
   "slug": "tigadegena",
@@ -2658,7 +2906,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "capitaine-braise",
@@ -2673,7 +2922,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "melanzane-alla-parmigiana",
@@ -2698,7 +2948,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "masala-dosa",
@@ -2708,7 +2959,8 @@
   "ancho": 900,
   "calidad": 84,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "bouillabaisse",
@@ -2718,7 +2970,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "tarte-tatin",
@@ -2733,7 +2986,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "chawanmushi",
@@ -2748,7 +3002,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "cochinita-pibil",
@@ -2763,7 +3018,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "manti-turkish",
@@ -2773,7 +3029,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "fabada-asturiana",
@@ -2783,7 +3040,8 @@
   "ancho": 900,
   "calidad": 83,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "pulpo-a-feira",
@@ -2793,7 +3051,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "khao-soi",
@@ -2803,7 +3062,8 @@
   "ancho": 900,
   "calidad": 86,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "massaman-curry",
@@ -2813,7 +3073,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "gemista",
@@ -2823,7 +3084,8 @@
   "ancho": 900,
   "calidad": 85,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "avgolemono",
@@ -2833,7 +3095,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "pelmeni",
@@ -2843,7 +3106,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "beef-stroganoff",
@@ -2853,7 +3117,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "schweinshaxe",
@@ -2863,7 +3128,8 @@
   "ancho": 900,
   "calidad": 79,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "schwarzwaelder-kirschtorte",
@@ -2873,7 +3139,8 @@
   "ancho": 900,
   "calidad": 85,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "pulled-pork",
@@ -2883,7 +3150,8 @@
   "ancho": 900,
   "calidad": 78,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "key-lime-pie",
@@ -2893,7 +3161,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "bun-cha",
@@ -2903,7 +3172,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "goi-cuon",
@@ -2913,7 +3183,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "galbijjim",
@@ -2923,7 +3194,8 @@
   "ancho": 900,
   "calidad": 81,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "samgyetang",
@@ -2933,7 +3205,8 @@
   "ancho": 900,
   "calidad": 83,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "roast-beef-yorkshire",
@@ -2943,7 +3216,8 @@
   "ancho": 900,
   "calidad": 80,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "sticky-toffee-pudding",
@@ -2953,7 +3227,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "bigos",
@@ -2963,7 +3238,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "sernik",
@@ -2973,7 +3249,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "moqueca-baiana",
@@ -2983,7 +3260,8 @@
   "ancho": 900,
   "calidad": 84,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "coxinha",
@@ -2993,7 +3271,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "aji-de-gallina",
@@ -3003,7 +3282,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "causa-limena",
@@ -3013,7 +3293,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": true
+  "fuera_de_rango": true,
+  "verificacion": "correcta"
  },
  {
   "slug": "fesenjan",
@@ -3023,7 +3304,8 @@
   "ancho": 900,
   "calidad": 86,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "joojeh-kabab",
@@ -3038,7 +3320,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "sardinhas-assadas",
@@ -3048,7 +3331,8 @@
   "ancho": 900,
   "calidad": 73,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "sate-ayam",
@@ -3058,7 +3342,8 @@
   "ancho": 900,
   "calidad": 83,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "soto-ayam",
@@ -3083,7 +3368,8 @@
   "ancho": 900,
   "calidad": 76,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "satsivi",
@@ -3093,7 +3379,9 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "dudosa",
+  "motivo": "podría ser hummus o baba ganoush"
  },
  {
   "slug": "sabich",
@@ -3113,7 +3401,8 @@
   "ancho": 900,
   "calidad": 61,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "sfiha",
@@ -3123,7 +3412,8 @@
   "ancho": 900,
   "calidad": 78,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "pastilla",
@@ -3133,7 +3423,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "chebakia",
@@ -3143,7 +3434,8 @@
   "ancho": 900,
   "calidad": 86,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "molokhia",
@@ -3153,7 +3445,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kunafa",
@@ -3176,7 +3469,8 @@
   "ancho": 900,
   "calidad": 34,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "tafelspitz",
@@ -3186,7 +3480,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "sachertorte",
@@ -3201,7 +3496,8 @@
   "ancho": 900,
   "calidad": 86,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "dobos-torta",
@@ -3211,7 +3507,8 @@
   "ancho": 900,
   "calidad": 85,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "vepro-knedlo-zelo",
@@ -3221,7 +3518,8 @@
   "ancho": 900,
   "calidad": 85,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kulajda",
@@ -3231,7 +3529,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "toast-skagen",
@@ -3246,7 +3545,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "stegt-flaesk",
@@ -3256,7 +3556,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "risalamande",
@@ -3266,7 +3567,8 @@
   "ancho": 900,
   "calidad": 84,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "erwtensoep",
@@ -3276,7 +3578,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "bitterballen",
@@ -3286,7 +3589,8 @@
   "ancho": 900,
   "calidad": 84,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "colcannon",
@@ -3296,7 +3600,8 @@
   "ancho": 900,
   "calidad": 79,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "guinness-beef-stew",
@@ -3326,7 +3631,8 @@
   "ancho": 900,
   "calidad": 58,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "nasi-lemak",
@@ -3336,7 +3642,8 @@
   "ancho": 900,
   "calidad": 85,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "char-kway-teow",
@@ -3346,7 +3653,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kare-kare",
@@ -3356,7 +3664,8 @@
   "ancho": 900,
   "calidad": 65,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "leche-flan",
@@ -3366,7 +3675,8 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "injera",
@@ -3376,7 +3686,8 @@
   "ancho": 900,
   "calidad": 36,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kitfo",
@@ -3386,7 +3697,8 @@
   "ancho": 900,
   "calidad": 82,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "egusi-soup",
@@ -3401,7 +3713,8 @@
   "ancho": 900,
   "calidad": 82,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "arroz-con-pollo-cubano",
@@ -3411,7 +3724,8 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "tostones",
@@ -3421,7 +3735,8 @@
   "ancho": 900,
   "calidad": 75,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "jamaican-patty",
@@ -3436,7 +3751,8 @@
   "ancho": 900,
   "calidad": 38,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "ruisleipa",
@@ -3451,7 +3767,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kjottkaker",
@@ -3461,7 +3778,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "skolebrod",
@@ -3471,7 +3789,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "waterzooi",
@@ -3481,7 +3800,8 @@
   "ancho": 900,
   "calidad": 84,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "belgian-waffles",
@@ -3491,7 +3811,8 @@
   "ancho": 900,
   "calidad": 80,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "zuercher-geschnetzeltes",
@@ -3516,7 +3837,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "sarma-serbian",
@@ -3526,7 +3848,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "gibanica",
@@ -3541,7 +3864,8 @@
   "ancho": 900,
   "calidad": 79,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "papanasi",
@@ -3559,7 +3883,8 @@
   "ancho": 900,
   "calidad": 85,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kavarma",
@@ -3574,7 +3899,8 @@
   "ancho": 900,
   "calidad": 76,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "sri-lankan-fish-curry",
@@ -3589,7 +3915,8 @@
   "ancho": 900,
   "calidad": 77,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "gundruk-soup",
@@ -3604,7 +3931,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "seekh-kebab",
@@ -3614,7 +3942,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "chapati-kenyan",
@@ -3624,7 +3953,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "mandazi",
@@ -3634,7 +3964,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "bunny-chow",
@@ -3644,7 +3975,8 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "melktert",
@@ -3654,7 +3986,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "bandeja-paisa",
@@ -3664,7 +3997,8 @@
   "ancho": 900,
   "calidad": 64,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "sancocho-colombiano",
@@ -3681,7 +4015,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "completo-italiano",
@@ -3691,7 +4026,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kuyrdak",
@@ -3718,7 +4054,8 @@
   "ancho": 900,
   "calidad": 40,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "iraqi-biryani",
@@ -3728,7 +4065,8 @@
   "ancho": 900,
   "calidad": 84,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kleicha",
@@ -3753,7 +4091,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "shish-barak",
@@ -3763,7 +4102,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "anzac-biscuits",
@@ -3773,7 +4113,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "barramundi-on-the-barbie",
@@ -3798,7 +4139,8 @@
   "ancho": 900,
   "calidad": 79,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "montreal-bagels",
@@ -3813,7 +4155,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": true
+  "fuera_de_rango": true,
+  "verificacion": "correcta"
  },
  {
   "slug": "rugbraud",
@@ -3823,7 +4166,8 @@
   "ancho": 900,
   "calidad": 83,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "laksa-singapore",
@@ -3833,7 +4177,8 @@
   "ancho": 900,
   "calidad": 75,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kaya-toast",
@@ -3843,7 +4188,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "gua-bao",
@@ -3853,7 +4199,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "pineapple-cake",
@@ -3863,7 +4210,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "shan-noodles",
@@ -3873,7 +4221,8 @@
   "ancho": 900,
   "calidad": 85,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "ohn-no-khao-swe",
@@ -3883,7 +4232,8 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "num-banh-chok",
@@ -3893,7 +4243,8 @@
   "ancho": 900,
   "calidad": 83,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "samlor-korko",
@@ -3903,7 +4254,8 @@
   "ancho": 900,
   "calidad": 85,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "torta-frita",
@@ -3913,7 +4265,8 @@
   "ancho": 900,
   "calidad": 83,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "buseca",
@@ -3923,7 +4276,8 @@
   "ancho": 900,
   "calidad": 82,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kak-ik",
@@ -3933,7 +4287,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "rellenitos",
@@ -3943,7 +4298,8 @@
   "ancho": 900,
   "calidad": 82,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "pollo-guisado-dominicano",
@@ -3958,7 +4314,8 @@
   "ancho": 900,
   "calidad": 76,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "trinidad-roti",
@@ -3968,17 +4325,19 @@
   "ancho": 900,
   "calidad": 86,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "pelau",
   "nombre": "Pelau",
-  "estado": "ok",
+  "estado": "rechazada_revision",
   "kb": 77.5,
   "ancho": 900,
   "calidad": 84,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "motivo": "muestra carne glaseada, no pelau (arroz)"
  },
  {
   "slug": "hallaca",
@@ -3988,7 +4347,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "asado-negro",
@@ -3998,7 +4358,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "pique-macho",
@@ -4008,7 +4369,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "api-morado",
@@ -4023,7 +4385,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "fanesca",
@@ -4038,7 +4401,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "arroz-con-coco",
@@ -4048,7 +4412,8 @@
   "ancho": 900,
   "calidad": 89,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kugelis",
@@ -4058,7 +4423,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "sakotis",
@@ -4068,7 +4434,8 @@
   "ancho": 900,
   "calidad": 84,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "sklandrausis",
@@ -4078,7 +4445,8 @@
   "ancho": 900,
   "calidad": 79,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "skabu-putra",
@@ -4093,7 +4461,8 @@
   "ancho": 900,
   "calidad": 75,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kohuke",
@@ -4103,7 +4472,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kolduny",
@@ -4128,7 +4498,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "struklji",
@@ -4138,7 +4509,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "kranjska-klobasa",
@@ -4148,7 +4520,8 @@
   "ancho": 900,
   "calidad": 86,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "begova-corba",
@@ -4158,7 +4531,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "tufahije",
@@ -4173,7 +4547,8 @@
   "ancho": 900,
   "calidad": 57,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "pastrmajlija",
@@ -4183,7 +4558,8 @@
   "ancho": 900,
   "calidad": 84,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "olla-de-carne",
@@ -4193,7 +4569,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "chorreadas",
@@ -4203,7 +4580,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "montucas",
@@ -4223,7 +4601,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "indio-viejo",
@@ -4233,7 +4612,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "vori-vori",
@@ -4243,7 +4623,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "mbeju",
@@ -4253,7 +4634,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "musakhan",
@@ -4263,7 +4645,8 @@
   "ancho": 900,
   "calidad": 73,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "galayet-bandora",
@@ -4278,7 +4661,8 @@
   "ancho": 900,
   "calidad": 63,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "maqdeed",
@@ -4293,7 +4677,8 @@
   "ancho": 900,
   "calidad": 35,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "fahsa",
@@ -4303,7 +4688,9 @@
   "ancho": 900,
   "calidad": 80,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "dudosa",
+  "motivo": "se ve el pan pero el guiso no está claro"
  },
  {
   "slug": "kuwaiti-jireesh",
@@ -4323,7 +4710,8 @@
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "makroud",
@@ -4333,17 +4721,20 @@
   "ancho": 900,
   "calidad": 82,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "dudosa",
+  "motivo": "trozos fritos; no se reconoce el makroud"
  },
  {
   "slug": "gurasa",
   "nombre": "Gurasa",
-  "estado": "ok",
+  "estado": "rechazada_revision",
   "kb": 79.3,
   "ancho": 900,
   "calidad": 69,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "motivo": "no es el pan gurasa: parece una ensalada"
  },
  {
   "slug": "salata-aswad",
@@ -4363,7 +4754,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "eru",
@@ -4373,7 +4765,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "koki-corn",
@@ -4388,7 +4781,8 @@
   "ancho": 900,
   "calidad": 80,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "koupepia",
@@ -4408,7 +4802,9 @@
   "ancho": 900,
   "calidad": 83,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "dudosa",
+  "motivo": "se ve el postre pero no el imqaret claramente"
  },
  {
   "slug": "fergese",
@@ -4418,7 +4814,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "ballokume",
@@ -4428,7 +4825,8 @@
   "ancho": 900,
   "calidad": 61,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "sarmale-moldovenesti",
@@ -4438,12 +4836,13 @@
  {
   "slug": "mucenici",
   "nombre": "Mucenici",
-  "estado": "ok",
+  "estado": "rechazada_revision",
   "kb": 75.6,
   "ancho": 900,
   "calidad": 88,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "motivo": "muestra rebozados, no mucenici"
  },
  {
   "slug": "kuurdak",
@@ -4453,7 +4852,8 @@
   "ancho": 900,
   "calidad": 69,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "boorsok",
@@ -4473,7 +4873,8 @@
   "ancho": 900,
   "calidad": 87,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "khuushuur",
@@ -4483,7 +4884,8 @@
   "ancho": 900,
   "calidad": 90,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "suutei-tsai",
@@ -4493,7 +4895,8 @@
   "ancho": 900,
   "calidad": 82,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  },
  {
   "slug": "ashak",
@@ -4508,6 +4911,7 @@
   "ancho": 900,
   "calidad": 83,
   "original": "1200x800",
-  "fuera_de_rango": false
+  "fuera_de_rango": false,
+  "verificacion": "correcta"
  }
 ]

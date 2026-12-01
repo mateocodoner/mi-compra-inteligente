@@ -6,7 +6,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/spaghetti-carbonara.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "risotto-alla-milanese": {
   "receta": "Risotto alla milanese",
@@ -15,7 +16,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/risotto-alla-milanese.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "ratatouille": {
   "receta": "Ratatouille",
@@ -24,7 +26,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/ratatouille.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "french-onion-soup": {
   "receta": "French onion soup",
@@ -33,7 +36,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/french-onion-soup.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "borscht": {
   "receta": "Borscht",
@@ -42,7 +46,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/borscht.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "khachapuri-imeruli": {
   "receta": "Imeretian khachapuri",
@@ -51,7 +56,8 @@
   "licencia": "CC BY 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
   "fuente": "https://theunitools.com/recipes/khachapuri-imeruli.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "miso-soup": {
   "receta": "Miso soup",
@@ -60,7 +66,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/miso-soup.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "guacamole": {
   "receta": "Guacamole",
@@ -69,7 +76,8 @@
   "licencia": "CC BY 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
   "fuente": "https://theunitools.com/recipes/guacamole.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "dal-tadka": {
   "receta": "Dal tadka",
@@ -78,7 +86,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/dal-tadka.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "paella-valenciana": {
   "receta": "Paella valenciana",
@@ -87,7 +96,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/paella-valenciana.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "tortilla-espanola": {
   "receta": "Spanish tortilla",
@@ -96,16 +106,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/tortilla-espanola.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
- },
- "moussaka": {
-  "receta": "Moussaka",
-  "archivo": "moussaka.webp",
-  "autor": "Original: Cuklev",
-  "licencia": "CC BY-SA 4.0",
-  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "fuente": "https://theunitools.com/recipes/moussaka.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "horiatiki-salata": {
   "receta": "Horiatiki salad",
@@ -114,7 +116,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/horiatiki-salata.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "pho-bo": {
   "receta": "Phở bò",
@@ -123,7 +126,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/pho-bo.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "banh-mi": {
   "receta": "Bánh mì",
@@ -132,7 +136,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/banh-mi.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "pesto-alla-genovese": {
   "receta": "Pesto alla genovese",
@@ -141,7 +146,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/pesto-alla-genovese.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "tacos-al-pastor": {
   "receta": "Tacos al pastor",
@@ -150,7 +156,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/tacos-al-pastor.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "menemen": {
   "receta": "Menemen",
@@ -159,7 +166,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/menemen.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "mercimek-corbasi": {
   "receta": "Mercimek çorbası",
@@ -168,7 +176,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/mercimek-corbasi.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "khinkali": {
   "receta": "Khinkali",
@@ -177,7 +186,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/khinkali.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "murgh-makhani": {
   "receta": "Butter chicken",
@@ -186,7 +196,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/murgh-makhani.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "katsudon": {
   "receta": "Katsudon",
@@ -195,7 +206,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/katsudon.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "syrniki": {
   "receta": "Syrniki",
@@ -204,7 +216,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/syrniki.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "pad-thai": {
   "receta": "Pad thai",
@@ -213,7 +226,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/pad-thai.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "tiramisu": {
   "receta": "Tiramisu",
@@ -222,7 +236,8 @@
   "licencia": "CC BY 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
   "fuente": "https://theunitools.com/recipes/tiramisu.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "gazpacho": {
   "receta": "Gazpacho",
@@ -231,7 +246,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/gazpacho.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "croquetas-de-jamon": {
   "receta": "Ham croquetas",
@@ -240,7 +256,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/croquetas-de-jamon.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "ceviche": {
   "receta": "Ceviche",
@@ -249,7 +266,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/ceviche.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "lomo-saltado": {
   "receta": "Lomo saltado",
@@ -258,7 +276,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/lomo-saltado.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "mapo-tofu": {
   "receta": "Mapo tofu",
@@ -267,7 +286,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/mapo-tofu.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "gong-bao-chicken": {
   "receta": "Gong bao chicken",
@@ -276,7 +296,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/gong-bao-chicken.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "dudosa"
  },
  "coq-au-vin": {
   "receta": "Coq au vin",
@@ -285,7 +306,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/coq-au-vin.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "creme-brulee": {
   "receta": "Crème brûlée",
@@ -294,7 +316,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/creme-brulee.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kaesespaetzle": {
   "receta": "Käsespätzle",
@@ -303,7 +326,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/kaesespaetzle.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "bibimbap": {
   "receta": "Bibimbap",
@@ -312,7 +336,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/bibimbap.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kimchi-jjigae": {
   "receta": "Kimchi jjigae",
@@ -321,7 +346,8 @@
   "licencia": "KOGL Type 1",
   "url_licencia": "",
   "fuente": "https://theunitools.com/recipes/kimchi-jjigae.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "souvlaki": {
   "receta": "Souvlaki",
@@ -330,7 +356,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/souvlaki.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "chicken-biryani": {
   "receta": "Chicken biryani",
@@ -339,7 +366,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/chicken-biryani.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "shoyu-ramen": {
   "receta": "Shoyu ramen",
@@ -348,7 +376,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/shoyu-ramen.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "pierogi-ruskie": {
   "receta": "Pierogi ruskie",
@@ -357,7 +386,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/pierogi-ruskie.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "zurek": {
   "receta": "Żurek",
@@ -366,7 +396,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/zurek.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "sauerbraten": {
   "receta": "Sauerbraten",
@@ -375,16 +406,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/sauerbraten.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
- },
- "schwaebischer-kartoffelsalat": {
-  "receta": "Swabian potato salad",
-  "archivo": "schwaebischer-kartoffelsalat.webp",
-  "autor": "Brücke-Osteuropa",
-  "licencia": "CC0",
-  "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "fuente": "https://theunitools.com/recipes/schwaebischer-kartoffelsalat.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "bucatini-all-amatriciana": {
   "receta": "Bucatini all'amatriciana",
@@ -393,7 +416,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/bucatini-all-amatriciana.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "shakshuka": {
   "receta": "Shakshuka",
@@ -402,7 +426,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/shakshuka.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "hummus": {
   "receta": "Hummus",
@@ -411,7 +436,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/hummus.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "feijoada": {
   "receta": "Feijoada",
@@ -420,7 +446,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/feijoada.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "dudosa"
  },
  "pao-de-queijo": {
   "receta": "Pão de queijo",
@@ -429,7 +456,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/pao-de-queijo.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "pad-krapow-moo": {
   "receta": "Pad krapow",
@@ -438,7 +466,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/pad-krapow-moo.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "gyudon": {
   "receta": "Gyudon",
@@ -447,7 +476,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/gyudon.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "solyanka": {
   "receta": "Meat solyanka",
@@ -456,7 +486,8 @@
   "licencia": "CC BY 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
   "fuente": "https://theunitools.com/recipes/solyanka.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "tagine-de-poulet": {
   "receta": "Chicken tagine with preserved lemon",
@@ -465,16 +496,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/tagine-de-poulet.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
- },
- "harira": {
-  "receta": "Harira",
-  "archivo": "harira.webp",
-  "autor": "Interstates",
-  "licencia": "CC BY 3.0",
-  "url_licencia": "https://creativecommons.org/licenses/by/3.0/",
-  "fuente": "https://theunitools.com/recipes/harira.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "goulash": {
   "receta": "Goulash",
@@ -483,7 +506,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/goulash.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "langos": {
   "receta": "Lángos",
@@ -492,7 +516,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/langos.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "fish-and-chips": {
   "receta": "Fish and chips",
@@ -501,7 +526,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/fish-and-chips.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "shepherds-pie": {
   "receta": "Shepherd's pie",
@@ -510,7 +536,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/shepherds-pie.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "wiener-schnitzel": {
   "receta": "Wiener Schnitzel",
@@ -519,7 +546,8 @@
   "licencia": "CC BY-SA 2.5",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.5/",
   "fuente": "https://theunitools.com/recipes/wiener-schnitzel.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "apfelstrudel": {
   "receta": "Apfelstrudel",
@@ -528,7 +556,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/apfelstrudel.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "bacalhau-a-bras": {
   "receta": "Bacalhau à brás",
@@ -537,7 +566,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/bacalhau-a-bras.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "pastel-de-nata": {
   "receta": "Pastel de nata",
@@ -546,7 +576,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/pastel-de-nata.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "empanadas-argentinas": {
   "receta": "Argentinian empanadas",
@@ -555,7 +586,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/empanadas-argentinas.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "chimichurri": {
   "receta": "Chimichurri",
@@ -564,7 +596,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/chimichurri.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "nasi-goreng": {
   "receta": "Nasi goreng",
@@ -573,7 +606,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/nasi-goreng.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "rendang": {
   "receta": "Rendang",
@@ -582,7 +616,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/rendang.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "adobo": {
   "receta": "Chicken adobo",
@@ -591,7 +626,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/adobo.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "sinigang": {
   "receta": "Sinigang",
@@ -600,7 +636,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/sinigang.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "borshch-ukrainskyi": {
   "receta": "Ukrainian borscht with pampushky",
@@ -609,7 +646,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/borshch-ukrainskyi.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "varenyky-z-vyshnyamy": {
   "receta": "Cherry varenyky",
@@ -618,7 +656,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/varenyky-z-vyshnyamy.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "svickova": {
   "receta": "Svíčková na smetaně",
@@ -627,7 +666,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/svickova.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "trdelnik": {
   "receta": "Trdelník",
@@ -636,7 +676,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/trdelnik.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "koettbullar": {
   "receta": "Köttbullar",
@@ -645,16 +686,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/koettbullar.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
- },
- "kanelbullar": {
-  "receta": "Kanelbullar",
-  "archivo": "kanelbullar.webp",
-  "autor": "Andy Li",
-  "licencia": "CC0",
-  "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "fuente": "https://theunitools.com/recipes/kanelbullar.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "koshari": {
   "receta": "Koshari",
@@ -663,7 +696,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/koshari.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "ful-medames": {
   "receta": "Ful medames",
@@ -672,7 +706,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/ful-medames.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "tabbouleh": {
   "receta": "Tabbouleh",
@@ -681,16 +716,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/tabbouleh.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
- },
- "kibbeh-nayyeh": {
-  "receta": "Kibbeh nayyeh",
-  "archivo": "kibbeh-nayyeh.webp",
-  "autor": "Bazel",
-  "licencia": "CC BY-SA 3.0",
-  "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
-  "fuente": "https://theunitools.com/recipes/kibbeh-nayyeh.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "ghormeh-sabzi": {
   "receta": "Ghormeh sabzi",
@@ -699,7 +726,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/ghormeh-sabzi.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "tahdig": {
   "receta": "Tahdig",
@@ -708,7 +736,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/tahdig.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "plov-uzbekskiy": {
   "receta": "Uzbek plov",
@@ -717,7 +746,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/plov-uzbekskiy.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "samsa": {
   "receta": "Samsa",
@@ -726,7 +756,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/samsa.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "clam-chowder": {
   "receta": "New England clam chowder",
@@ -735,7 +766,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/clam-chowder.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "buffalo-wings": {
   "receta": "Buffalo wings",
@@ -744,7 +776,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/buffalo-wings.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "pizza-margherita": {
   "receta": "Pizza margherita",
@@ -753,7 +786,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/pizza-margherita.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "palak-paneer": {
   "receta": "Palak paneer",
@@ -762,7 +796,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/palak-paneer.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "samosa": {
   "receta": "Samosa",
@@ -771,7 +806,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/samosa.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "jiaozi": {
   "receta": "Jiaozi dumplings",
@@ -780,7 +816,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/jiaozi.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "yangzhou-fried-rice": {
   "receta": "Yangzhou fried rice",
@@ -789,7 +826,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/yangzhou-fried-rice.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "chiles-en-nogada": {
   "receta": "Chiles rellenos",
@@ -798,7 +836,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/chiles-en-nogada.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "pozole-rojo": {
   "receta": "Pozole rojo",
@@ -807,7 +846,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/pozole-rojo.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "nihari": {
   "receta": "Nihari",
@@ -816,7 +856,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/nihari.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "chapli-kebab": {
   "receta": "Chapli kebab",
@@ -825,7 +866,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/chapli-kebab.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "laksa-lemak": {
   "receta": "Laksa lemak",
@@ -834,7 +876,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/laksa-lemak.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "stamppot": {
   "receta": "Stamppot",
@@ -843,7 +886,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/stamppot.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "poffertjes": {
   "receta": "Poffertjes",
@@ -852,7 +896,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/poffertjes.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "doro-wat": {
   "receta": "Doro wat",
@@ -861,7 +906,8 @@
   "licencia": "Public domain",
   "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
   "fuente": "https://theunitools.com/recipes/doro-wat.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "ropa-vieja": {
   "receta": "Ropa vieja",
@@ -870,7 +916,8 @@
   "licencia": "Public domain",
   "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
   "fuente": "https://theunitools.com/recipes/ropa-vieja.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "moros-y-cristianos": {
   "receta": "Moros y cristianos",
@@ -879,7 +926,8 @@
   "licencia": "Public domain",
   "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
   "fuente": "https://theunitools.com/recipes/moros-y-cristianos.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "jerk-chicken": {
   "receta": "Jerk chicken",
@@ -888,7 +936,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/jerk-chicken.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "ackee-and-saltfish": {
   "receta": "Ackee and saltfish",
@@ -897,7 +946,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/ackee-and-saltfish.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "jollof-rice": {
   "receta": "Jollof rice",
@@ -906,7 +956,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/jollof-rice.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "suya": {
   "receta": "Suya",
@@ -915,16 +966,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/suya.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
- },
- "arepas": {
-  "receta": "Arepas",
-  "archivo": "arepas.webp",
-  "autor": "David Adam Kess",
-  "licencia": "CC BY-SA 4.0",
-  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "fuente": "https://theunitools.com/recipes/arepas.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "ajiaco-bogotano": {
   "receta": "Ajiaco bogotano",
@@ -933,7 +976,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/ajiaco-bogotano.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "quiche-lorraine": {
   "receta": "Quiche lorraine",
@@ -942,16 +986,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/quiche-lorraine.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
- },
- "croissant": {
-  "receta": "Croissant",
-  "archivo": "croissant.webp",
-  "autor": "Sarah Stierch",
-  "licencia": "CC BY 4.0",
-  "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
-  "fuente": "https://theunitools.com/recipes/croissant.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "tempura": {
   "receta": "Tempura",
@@ -960,7 +996,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/tempura.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "okonomiyaki": {
   "receta": "Okonomiyaki",
@@ -969,7 +1006,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/okonomiyaki.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "lahmacun": {
   "receta": "Lahmacun",
@@ -978,7 +1016,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/lahmacun.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "baklava": {
   "receta": "Baklava",
@@ -987,7 +1026,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/baklava.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "spanakopita": {
   "receta": "Spanakopita",
@@ -996,7 +1036,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/spanakopita.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "patatas-bravas": {
   "receta": "Patatas bravas",
@@ -1005,7 +1046,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/patatas-bravas.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "momo": {
   "receta": "Momo",
@@ -1014,7 +1056,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/momo.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "dal-bhat": {
   "receta": "Dal bhat",
@@ -1023,7 +1066,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/dal-bhat.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kottu-roti": {
   "receta": "Kottu roti",
@@ -1032,7 +1076,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/kottu-roti.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "pol-sambol": {
   "receta": "Pol sambol",
@@ -1041,7 +1086,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/pol-sambol.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "cevapi": {
   "receta": "Ćevapi",
@@ -1050,7 +1096,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/cevapi.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "ajvar": {
   "receta": "Ajvar",
@@ -1059,7 +1106,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/ajvar.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "frikadeller": {
   "receta": "Frikadeller",
@@ -1068,7 +1116,8 @@
   "licencia": "CC BY 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by/3.0/",
   "fuente": "https://theunitools.com/recipes/frikadeller.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "smorrebrod": {
   "receta": "Smørrebrød",
@@ -1077,7 +1126,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/smorrebrod.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "sarmale": {
   "receta": "Sarmale",
@@ -1086,7 +1136,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/sarmale.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "mamaliga": {
   "receta": "Mămăligă",
@@ -1095,7 +1146,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/mamaliga.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "shopska-salata": {
   "receta": "Shopska salad",
@@ -1104,7 +1156,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/shopska-salata.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "banitsa": {
   "receta": "Banitsa",
@@ -1113,7 +1166,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/banitsa.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "lohikeitto": {
   "receta": "Lohikeitto",
@@ -1122,7 +1176,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/lohikeitto.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "irish-stew": {
   "receta": "Irish stew",
@@ -1131,7 +1186,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/irish-stew.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "soda-bread": {
   "receta": "Soda bread",
@@ -1140,7 +1196,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/soda-bread.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "crni-rizot": {
   "receta": "Black risotto",
@@ -1149,7 +1206,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/crni-rizot.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "zagorski-strukli": {
   "receta": "Zagorje štrukli",
@@ -1158,7 +1216,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/zagorski-strukli.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "farikal": {
   "receta": "Fårikål",
@@ -1167,7 +1226,8 @@
   "licencia": "CC BY 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by/3.0/",
   "fuente": "https://theunitools.com/recipes/farikal.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "moules-marinieres": {
   "receta": "Moules marinières",
@@ -1176,7 +1236,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/moules-marinieres.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "carbonade-flamande": {
   "receta": "Carbonade flamande",
@@ -1185,7 +1246,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/carbonade-flamande.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "fondue-moitie-moitie": {
   "receta": "Cheese fondue",
@@ -1194,7 +1256,8 @@
   "licencia": "Public domain",
   "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
   "fuente": "https://theunitools.com/recipes/fondue-moitie-moitie.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "roesti": {
   "receta": "Rösti",
@@ -1203,7 +1266,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/roesti.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "ghapama": {
   "receta": "Ghapama",
@@ -1212,7 +1276,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/ghapama.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "spas": {
   "receta": "Spas",
@@ -1221,7 +1286,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/spas.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "shah-plov": {
   "receta": "Shah plov",
@@ -1230,7 +1296,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/shah-plov.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kufta-bozbash": {
   "receta": "Kufta bozbash",
@@ -1239,7 +1306,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/kufta-bozbash.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "beshbarmak": {
   "receta": "Beshbarmak",
@@ -1248,7 +1316,8 @@
   "licencia": "CC BY 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by/3.0/",
   "fuente": "https://theunitools.com/recipes/beshbarmak.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "baursaki": {
   "receta": "Baursak",
@@ -1257,7 +1326,8 @@
   "licencia": "Public domain",
   "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
   "fuente": "https://theunitools.com/recipes/baursaki.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "bryndzove-halusky": {
   "receta": "Bryndzové halušky",
@@ -1266,7 +1336,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/bryndzove-halusky.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kapustnica": {
   "receta": "Kapustnica",
@@ -1275,7 +1346,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/kapustnica.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "pastel-de-choclo": {
   "receta": "Pastel de choclo",
@@ -1284,7 +1356,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/pastel-de-choclo.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "empanadas-de-pino": {
   "receta": "Empanadas de pino",
@@ -1293,7 +1366,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/empanadas-de-pino.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "pabellon-criollo": {
   "receta": "Pabellón criollo",
@@ -1302,7 +1376,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/pabellon-criollo.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "cachapas": {
   "receta": "Cachapas",
@@ -1311,16 +1386,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/cachapas.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
- },
- "saltenas": {
-  "receta": "Salteñas",
-  "archivo": "saltenas.webp",
-  "autor": "Francesc Fort",
-  "licencia": "CC BY-SA 4.0",
-  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "fuente": "https://theunitools.com/recipes/saltenas.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "silpancho": {
   "receta": "Silpancho",
@@ -1329,7 +1396,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/silpancho.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "encebollado": {
   "receta": "Encebollado",
@@ -1338,7 +1406,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/encebollado.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "llapingachos": {
   "receta": "Llapingachos",
@@ -1347,7 +1416,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/llapingachos.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "masgouf": {
   "receta": "Masgouf",
@@ -1356,7 +1426,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/masgouf.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "dolma-iraqi": {
   "receta": "Iraqi dolma",
@@ -1365,7 +1436,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/dolma-iraqi.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "mansaf": {
   "receta": "Mansaf",
@@ -1374,7 +1446,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/mansaf.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "maqluba": {
   "receta": "Maqluba",
@@ -1383,7 +1456,8 @@
   "licencia": "Public domain",
   "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
   "fuente": "https://theunitools.com/recipes/maqluba.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "brik": {
   "receta": "Brik",
@@ -1392,7 +1466,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/brik.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "shakshuka-tunisienne": {
   "receta": "Tunisian lablabi",
@@ -1401,7 +1476,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/shakshuka-tunisienne.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "couscous-algerien": {
   "receta": "Algerian couscous",
@@ -1410,7 +1486,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/couscous-algerien.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "chorba-frik": {
   "receta": "Chorba frik",
@@ -1419,7 +1496,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/chorba-frik.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "cepelinai": {
   "receta": "Cepelinai",
@@ -1428,7 +1506,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/cepelinai.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "saltibarsciai": {
   "receta": "Šaltibarščiai",
@@ -1437,7 +1516,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/saltibarsciai.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "mulgipuder": {
   "receta": "Mulgipuder",
@@ -1446,7 +1526,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/mulgipuder.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kama": {
   "receta": "Kama",
@@ -1455,7 +1536,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/kama.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "draniki": {
   "receta": "Draniki",
@@ -1464,7 +1546,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/draniki.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "mohinga": {
   "receta": "Mohinga",
@@ -1473,7 +1556,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/mohinga.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "lahpet-thoke": {
   "receta": "Lahpet thoke",
@@ -1482,7 +1566,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/lahpet-thoke.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "fish-amok": {
   "receta": "Fish amok",
@@ -1491,7 +1576,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/fish-amok.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "lok-lak": {
   "receta": "Lok lak",
@@ -1500,7 +1586,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/lok-lak.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "hainanese-chicken-rice": {
   "receta": "Hainanese chicken rice",
@@ -1509,7 +1596,8 @@
   "licencia": "CC BY 2.5",
   "url_licencia": "https://creativecommons.org/licenses/by/2.5/",
   "fuente": "https://theunitools.com/recipes/hainanese-chicken-rice.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "chilli-crab": {
   "receta": "Chilli crab",
@@ -1518,7 +1606,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/chilli-crab.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "lu-rou-fan": {
   "receta": "Lu rou fan",
@@ -1527,7 +1616,8 @@
   "licencia": "CC BY-SA 2.5",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.5/",
   "fuente": "https://theunitools.com/recipes/lu-rou-fan.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "beef-noodle-soup-taiwan": {
   "receta": "Taiwanese beef noodle soup",
@@ -1536,7 +1626,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/beef-noodle-soup-taiwan.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "nyama-choma": {
   "receta": "Nyama choma",
@@ -1545,16 +1636,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/nyama-choma.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
- },
- "sukuma-wiki": {
-  "receta": "Sukuma wiki",
-  "archivo": "sukuma-wiki.webp",
-  "autor": "Nana Pearls",
-  "licencia": "CC0",
-  "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "fuente": "https://theunitools.com/recipes/sukuma-wiki.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "waakye": {
   "receta": "Waakye",
@@ -1563,7 +1646,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/waakye.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "banku-with-tilapia": {
   "receta": "Banku with tilapia",
@@ -1572,7 +1656,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/banku-with-tilapia.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "thieboudienne": {
   "receta": "Thieboudienne",
@@ -1581,7 +1666,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/thieboudienne.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "yassa-poulet": {
   "receta": "Chicken yassa",
@@ -1590,7 +1676,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/yassa-poulet.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "dudosa"
  },
  "bobotie": {
   "receta": "Bobotie",
@@ -1599,7 +1686,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/bobotie.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "chakalaka": {
   "receta": "Chakalaka",
@@ -1608,7 +1696,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/chakalaka.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kjotsupa": {
   "receta": "Kjötsúpa",
@@ -1617,7 +1706,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/kjotsupa.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "potica": {
   "receta": "Potica",
@@ -1626,7 +1716,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/potica.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "jota": {
   "receta": "Jota",
@@ -1635,7 +1726,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/jota.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "bosanski-lonac": {
   "receta": "Bosanski lonac",
@@ -1644,7 +1736,8 @@
   "licencia": "Public domain",
   "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
   "fuente": "https://theunitools.com/recipes/bosanski-lonac.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "burek-bosanski": {
   "receta": "Bosnian burek",
@@ -1653,7 +1746,8 @@
   "licencia": "CC BY-SA 2.5",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.5/",
   "fuente": "https://theunitools.com/recipes/burek-bosanski.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "tavce-gravce": {
   "receta": "Tavče gravče",
@@ -1662,7 +1756,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/tavce-gravce.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "selsko-meso": {
   "receta": "Selsko meso",
@@ -1671,7 +1766,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/selsko-meso.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "lamingtons": {
   "receta": "Lamingtons",
@@ -1680,7 +1776,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/lamingtons.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "pavlova": {
   "receta": "Pavlova",
@@ -1689,7 +1786,8 @@
   "licencia": "Public domain",
   "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
   "fuente": "https://theunitools.com/recipes/pavlova.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "hangi-style-chicken": {
   "receta": "Hāngī-style chicken",
@@ -1698,7 +1796,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/hangi-style-chicken.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "poutine": {
   "receta": "Poutine",
@@ -1707,16 +1806,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/poutine.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
- },
- "tourtiere": {
-  "receta": "Tourtière",
-  "archivo": "tourtiere.webp",
-  "autor": "St. Lawrence restaurant",
-  "licencia": "CC BY-SA 4.0",
-  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "fuente": "https://theunitools.com/recipes/tourtiere.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "gallo-pinto": {
   "receta": "Gallo pinto",
@@ -1725,7 +1816,8 @@
   "licencia": "CC BY 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by/3.0/",
   "fuente": "https://theunitools.com/recipes/gallo-pinto.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "casado": {
   "receta": "Casado",
@@ -1734,7 +1826,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/casado.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "buuz": {
   "receta": "Buuz",
@@ -1743,7 +1836,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/buuz.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "tsuivan": {
   "receta": "Tsuivan",
@@ -1752,7 +1846,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/tsuivan.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "beshbarmak-kyrgyz": {
   "receta": "Kyrgyz beshbarmak",
@@ -1761,7 +1856,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/beshbarmak-kyrgyz.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "lagman": {
   "receta": "Lagman",
@@ -1770,7 +1866,8 @@
   "licencia": "CC BY 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
   "fuente": "https://theunitools.com/recipes/lagman.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kurutob": {
   "receta": "Qurutob",
@@ -1779,7 +1876,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/kurutob.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "oshi-plov-tajik": {
   "receta": "Tajik oshi palav",
@@ -1788,7 +1886,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/oshi-plov-tajik.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kabuli-pulao": {
   "receta": "Kabuli pulao",
@@ -1797,7 +1896,8 @@
   "licencia": "CC BY-SA 1.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/1.0/",
   "fuente": "https://theunitools.com/recipes/kabuli-pulao.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "mantu-afghan": {
   "receta": "Afghan mantu",
@@ -1806,7 +1906,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/mantu-afghan.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "fattoush": {
   "receta": "Fattoush",
@@ -1815,7 +1916,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/fattoush.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "zanzibar-pilau": {
   "receta": "Zanzibar pilau",
@@ -1824,7 +1926,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/zanzibar-pilau.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "shorshe-ilish": {
   "receta": "Shorshe ilish",
@@ -1833,7 +1936,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/shorshe-ilish.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "bhuna-khichuri": {
   "receta": "Bhuna khichuri",
@@ -1842,7 +1946,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/bhuna-khichuri.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "larb-lao": {
   "receta": "Larb",
@@ -1851,7 +1956,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/larb-lao.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "tam-mak-hoong": {
   "receta": "Tam mak hoong",
@@ -1860,7 +1966,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/tam-mak-hoong.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "souvla": {
   "receta": "Souvla",
@@ -1869,7 +1976,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/souvla.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "maltese-rabbit-stew": {
   "receta": "Maltese rabbit stew",
@@ -1878,7 +1986,8 @@
   "licencia": "CC BY 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by/3.0/",
   "fuente": "https://theunitools.com/recipes/maltese-rabbit-stew.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "pastizzi": {
   "receta": "Pastizzi",
@@ -1887,7 +1996,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/pastizzi.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "chivito": {
   "receta": "Chivito",
@@ -1896,7 +2006,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/chivito.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "pepian": {
   "receta": "Pepián",
@@ -1905,7 +2016,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/pepian.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "tamales-guatemaltecos": {
   "receta": "Guatemalan tamales",
@@ -1914,7 +2026,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/tamales-guatemaltecos.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "sancocho-dominicano": {
   "receta": "Dominican sancocho",
@@ -1923,7 +2036,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/sancocho-dominicano.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "callaloo": {
   "receta": "Callaloo",
@@ -1932,7 +2046,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/callaloo.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "tave-kosi": {
   "receta": "Tavë kosi",
@@ -1941,7 +2056,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/tave-kosi.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "byrek-me-spinaq": {
   "receta": "Byrek me spinaq",
@@ -1950,7 +2066,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/byrek-me-spinaq.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "placinta": {
   "receta": "Plăcintă",
@@ -1959,16 +2076,8 @@
   "licencia": "Public domain",
   "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
   "fuente": "https://theunitools.com/recipes/placinta.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
- },
- "judd-mat-gaardebounen": {
-  "receta": "Judd mat Gaardebounen",
-  "archivo": "judd-mat-gaardebounen.webp",
-  "autor": "Jpatokal",
-  "licencia": "CC BY-SA 3.0",
-  "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
-  "fuente": "https://theunitools.com/recipes/judd-mat-gaardebounen.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kabsa": {
   "receta": "Kabsa",
@@ -1977,7 +2086,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/kabsa.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "saltah": {
   "receta": "Saltah",
@@ -1986,7 +2096,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/saltah.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "bint-al-sahn": {
   "receta": "Bint al-sahn",
@@ -1995,7 +2106,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/bint-al-sahn.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "ndole": {
   "receta": "Ndolé",
@@ -2004,7 +2116,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/ndole.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "poulet-dg": {
   "receta": "Poulet DG",
@@ -2013,7 +2126,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/poulet-dg.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "attieke-poisson": {
   "receta": "Attiéké with fish",
@@ -2022,7 +2136,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/attieke-poisson.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kedjenou": {
   "receta": "Kedjenou",
@@ -2031,7 +2146,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/kedjenou.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "frango-piri-piri": {
   "receta": "Piri-piri chicken",
@@ -2040,7 +2156,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/frango-piri-piri.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "romazava": {
   "receta": "Romazava",
@@ -2049,7 +2166,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/romazava.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "ravitoto": {
   "receta": "Ravitoto",
@@ -2058,7 +2176,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/ravitoto.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "baleadas": {
   "receta": "Baleadas",
@@ -2067,7 +2186,8 @@
   "licencia": "CC BY 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
   "fuente": "https://theunitools.com/recipes/baleadas.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "sopa-de-caracol": {
   "receta": "Conch soup",
@@ -2076,7 +2196,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/sopa-de-caracol.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "gallo-pinto-nicaraguense": {
   "receta": "Nicaraguan gallo pinto",
@@ -2085,7 +2206,8 @@
   "licencia": "CC BY 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
   "fuente": "https://theunitools.com/recipes/gallo-pinto-nicaraguense.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "nacatamal": {
   "receta": "Nacatamal",
@@ -2094,7 +2216,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/nacatamal.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "ropa-vieja-panamena": {
   "receta": "Panamanian ropa vieja",
@@ -2103,7 +2226,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/ropa-vieja-panamena.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "sopa-paraguaya": {
   "receta": "Sopa paraguaya",
@@ -2112,7 +2236,8 @@
   "licencia": "Public domain",
   "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
   "fuente": "https://theunitools.com/recipes/sopa-paraguaya.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "chipa": {
   "receta": "Chipa",
@@ -2121,7 +2246,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/chipa.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "flia": {
   "receta": "Flia",
@@ -2130,7 +2256,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/flia.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "tave-elbasani": {
   "receta": "Tavë Elbasani",
@@ -2139,7 +2266,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/tave-elbasani.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kacamak": {
   "receta": "Kačamak",
@@ -2148,7 +2276,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/kacamak.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "ema-datshi": {
   "receta": "Ema datshi",
@@ -2157,7 +2286,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/ema-datshi.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "dudosa"
  },
  "mas-huni": {
   "receta": "Mas huni",
@@ -2166,16 +2296,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/mas-huni.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
- },
- "rolex-uganda": {
-  "receta": "Rolex",
-  "archivo": "rolex-uganda.webp",
-  "autor": "Zahara5555",
-  "licencia": "CC BY-SA 4.0",
-  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "fuente": "https://theunitools.com/recipes/rolex-uganda.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "poulet-moambe": {
   "receta": "Poulet moambé",
@@ -2184,16 +2306,8 @@
   "licencia": "CC BY 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by/3.0/",
   "fuente": "https://theunitools.com/recipes/poulet-moambe.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
- },
- "liboke-de-poisson": {
-  "receta": "Liboke de poisson",
-  "archivo": "liboke-de-poisson.webp",
-  "autor": "T.K. Naliaka",
-  "licencia": "CC BY-SA 4.0",
-  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "fuente": "https://theunitools.com/recipes/liboke-de-poisson.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "tigadegena": {
   "receta": "Tigadegena",
@@ -2202,7 +2316,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/tigadegena.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "osso-buco-alla-milanese": {
   "receta": "Osso buco alla milanese",
@@ -2211,7 +2326,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/osso-buco-alla-milanese.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "rogan-josh": {
   "receta": "Rogan josh",
@@ -2220,7 +2336,8 @@
   "licencia": "CC BY 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by/3.0/",
   "fuente": "https://theunitools.com/recipes/rogan-josh.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "masala-dosa": {
   "receta": "Masala dosa",
@@ -2229,7 +2346,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/masala-dosa.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "bouillabaisse": {
   "receta": "Bouillabaisse",
@@ -2238,7 +2356,8 @@
   "licencia": "CC BY 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by/3.0/",
   "fuente": "https://theunitools.com/recipes/bouillabaisse.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "nikujaga": {
   "receta": "Nikujaga",
@@ -2247,7 +2366,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/nikujaga.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "mole-poblano": {
   "receta": "Mole poblano",
@@ -2256,7 +2376,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/mole-poblano.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "iskender-kebab": {
   "receta": "İskender kebab",
@@ -2265,7 +2386,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/iskender-kebab.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "manti-turkish": {
   "receta": "Turkish mantı",
@@ -2274,7 +2396,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/manti-turkish.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "fabada-asturiana": {
   "receta": "Fabada asturiana",
@@ -2283,7 +2406,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/fabada-asturiana.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "pulpo-a-feira": {
   "receta": "Pulpo a feira",
@@ -2292,7 +2416,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/pulpo-a-feira.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "khao-soi": {
   "receta": "Khao soi",
@@ -2301,7 +2426,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/khao-soi.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "massaman-curry": {
   "receta": "Massaman curry",
@@ -2310,7 +2436,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/massaman-curry.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "gemista": {
   "receta": "Gemista",
@@ -2319,7 +2446,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/gemista.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "avgolemono": {
   "receta": "Avgolemono",
@@ -2328,7 +2456,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/avgolemono.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "pelmeni": {
   "receta": "Pelmeni",
@@ -2337,7 +2466,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/pelmeni.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "beef-stroganoff": {
   "receta": "Beef Stroganoff",
@@ -2346,7 +2476,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/beef-stroganoff.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "schweinshaxe": {
   "receta": "Schweinshaxe",
@@ -2355,7 +2486,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/schweinshaxe.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "schwarzwaelder-kirschtorte": {
   "receta": "Black Forest gateau",
@@ -2364,7 +2496,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/schwarzwaelder-kirschtorte.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "pulled-pork": {
   "receta": "Pulled pork",
@@ -2373,7 +2506,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/pulled-pork.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "key-lime-pie": {
   "receta": "Key lime pie",
@@ -2382,7 +2516,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/key-lime-pie.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "bun-cha": {
   "receta": "Bún chả",
@@ -2391,7 +2526,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/bun-cha.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "goi-cuon": {
   "receta": "Gỏi cuốn",
@@ -2400,7 +2536,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/goi-cuon.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "galbijjim": {
   "receta": "Galbijjim",
@@ -2409,7 +2546,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/galbijjim.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "samgyetang": {
   "receta": "Samgyetang",
@@ -2418,7 +2556,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/samgyetang.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "roast-beef-yorkshire": {
   "receta": "Roast beef with Yorkshire pudding",
@@ -2427,7 +2566,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/roast-beef-yorkshire.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "sticky-toffee-pudding": {
   "receta": "Sticky toffee pudding",
@@ -2436,7 +2576,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/sticky-toffee-pudding.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "bigos": {
   "receta": "Bigos",
@@ -2445,7 +2586,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/bigos.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "sernik": {
   "receta": "Sernik",
@@ -2454,7 +2596,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/sernik.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "moqueca-baiana": {
   "receta": "Moqueca baiana",
@@ -2463,7 +2606,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/moqueca-baiana.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "coxinha": {
   "receta": "Coxinha",
@@ -2472,7 +2616,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/coxinha.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "aji-de-gallina": {
   "receta": "Ají de gallina",
@@ -2481,7 +2626,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/aji-de-gallina.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "causa-limena": {
   "receta": "Causa limeña",
@@ -2490,7 +2636,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/causa-limena.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "fesenjan": {
   "receta": "Fesenjan",
@@ -2499,7 +2646,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/fesenjan.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "caldo-verde": {
   "receta": "Caldo verde",
@@ -2508,7 +2656,8 @@
   "licencia": "CC BY-SA 2.5 br",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.5/",
   "fuente": "https://theunitools.com/recipes/caldo-verde.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "sardinhas-assadas": {
   "receta": "Sardinhas assadas",
@@ -2517,7 +2666,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/sardinhas-assadas.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "sate-ayam": {
   "receta": "Sate ayam",
@@ -2526,7 +2676,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/sate-ayam.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "chakhokhbili": {
   "receta": "Chakhokhbili",
@@ -2535,7 +2686,8 @@
   "licencia": "CC BY 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by/3.0/",
   "fuente": "https://theunitools.com/recipes/chakhokhbili.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "satsivi": {
   "receta": "Satsivi",
@@ -2544,7 +2696,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/satsivi.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "dudosa"
  },
  "fattet-hummus": {
   "receta": "Fattet hummus",
@@ -2553,7 +2706,8 @@
   "licencia": "CC BY 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
   "fuente": "https://theunitools.com/recipes/fattet-hummus.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "sfiha": {
   "receta": "Sfiha",
@@ -2562,7 +2716,8 @@
   "licencia": "Public domain",
   "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
   "fuente": "https://theunitools.com/recipes/sfiha.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "pastilla": {
   "receta": "Pastilla",
@@ -2571,7 +2726,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/pastilla.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "chebakia": {
   "receta": "Chebakia",
@@ -2580,7 +2736,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/chebakia.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "molokhia": {
   "receta": "Molokhia",
@@ -2589,7 +2746,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/molokhia.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "alfajores": {
   "receta": "Alfajores",
@@ -2598,7 +2756,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/alfajores.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "tafelspitz": {
   "receta": "Tafelspitz",
@@ -2607,7 +2766,8 @@
   "licencia": "CC BY-SA 2.5",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.5/",
   "fuente": "https://theunitools.com/recipes/tafelspitz.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "halaszle": {
   "receta": "Halászlé",
@@ -2616,7 +2776,8 @@
   "licencia": "CC BY-SA 2.5",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.5/",
   "fuente": "https://theunitools.com/recipes/halaszle.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "dobos-torta": {
   "receta": "Dobos torte",
@@ -2625,7 +2786,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/dobos-torta.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "vepro-knedlo-zelo": {
   "receta": "Pork with dumplings and cabbage",
@@ -2634,7 +2796,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/vepro-knedlo-zelo.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kulajda": {
   "receta": "Kulajda",
@@ -2643,7 +2806,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/kulajda.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "appelkaka": {
   "receta": "Swedish apple cake",
@@ -2652,7 +2816,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/appelkaka.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "stegt-flaesk": {
   "receta": "Stegt flæsk",
@@ -2661,7 +2826,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/stegt-flaesk.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "risalamande": {
   "receta": "Risalamande",
@@ -2670,7 +2836,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/risalamande.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "erwtensoep": {
   "receta": "Erwtensoep",
@@ -2679,7 +2846,8 @@
   "licencia": "Public domain",
   "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
   "fuente": "https://theunitools.com/recipes/erwtensoep.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "bitterballen": {
   "receta": "Bitterballen",
@@ -2688,7 +2856,8 @@
   "licencia": "Public domain",
   "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
   "fuente": "https://theunitools.com/recipes/bitterballen.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "colcannon": {
   "receta": "Colcannon",
@@ -2697,7 +2866,8 @@
   "licencia": "Public domain",
   "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
   "fuente": "https://theunitools.com/recipes/colcannon.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "gata": {
   "receta": "Gata",
@@ -2706,7 +2876,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/gata.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "nasi-lemak": {
   "receta": "Nasi lemak",
@@ -2715,7 +2886,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/nasi-lemak.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "char-kway-teow": {
   "receta": "Char kway teow",
@@ -2724,7 +2896,8 @@
   "licencia": "Public domain",
   "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
   "fuente": "https://theunitools.com/recipes/char-kway-teow.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kare-kare": {
   "receta": "Kare-kare",
@@ -2733,7 +2906,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/kare-kare.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "leche-flan": {
   "receta": "Leche flan",
@@ -2742,7 +2916,8 @@
   "licencia": "CC BY-SA 2.5",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.5/",
   "fuente": "https://theunitools.com/recipes/leche-flan.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "injera": {
   "receta": "Injera",
@@ -2751,7 +2926,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/injera.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kitfo": {
   "receta": "Kitfo",
@@ -2760,7 +2936,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/kitfo.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "puff-puff": {
   "receta": "Puff puff",
@@ -2769,7 +2946,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/puff-puff.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "arroz-con-pollo-cubano": {
   "receta": "Arroz con pollo",
@@ -2778,7 +2956,8 @@
   "licencia": "CC BY-SA 2.5",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.5/",
   "fuente": "https://theunitools.com/recipes/arroz-con-pollo-cubano.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "tostones": {
   "receta": "Tostones",
@@ -2787,7 +2966,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/tostones.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "rice-and-peas": {
   "receta": "Rice and peas",
@@ -2796,7 +2976,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/rice-and-peas.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "poronkaristys": {
   "receta": "Poronkäristys",
@@ -2805,7 +2986,8 @@
   "licencia": "Public domain",
   "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
   "fuente": "https://theunitools.com/recipes/poronkaristys.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kjottkaker": {
   "receta": "Kjøttkaker",
@@ -2814,7 +2996,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/kjottkaker.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "skolebrod": {
   "receta": "Skolebrød",
@@ -2823,7 +3006,8 @@
   "licencia": "Public domain",
   "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
   "fuente": "https://theunitools.com/recipes/skolebrod.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "waterzooi": {
   "receta": "Waterzooi",
@@ -2832,7 +3016,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/waterzooi.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "belgian-waffles": {
   "receta": "Liège waffles",
@@ -2841,7 +3026,8 @@
   "licencia": "Public domain",
   "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
   "fuente": "https://theunitools.com/recipes/belgian-waffles.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "fritule": {
   "receta": "Fritule",
@@ -2850,7 +3036,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/fritule.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "sarma-serbian": {
   "receta": "Sarma",
@@ -2859,7 +3046,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/sarma-serbian.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "ciorba-de-burta": {
   "receta": "Ciorbă de burtă",
@@ -2868,7 +3056,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/ciorba-de-burta.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "tarator": {
   "receta": "Tarator",
@@ -2877,7 +3066,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/tarator.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "hoppers": {
   "receta": "Hoppers",
@@ -2886,7 +3076,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/hoppers.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "sel-roti": {
   "receta": "Sel roti",
@@ -2895,7 +3086,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/sel-roti.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "haleem": {
   "receta": "Haleem",
@@ -2904,7 +3096,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/haleem.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "seekh-kebab": {
   "receta": "Seekh kebab",
@@ -2913,7 +3106,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/seekh-kebab.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "chapati-kenyan": {
   "receta": "Kenyan chapati",
@@ -2922,7 +3116,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/chapati-kenyan.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "mandazi": {
   "receta": "Mandazi",
@@ -2931,7 +3126,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/mandazi.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "bunny-chow": {
   "receta": "Bunny chow",
@@ -2940,7 +3136,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/bunny-chow.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "melktert": {
   "receta": "Melktert",
@@ -2949,7 +3146,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/melktert.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "bandeja-paisa": {
   "receta": "Bandeja paisa",
@@ -2958,7 +3156,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/bandeja-paisa.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "curanto-en-olla": {
   "receta": "Curanto en olla",
@@ -2967,7 +3166,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/curanto-en-olla.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "completo-italiano": {
   "receta": "Completo",
@@ -2976,7 +3176,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/completo-italiano.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "pakhlava-baku": {
   "receta": "Baku pakhlava",
@@ -2985,7 +3186,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/pakhlava-baku.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "iraqi-biryani": {
   "receta": "Iraqi biryani",
@@ -2994,7 +3196,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/iraqi-biryani.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "muhammara": {
   "receta": "Muhammara",
@@ -3003,7 +3206,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/muhammara.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "shish-barak": {
   "receta": "Shish barak",
@@ -3012,7 +3216,8 @@
   "licencia": "CC BY 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by/3.0/",
   "fuente": "https://theunitools.com/recipes/shish-barak.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "anzac-biscuits": {
   "receta": "Anzac biscuits",
@@ -3021,7 +3226,8 @@
   "licencia": "CC BY-SA 2.5",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.5/",
   "fuente": "https://theunitools.com/recipes/anzac-biscuits.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "butter-tarts": {
   "receta": "Butter tarts",
@@ -3030,7 +3236,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/butter-tarts.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "skyr-with-berries": {
   "receta": "Skyr with berries",
@@ -3039,7 +3246,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/skyr-with-berries.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "rugbraud": {
   "receta": "Icelandic rye bread",
@@ -3048,7 +3256,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/rugbraud.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "laksa-singapore": {
   "receta": "Katong laksa",
@@ -3057,7 +3266,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/laksa-singapore.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kaya-toast": {
   "receta": "Kaya toast",
@@ -3066,7 +3276,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/kaya-toast.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "gua-bao": {
   "receta": "Gua bao",
@@ -3075,7 +3286,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/gua-bao.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "pineapple-cake": {
   "receta": "Pineapple cake",
@@ -3084,7 +3296,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/pineapple-cake.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "shan-noodles": {
   "receta": "Shan noodles",
@@ -3093,7 +3306,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/shan-noodles.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "ohn-no-khao-swe": {
   "receta": "Ohn no khao swe",
@@ -3102,7 +3316,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/ohn-no-khao-swe.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "num-banh-chok": {
   "receta": "Num banh chok",
@@ -3111,7 +3326,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/num-banh-chok.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "samlor-korko": {
   "receta": "Samlor korko",
@@ -3120,7 +3336,8 @@
   "licencia": "CC0",
   "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
   "fuente": "https://theunitools.com/recipes/samlor-korko.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "torta-frita": {
   "receta": "Torta frita",
@@ -3129,7 +3346,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/torta-frita.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "buseca": {
   "receta": "Buseca",
@@ -3138,7 +3356,8 @@
   "licencia": "CC BY 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by/3.0/",
   "fuente": "https://theunitools.com/recipes/buseca.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kak-ik": {
   "receta": "Kak'ik",
@@ -3147,7 +3366,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/kak-ik.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "rellenitos": {
   "receta": "Rellenitos",
@@ -3156,7 +3376,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/rellenitos.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "habichuelas-con-dulce": {
   "receta": "Sweet cream of beans",
@@ -3165,7 +3386,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/habichuelas-con-dulce.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "trinidad-roti": {
   "receta": "Trinidad roti",
@@ -3174,16 +3396,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/trinidad-roti.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
- },
- "pelau": {
-  "receta": "Pelau",
-  "archivo": "pelau.webp",
-  "autor": "Arnold Gatilao from Oakland, CA, USA",
-  "licencia": "CC BY 2.0",
-  "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
-  "fuente": "https://theunitools.com/recipes/pelau.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "hallaca": {
   "receta": "Hallaca",
@@ -3192,7 +3406,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/hallaca.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "asado-negro": {
   "receta": "Asado negro",
@@ -3201,7 +3416,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/asado-negro.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "pique-macho": {
   "receta": "Pique macho",
@@ -3210,7 +3426,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/pique-macho.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "ceviche-ecuatoriano": {
   "receta": "Ecuadorian ceviche",
@@ -3219,7 +3436,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/ceviche-ecuatoriano.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "carimanola": {
   "receta": "Carimañola",
@@ -3228,7 +3446,8 @@
   "licencia": "CC BY 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by/3.0/",
   "fuente": "https://theunitools.com/recipes/carimanola.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "arroz-con-coco": {
   "receta": "Coconut rice",
@@ -3237,7 +3456,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/arroz-con-coco.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kugelis": {
   "receta": "Kugelis",
@@ -3246,7 +3466,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/kugelis.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "sakotis": {
   "receta": "Šakotis",
@@ -3255,7 +3476,8 @@
   "licencia": "CC BY-SA 3.0 de",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/sakotis.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "sklandrausis": {
   "receta": "Sklandrausis",
@@ -3264,7 +3486,8 @@
   "licencia": "CC BY 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by/3.0/",
   "fuente": "https://theunitools.com/recipes/sklandrausis.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "verivorst": {
   "receta": "Verivorst",
@@ -3273,7 +3496,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/verivorst.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kohuke": {
   "receta": "Kohuke",
@@ -3282,7 +3506,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/kohuke.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "sladke-buchty": {
   "receta": "Buchty",
@@ -3291,7 +3516,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/sladke-buchty.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "struklji": {
   "receta": "Štruklji",
@@ -3300,7 +3526,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/struklji.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kranjska-klobasa": {
   "receta": "Carniolan sausage",
@@ -3309,7 +3536,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/kranjska-klobasa.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "begova-corba": {
   "receta": "Begova čorba",
@@ -3318,7 +3546,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/begova-corba.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "ohridska-pastrmka": {
   "receta": "Ohrid trout",
@@ -3327,7 +3556,8 @@
   "licencia": "CC BY 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
   "fuente": "https://theunitools.com/recipes/ohridska-pastrmka.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "pastrmajlija": {
   "receta": "Pastrmajlija",
@@ -3336,7 +3566,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/pastrmajlija.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "olla-de-carne": {
   "receta": "Olla de carne",
@@ -3345,7 +3576,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/olla-de-carne.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "chorreadas": {
   "receta": "Chorreadas",
@@ -3354,7 +3586,8 @@
   "licencia": "CC BY 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by/2.0/",
   "fuente": "https://theunitools.com/recipes/chorreadas.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "vigoron": {
   "receta": "Vigorón",
@@ -3363,7 +3596,8 @@
   "licencia": "Public domain",
   "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
   "fuente": "https://theunitools.com/recipes/vigoron.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "indio-viejo": {
   "receta": "Indio viejo",
@@ -3372,7 +3606,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/indio-viejo.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "vori-vori": {
   "receta": "Vori vori",
@@ -3381,7 +3616,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/vori-vori.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "mbeju": {
   "receta": "Mbejú",
@@ -3390,7 +3626,8 @@
   "licencia": "Public domain",
   "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
   "fuente": "https://theunitools.com/recipes/mbeju.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "musakhan": {
   "receta": "Musakhan",
@@ -3399,7 +3636,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/musakhan.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "omani-halwa": {
   "receta": "Omani halwa",
@@ -3408,7 +3646,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/omani-halwa.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "zurbian": {
   "receta": "Zurbian",
@@ -3417,7 +3656,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/zurbian.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "fahsa": {
   "receta": "Fahsa",
@@ -3426,7 +3666,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/fahsa.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "dudosa"
  },
  "rechta": {
   "receta": "Rechta",
@@ -3435,7 +3676,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/rechta.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "makroud": {
   "receta": "Makroud",
@@ -3444,16 +3686,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/makroud.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
- },
- "gurasa": {
-  "receta": "Gurasa",
-  "archivo": "gurasa.webp",
-  "autor": "Zahraswaty",
-  "licencia": "CC BY-SA 4.0",
-  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "fuente": "https://theunitools.com/recipes/gurasa.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "dudosa"
  },
  "vitumbua": {
   "receta": "Vitumbua",
@@ -3462,7 +3696,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/vitumbua.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "eru": {
   "receta": "Eru",
@@ -3471,7 +3706,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/eru.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kleftiko": {
   "receta": "Kleftiko",
@@ -3480,7 +3716,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/kleftiko.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "imqaret": {
   "receta": "Imqaret",
@@ -3489,7 +3726,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/imqaret.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "dudosa"
  },
  "fergese": {
   "receta": "Fërgesë",
@@ -3498,7 +3736,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/fergese.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "ballokume": {
   "receta": "Ballokume",
@@ -3507,16 +3746,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/ballokume.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
- },
- "mucenici": {
-  "receta": "Mucenici",
-  "archivo": "mucenici.webp",
-  "autor": "Defy the wind",
-  "licencia": "Public domain",
-  "url_licencia": "https://creativecommons.org/publicdomain/mark/1.0/",
-  "fuente": "https://theunitools.com/recipes/mucenici.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "kuurdak": {
   "receta": "Kuurdak",
@@ -3525,7 +3756,8 @@
   "licencia": "CC BY-SA 2.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "https://theunitools.com/recipes/kuurdak.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "chakka": {
   "receta": "Chakka",
@@ -3534,7 +3766,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/chakka.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "khuushuur": {
   "receta": "Khuushuur",
@@ -3543,7 +3776,8 @@
   "licencia": "CC BY-SA 3.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
   "fuente": "https://theunitools.com/recipes/khuushuur.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "suutei-tsai": {
   "receta": "Suutei tsai",
@@ -3552,7 +3786,8 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/suutei-tsai.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  },
  "bolani": {
   "receta": "Bolani",
@@ -3561,6 +3796,7 @@
   "licencia": "CC BY-SA 4.0",
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
   "fuente": "https://theunitools.com/recipes/bolani.jpg",
-  "origen": "UniTools World Recipes (CC BY-SA 4.0)"
+  "origen": "UniTools World Recipes (CC BY-SA 4.0)",
+  "verificacion": "correcta"
  }
 }
