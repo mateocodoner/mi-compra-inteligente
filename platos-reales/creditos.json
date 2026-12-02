@@ -1032,5 +1032,192 @@
   "fuente": "https://commons.wikimedia.org/wiki/File:Pepito_Lomo-Ca%C3%B1a.jpg",
   "origen": "Wikimedia Commons",
   "verificacion": "correcta"
+ },
+ "muslos-horno": {
+  "receta": "Muslos de pollo al horno con patatas",
+  "archivo": "muslos-horno.webp",
+  "kb": 75.9,
+  "autor": "Juan Emilio Prades Bel",
+  "licencia": "CC BY 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Muslo_de_%22pollo_al_ast%22_con_patatas_fritas.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "bacalao-tomate": {
+  "receta": "Bacalao con tomate",
+  "archivo": "bacalao-tomate.webp",
+  "kb": 76.7,
+  "autor": "Juan Emilio Prades Bel",
+  "licencia": "CC BY 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Bacalao_con_salsa_de_tomate_(Espa%C3%B1a).jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "sopa-ajo": {
+  "receta": "Sopa de ajo",
+  "archivo": "sopa-ajo.webp",
+  "kb": 76.1,
+  "autor": "Coralma*",
+  "licencia": "CC0",
+  "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Sopa_de_Ajo.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "arroz-caldoso": {
+  "receta": "Arroz caldoso de pollo",
+  "archivo": "arroz-caldoso.webp",
+  "kb": 77.3,
+  "autor": "Juan Emilio Prades Bel",
+  "licencia": "CC BY 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Arroz_caldoso_con_costilla_de_cerdo,_pollo,_alcachofas_y_borrachitos_(habas_tiernas_con_piel).jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "arroz-horno": {
+  "receta": "Arroz al horno",
+  "archivo": "arroz-horno.webp",
+  "kb": 77.2,
+  "autor": "Juan Emilio Prades Bel",
+  "licencia": "CC BY 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Arroz_al_horno_(Valencia).jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "pure-verduras": {
+  "receta": "Puré de verduras",
+  "archivo": "pure-verduras.webp",
+  "kb": 57.9,
+  "autor": "Juan Emilio Prades Bel",
+  "licencia": "CC BY 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Pur%C3%A9_de_verduras_y_patatas_con_taquitos_de_jam%C3%B3n_serrano.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "alitas-horno": {
+  "receta": "Alitas de pollo al horno con patatas",
+  "archivo": "alitas-horno.webp",
+  "kb": 79.0,
+  "autor": "Juan Emilio Prades Bel",
+  "licencia": "CC BY 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Alitas_de_pollo_fritas_con_ajos_enteros_y_hoja_de_laurel.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "estofado-ternera": {
+  "receta": "Estofado de ternera con patatas",
+  "archivo": "estofado-ternera.webp",
+  "kb": 76.9,
+  "autor": "Juan Emilio Prades Bel",
+  "licencia": "CC BY 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Estofado_de_ternera_con_patatas_nuevas._Ragout.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "mejillones-vapor": {
+  "receta": "Mejillones al vapor con limón",
+  "archivo": "mejillones-vapor.webp",
+  "kb": 77.9,
+  "autor": "Juan Emilio Prades Bel",
+  "licencia": "CC BY 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Mejillones_al_vapor,_mejillones_media_concha,_gastronom%C3%ADa_del_Grao_de_Castell%C3%B3n.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "revuelto-setas": {
+  "receta": "Revuelto de setas y gambas",
+  "archivo": "revuelto-setas.webp",
+  "kb": 77.5,
+  "autor": "Juan Emilio Prades Bel",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Revuelto_de_setas_y_gambas,_gastronom%C3%ADa_de_Espa%C3%B1a.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "menestra": {
+  "receta": "Menestra de verduras con jamón",
+  "archivo": "menestra.webp",
+  "kb": 58.9,
+  "autor": "Juan Emilio Prades Bel",
+  "licencia": "CC BY 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Menestra_de_verduras_hervidas.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "pollo-asado-limon": {
+  "receta": "Pollo asado al limón",
+  "archivo": "pollo-asado-limon.webp",
+  "kb": 78.9,
+  "autor": "Juan Emilio Prades Bel",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Pollo_asado_al_estilo_marroqu%C3%AD.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "cordero-horno": {
+  "receta": "Chuletas de cordero con patatas",
+  "archivo": "cordero-horno.webp",
+  "kb": 78.0,
+  "autor": "Spacekid",
+  "licencia": "CC0",
+  "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Chuletas_de_cordero_con_patatas_fritas_y_pimientos_de_Padr%C3%B3n.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "boquerones-fritos": {
+  "receta": "Boquerones fritos",
+  "archivo": "boquerones-fritos.webp",
+  "kb": 79.4,
+  "autor": "Juan Emilio Prades Bel",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Boquerones_fritos,_Mercado_Municipal_de_Vinaroz.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "marmitako": {
+  "receta": "Marmitako de atún",
+  "archivo": "marmitako.webp",
+  "kb": 78.9,
+  "autor": "Juan Emilio Prades Bel",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Marmitako_de_at%C3%BAn_(Espa%C3%B1a).jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "judias-jamon": {
+  "receta": "Judías verdes con jamón y patata",
+  "archivo": "judias-jamon.webp",
+  "kb": 74.5,
+  "autor": "Juan Emilio Prades Bel",
+  "licencia": "CC BY 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Jud%C3%ADas_verdes_cocidas_salteadas_con_jam%C3%B3n_serrano.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
+ },
+ "alcachofas-jamon": {
+  "receta": "Alcachofas con jamón",
+  "archivo": "alcachofas-jamon.webp",
+  "kb": 79.1,
+  "autor": "Juan Emilio Prades Bel",
+  "licencia": "CC BY 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by/4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Alcachofas_cocidas_y_salteadas_con_jam%C3%B3n_curado.jpg",
+  "origen": "Wikimedia Commons",
+  "verificacion": "correcta"
  }
 }
