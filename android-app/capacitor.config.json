@@ -1,0 +1,8 @@
+{
+  "appId": "com.mateocodoner.micompra",
+  "appName": "Mi Compra Inteligente",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "backgroundColor": "#F8F3E6", "allowMixedContent": false },
+  "plugins": { "SplashScreen": { "launchShowDuration": 0 } }
+}
