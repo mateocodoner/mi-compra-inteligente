@@ -1,0 +1,1612 @@
+[
+ {
+  "slug": "lentejas",
+  "nombre": "Lentejas guisadas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "garbanzos-guiso",
+  "nombre": "Garbanzos guisados",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "arroz-pollo",
+  "nombre": "Arroz con pollo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "arroz-verduras",
+  "nombre": "Arroz con verduras y huevo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pasta-atun",
+  "nombre": "Macarrones con atún y tomate",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "espaguetis",
+  "nombre": "Espaguetis con tomate y queso",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "merluza-horno",
+  "nombre": "Merluza al horno con patatas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "albondigas",
+  "nombre": "Albóndigas en salsa de tomate",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "muslos-horno",
+  "nombre": "Muslos de pollo al horno con patatas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "lomo-judias",
+  "nombre": "Lomo a la plancha con judías verdes",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "tortilla-patata",
+  "nombre": "Tortilla de patata",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "tortilla-calabacin",
+  "nombre": "Tortilla de calabacín con pan",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "ensalada-garbanzos",
+  "nombre": "Ensalada de garbanzos y huevo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "ensalada-atun",
+  "nombre": "Ensalada mixta con atún",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "fajitas",
+  "nombre": "Fajitas de pollo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "sopa-verduras",
+  "nombre": "Sopa de verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "crema-calabacin",
+  "nombre": "Crema de calabacín",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "mini-pizzas",
+  "nombre": "Mini pizzas de pan",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "brocoli-patata",
+  "nombre": "Brócoli con patata y huevo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pisto",
+  "nombre": "Pisto con huevo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "sopa-fideos",
+  "nombre": "Sopa de fideos con pollo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pavo-ensalada",
+  "nombre": "Pavo a la plancha con ensalada",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "salchichas-tomate",
+  "nombre": "Salchichas con tomate y arroz",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "lentejas-chorizo",
+  "nombre": "Lentejas con chorizo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "alubias-verduras",
+  "nombre": "Alubias blancas con verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "patatas-riojana",
+  "nombre": "Patatas a la riojana",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "garbanzos-espinacas",
+  "nombre": "Garbanzos con espinacas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "bacalao-tomate",
+  "nombre": "Bacalao con tomate",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "berenjenas-rellenas",
+  "nombre": "Berenjenas rellenas de carne",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "macarrones-bolonesa",
+  "nombre": "Macarrones a la boloñesa",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "espaguetis-nata",
+  "nombre": "Espaguetis con nata y champiñones",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "ensalada-pasta",
+  "nombre": "Ensalada de pasta",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pollo-champi",
+  "nombre": "Muslos de pollo en salsa con champiñones",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "merluza-verde",
+  "nombre": "Merluza en salsa verde con patatas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "arroz-cubana",
+  "nombre": "Arroz a la cubana",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "wok-verduras",
+  "nombre": "Wok de verduras con arroz",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "crema-zanahoria",
+  "nombre": "Crema de zanahoria",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "revuelto-espinacas",
+  "nombre": "Revuelto de espinacas y champiñón",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "huevos-rotos",
+  "nombre": "Huevos rotos con patatas y chorizo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "hamburguesas",
+  "nombre": "Hamburguesas caseras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pizza-casera",
+  "nombre": "Pizza margarita casera",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "quesadillas",
+  "nombre": "Quesadillas de pollo y queso",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "macarrones-chorizo",
+  "nombre": "Macarrones con chorizo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "carbonara",
+  "nombre": "Espaguetis a la carbonara",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "espaguetis-ajo",
+  "nombre": "Espaguetis al ajo y aceite",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pasta-pesto",
+  "nombre": "Macarrones al pesto",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "lasana",
+  "nombre": "Lasaña de carne",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pasta-verduras",
+  "nombre": "Espaguetis con verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "sopa-ajo",
+  "nombre": "Sopa de ajo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "sopa-cocido",
+  "nombre": "Sopa de cocido",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "crema-calabaza",
+  "nombre": "Crema de calabaza",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "crema-puerros",
+  "nombre": "Crema de puerros",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "crema-champi",
+  "nombre": "Crema de champiñones",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "sopa-pescado",
+  "nombre": "Sopa de pescado",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "paella-pollo",
+  "nombre": "Paella de pollo y verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "risotto",
+  "nombre": "Risotto de champiñones",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "tres-delicias",
+  "nombre": "Arroz tres delicias",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "arroz-caldoso",
+  "nombre": "Arroz caldoso de pollo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "arroz-horno",
+  "nombre": "Arroz al horno",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "fideua",
+  "nombre": "Fideuá de langostinos",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "paella-marisco",
+  "nombre": "Paella de marisco",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "crema-brocoli",
+  "nombre": "Crema de brócoli",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pure-verduras",
+  "nombre": "Puré de verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "tostas-aguacate",
+  "nombre": "Tostas de aguacate y huevo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "ensalada-aguacate",
+  "nombre": "Ensalada de aguacate, cherry y queso fresco",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "bowl-quinoa",
+  "nombre": "Bowl de quinoa con aguacate y garbanzos",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "alitas-horno",
+  "nombre": "Alitas de pollo al horno con patatas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "dorada-horno",
+  "nombre": "Dorada al horno con patatas panadera",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "entrecot-pimientos",
+  "nombre": "Entrecot con patatas y pimientos",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "salmon-horno",
+  "nombre": "Salmón al horno con verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "solomillo-champi",
+  "nombre": "Solomillo con champiñones y patatas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "arroz-langostinos",
+  "nombre": "Arroz con langostinos",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "tosta-jamon",
+  "nombre": "Tomate con jamón ibérico y manchego",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pollo-ajillo",
+  "nombre": "Pollo al ajillo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pollo-curry",
+  "nombre": "Pollo al curry con arroz",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pollo-limon",
+  "nombre": "Pollo al limón",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pollo-horno-verduras",
+  "nombre": "Pollo al horno con verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pollo-agridulce",
+  "nombre": "Pollo agridulce con arroz",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pollo-mostaza",
+  "nombre": "Pollo a la mostaza",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pollo-champinones",
+  "nombre": "Pollo con champiñones y nata",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pollo-cerveza",
+  "nombre": "Pollo a la cerveza",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pollo-tikka",
+  "nombre": "Pollo tikka masala",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pechuga-empanada",
+  "nombre": "Pechuga empanada con ensalada",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "tacos-pollo",
+  "nombre": "Tacos de pollo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "lomo-pimientos",
+  "nombre": "Lomo con pimientos",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "lomo-salsa",
+  "nombre": "Lomo en salsa",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "solomillo-mostaza",
+  "nombre": "Solomillo a la mostaza",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "costillas-horno",
+  "nombre": "Costillas al horno con patatas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "carrilleras-vino",
+  "nombre": "Carne guisada al vino tinto",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "estofado-ternera",
+  "nombre": "Estofado de ternera con patatas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "ternera-verduras",
+  "nombre": "Ternera salteada con verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "filetes-rusos",
+  "nombre": "Filetes rusos con tomate",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "chili-carne",
+  "nombre": "Chili con carne",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pastel-carne",
+  "nombre": "Pastel de carne y puré",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "canelones",
+  "nombre": "Canelones de carne",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "empanada-atun",
+  "nombre": "Empanada de atún",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "salchichas-vino",
+  "nombre": "Salchichas al vino blanco",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "hamburguesa-completa",
+  "nombre": "Hamburguesa completa con huevo y bacon",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "fabada",
+  "nombre": "Fabada",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "cocido-madrileno",
+  "nombre": "Cocido completo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "potaje-garbanzos",
+  "nombre": "Potaje de garbanzos con espinacas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "garbanzos-chorizo",
+  "nombre": "Garbanzos con chorizo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "curry-garbanzos",
+  "nombre": "Curry de garbanzos y espinacas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "lentejas-verduras",
+  "nombre": "Lentejas con verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "ensalada-lentejas",
+  "nombre": "Ensalada de lentejas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "hummus-crudites",
+  "nombre": "Hummus casero con verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "merluza-romana",
+  "nombre": "Merluza a la romana con ensalada",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "bacalao-vizcaina",
+  "nombre": "Bacalao a la vizcaína",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "bacalao-pisto",
+  "nombre": "Bacalao con pisto",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "salmon-plancha",
+  "nombre": "Salmón a la plancha con arroz",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "salmon-nata",
+  "nombre": "Salmón en salsa de nata",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "salmon-teriyaki",
+  "nombre": "Salmón con soja y miel",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "sardinas-plancha",
+  "nombre": "Sardinas a la plancha con ensalada",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "mejillones-vapor",
+  "nombre": "Mejillones al vapor con limón",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "gambas-ajillo",
+  "nombre": "Langostinos al ajillo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "atun-encebollado",
+  "nombre": "Atún encebollado",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "tortilla-espinacas",
+  "nombre": "Tortilla de espinacas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "huevos-flamenca",
+  "nombre": "Huevos a la flamenca",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "shakshuka",
+  "nombre": "Shakshuka (huevos en salsa de tomate)",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "revuelto-setas",
+  "nombre": "Revuelto de setas y gambas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "huevos-patatas-pimientos",
+  "nombre": "Huevos con patatas a lo pobre",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "gazpacho-casero",
+  "nombre": "Gazpacho casero",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "salmorejo",
+  "nombre": "Salmorejo con huevo y jamón",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "crema-verduras",
+  "nombre": "Crema de verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "crema-espinacas",
+  "nombre": "Crema de espinacas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "crema-esparragos",
+  "nombre": "Crema de espárragos verdes",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "sopa-castellana",
+  "nombre": "Sopa castellana",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "sopa-cebolla",
+  "nombre": "Sopa de cebolla gratinada",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "sopa-pollo-verduras",
+  "nombre": "Sopa de pollo con verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "ensalada-cesar",
+  "nombre": "Ensalada césar con pollo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "ensaladilla-rusa",
+  "nombre": "Ensaladilla rusa",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "ensalada-arroz",
+  "nombre": "Ensalada de arroz",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "ensalada-quinoa",
+  "nombre": "Ensalada de quinoa",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "ensalada-caprese",
+  "nombre": "Ensalada caprese",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "ensalada-patata",
+  "nombre": "Ensalada de patata con huevo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "ensalada-cabra",
+  "nombre": "Ensalada de queso de cabra y nueces",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "ensalada-pollo",
+  "nombre": "Ensalada templada de pollo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pimientos-asados",
+  "nombre": "Ensalada de pimientos asados con atún",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pasta-gambas",
+  "nombre": "Espaguetis con langostinos y ajo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pasta-espinacas",
+  "nombre": "Macarrones con espinacas y queso",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pasta-setas",
+  "nombre": "Tallarines con setas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pasta-pollo",
+  "nombre": "Pasta con pollo y verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pasta-salmon",
+  "nombre": "Tallarines con salmón y nata",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pasta-cuatro-quesos",
+  "nombre": "Macarrones a los cuatro quesos",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "macarrones-gratinados",
+  "nombre": "Macarrones gratinados",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "espaguetis-atun",
+  "nombre": "Espaguetis con atún y aceitunas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pasta-brocoli",
+  "nombre": "Pasta con brócoli y ajo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "lasana-verduras",
+  "nombre": "Lasaña de verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "lasana-atun",
+  "nombre": "Lasaña de atún",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pasta-alfredo",
+  "nombre": "Tallarines Alfredo con pollo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "paella-mixta",
+  "nombre": "Paella mixta",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "paella-verduras",
+  "nombre": "Paella de verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "arroz-costillas",
+  "nombre": "Arroz con costillas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "arroz-meloso-setas",
+  "nombre": "Arroz meloso de setas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "arroz-frito",
+  "nombre": "Arroz frito con huevo y verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "arroz-bacalao",
+  "nombre": "Arroz con bacalao",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "risotto-calabaza",
+  "nombre": "Risotto de calabaza",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "berenjenas-gratinadas",
+  "nombre": "Berenjenas gratinadas con queso",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "calabacines-rellenos",
+  "nombre": "Calabacines rellenos de carne",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pimientos-rellenos",
+  "nombre": "Pimientos rellenos de arroz y carne",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "patatas-rellenas",
+  "nombre": "Patatas asadas rellenas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "champinones-ajillo",
+  "nombre": "Champiñones al ajillo con huevo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "patatas-bravas",
+  "nombre": "Patatas bravas con huevo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "coliflor-gratinada",
+  "nombre": "Coliflor gratinada con bechamel",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "brocoli-gratinado",
+  "nombre": "Brócoli gratinado con queso",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "menestra",
+  "nombre": "Menestra de verduras con jamón",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "verduras-horno",
+  "nombre": "Verduras asadas con queso de cabra",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pizza-jamon-champi",
+  "nombre": "Pizza de jamón y champiñones",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pizza-barbacoa",
+  "nombre": "Pizza de pollo y bacon",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "sandwich-mixto",
+  "nombre": "Sándwich mixto con ensalada",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "tostadas-tomate",
+  "nombre": "Tostadas con tomate, jamón y queso",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "nachos-gratinados",
+  "nombre": "Nachos gratinados con carne",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "poke-salmon",
+  "nombre": "Poke bowl de salmón",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pollo-naranja",
+  "nombre": "Pollo a la naranja",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pollo-pepitoria",
+  "nombre": "Pollo en pepitoria",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pollo-verduras-wok",
+  "nombre": "Salteado de pollo con verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "nuggets-caseros",
+  "nombre": "Nuggets de pollo caseros",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "san-jacobos",
+  "nombre": "San jacobos caseros",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pollo-asado-limon",
+  "nombre": "Pollo asado al limón",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "burritos",
+  "nombre": "Burritos de carne y alubias",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "lomo-naranja",
+  "nombre": "Lomo a la naranja",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "solomillo-pimienta",
+  "nombre": "Solomillo a la pimienta",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "filetes-ternera-patatas",
+  "nombre": "Filete de ternera con patatas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "flamenquines",
+  "nombre": "Flamenquines",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "cordero-horno",
+  "nombre": "Chuletas de cordero con patatas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "garbanzos-bacalao",
+  "nombre": "Garbanzos con bacalao",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "lentejas-curry",
+  "nombre": "Lentejas al curry",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "alubias-chorizo",
+  "nombre": "Alubias con chorizo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "merluza-gallega",
+  "nombre": "Merluza a la gallega",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "bacalao-patatas",
+  "nombre": "Bacalao con patatas al horno",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "lubina-horno",
+  "nombre": "Lubina al horno",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "boquerones-fritos",
+  "nombre": "Boquerones fritos",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "marmitako",
+  "nombre": "Marmitako de atún",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pescado-horno",
+  "nombre": "Merluza al horno con verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "calamares-plancha",
+  "nombre": "Merluza y langostinos a la plancha con ensalada",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "varitas-pure",
+  "nombre": "Varitas de merluza con puré",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "dorada-sal",
+  "nombre": "Dorada a la espalda con ensalada",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "tortilla-francesa-jamon",
+  "nombre": "Tortilla francesa con jamón y ensalada",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "huevos-rellenos",
+  "nombre": "Huevos rellenos de atún",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "quiche-verduras",
+  "nombre": "Quiche de verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "tortilla-patata-cebolla",
+  "nombre": "Tortilla de patata con cebolla y ensalada",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "crema-coliflor",
+  "nombre": "Crema de coliflor",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "crema-lentejas",
+  "nombre": "Crema de lentejas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "vichyssoise",
+  "nombre": "Crema de puerros fría (vichyssoise)",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "sopa-tomate",
+  "nombre": "Sopa de tomate con picatostes",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "minestrone",
+  "nombre": "Sopa minestrone",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "porrusalda",
+  "nombre": "Porrusalda",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "crema-boniato",
+  "nombre": "Crema de boniato y zanahoria",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "ensalada-griega",
+  "nombre": "Ensalada griega",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "ensalada-cuscus",
+  "nombre": "Ensalada de cuscús",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "ensalada-espinacas",
+  "nombre": "Ensalada de espinacas con fresas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "ensalada-salmon",
+  "nombre": "Ensalada de salmón ahumado",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "escalivada",
+  "nombre": "Escalivada con pan tostado",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pasta-puttanesca",
+  "nombre": "Espaguetis a la puttanesca",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pasta-arrabiata",
+  "nombre": "Macarrones arrabiata con bacon",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "fideos-cazuela",
+  "nombre": "Fideos a la cazuela",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "arroz-curry",
+  "nombre": "Arroz al curry con verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "arroz-banda",
+  "nombre": "Arroz a banda",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pure-salchichas",
+  "nombre": "Puré de patatas con salchichas",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "judias-jamon",
+  "nombre": "Judías verdes con jamón y patata",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "espinacas-garbanzos",
+  "nombre": "Espinacas con garbanzos",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "alcachofas-jamon",
+  "nombre": "Alcachofas con jamón",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "esparragos-plancha",
+  "nombre": "Espárragos a la plancha con huevo",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "boniato-relleno",
+  "nombre": "Boniato asado con queso fresco",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "wok-tallarines",
+  "nombre": "Tallarines salteados con verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "pizza-vegetal",
+  "nombre": "Pizza de verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "bocadillo-lomo",
+  "nombre": "Bocadillo de lomo con pimientos",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "kebab-casero",
+  "nombre": "Wrap de pollo con salsa de yogur",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "crepes-salados",
+  "nombre": "Crepes de jamón y queso",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ },
+ {
+  "slug": "bowl-pollo",
+  "nombre": "Bowl de pollo, arroz y verduras",
+  "nativo": "",
+  "pais": "España",
+  "categoria": ""
+ }
+]

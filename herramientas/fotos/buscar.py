@@ -4,12 +4,13 @@
 Genera fotos-recetas/_candidatas/candidatas.json y hojas de contacto (hoja-XX.jpg) para revisarlas a ojo.
 Solo CC0, dominio público, CC BY y CC BY-SA. Se descartan NC, ND, dibujos, logotipos, mapas y SVG.
 """
-import io, json, re, time, html, urllib.parse, urllib.request
+import io, json, os, re, time, html, urllib.parse, urllib.request
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 AQUI = Path(__file__).resolve().parent
-SALIDA = AQUI.parent.parent / 'fotos-recetas' / '_candidatas'
+ENTRADA = os.environ.get('ENTRADA', 'pendientes.json')
+SALIDA = AQUI.parent.parent / 'fotos-recetas' / os.environ.get('CARPETA', '_candidatas')
 UA = 'MiCompraInteligente/1.0 (https://mateocodoner.github.io/mi-compra-inteligente/; busqueda de fotos con licencia abierta)'
 API = 'https://commons.wikimedia.org/w/api.php'
 OK_LIC = re.compile(r'^(CC0|Public domain|PD[- ].*|CC BY(-SA)? \d\.\d( [a-z]+)?)$', re.I)
@@ -57,13 +58,17 @@ def descargar(url):
             time.sleep(2 * (i + 1))
 
 def main():
-    pend = json.loads((AQUI / 'pendientes.json').read_text())
+    pend = json.loads((AQUI / ENTRADA).read_text())
     SALIDA.mkdir(parents=True, exist_ok=True)
     todo = {}
     for n, r in enumerate(pend, 1):
         palabras = [w for w in re.findall(r'[a-zà-ÿ]+', r['nombre'].lower()) if len(w) > 2]
         vistos, cands = set(), []
-        for q in [r['nombre'] + ' dish', r['nombre'], (r['nativo'] or '') + ' food']:
+        qs = [r['nombre'] + ' dish', r['nombre'], (r['nativo'] or '') + ' food']
+        if os.environ.get('IDIOMA') == 'es':
+            corto = ' '.join(re.findall(r'[A-Za-zÀ-ÿ]+', r['nombre'])[:3])
+            qs = [r['nombre'], r['nombre'] + ' plato', corto + ' comida', corto]
+        for q in qs:
             if not q.strip() or len(cands) >= N_CAND * 2: continue
             for c in buscar(q):
                 if c['titulo'] in vistos: continue
