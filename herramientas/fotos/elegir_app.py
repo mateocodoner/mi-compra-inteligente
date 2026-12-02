@@ -10,16 +10,20 @@ RAIZ = D.RAIZ; OUT = RAIZ / 'platos-reales'; OUT.mkdir(exist_ok=True)
 sel = json.loads((D.AQUI / 'elegidas-app.json').read_text())
 cand = json.loads((RAIZ / 'fotos-recetas' / '_candidatas-app' / 'candidatas.json').read_text())
 limpia = lambda t: re.sub(r'<[^>]+>', '', t or '').strip()
-cred, ok = {}, 0
+import time
+prev = OUT / 'creditos.json'
+cred, ok = (json.loads(prev.read_text()) if prev.exists() else {}), 0
 for slug, n in sel.items():
+    if slug in cred and (OUT / f'{slug}.webp').exists(): continue
     c = cand[slug]['candidatas'][n - 1]
+    time.sleep(2)
     try:
         lic = limpia(c['licencia'])
         if not D.OK_LIC.match(lic): raise ValueError('licencia no admitida: ' + lic)
         try: crudo = D.bajar(c['url_original'])
         except Exception: crudo = D.bajar(c['miniatura'])
         img = Image.open(io.BytesIO(crudo)); img.load()
-        if img.format != 'JPEG' or img.width < D.ANCHO_MIN: raise ValueError('formato/tamaño')
+        if img.format != 'JPEG' or img.width < D.ANCHO_MIN: raise ValueError(f'formato/tamaño {img.format} {img.width}')
         b, q, w = D.a_webp(img)
         (OUT / f'{slug}.webp').write_bytes(b)
         cred[slug] = {'receta': cand[slug]['nombre'], 'archivo': f'{slug}.webp', 'kb': round(len(b)/1024, 1), 'autor': limpia(c['autor']) or 'desconocido',
