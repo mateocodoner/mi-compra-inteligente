@@ -25,7 +25,8 @@ jobs:
           npm i @capacitor/core@latest @capacitor/cli@latest @capacitor/android@latest @capacitor/assets@latest
           npx cap add android
           mkdir -p assets
-          convert ../icons/icon-maskable-512.png -resize 1024x1024 assets/icon-only.png
+          pip install -q pillow
+          python3 -c "from PIL import Image; Image.open('../icons/icon-maskable-512.png').convert('RGBA').resize((1024,1024),Image.LANCZOS).save('assets/icon-only.png')"
           npx capacitor-assets generate --android --iconBackgroundColor '#F6F1E7' --iconBackgroundColorDark '#1F6B47' --splashBackgroundColor '#F6F1E7' || echo "iconos: se usan los de por defecto"
           npx cap sync android
           sed -i "s/versionCode [0-9]*/versionCode ${{ github.run_number }}/; s/versionName \"[^\"]*\"/versionName \"1.0.${{ github.run_number }}\"/" android/app/build.gradle
