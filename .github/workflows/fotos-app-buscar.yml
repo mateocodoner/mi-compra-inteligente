@@ -1,4 +1,4 @@
-name: Fotos de la app: buscar candidatas
+name: Fotos de la app - buscar candidatas
 on:
   workflow_dispatch:
 permissions:
