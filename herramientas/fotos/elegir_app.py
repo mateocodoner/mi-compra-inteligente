@@ -23,7 +23,7 @@ for slug, n in sel.items():
         try: crudo = D.bajar(c['url_original'])
         except Exception: crudo = D.bajar(c['miniatura'])
         img = Image.open(io.BytesIO(crudo)); img.load()
-        if img.format != 'JPEG' or img.width < D.ANCHO_MIN: raise ValueError(f'formato/tamaño {img.format} {img.width}')
+        if img.format not in ('JPEG', 'MPO') or img.width < D.ANCHO_MIN: raise ValueError(f'formato/tamaño {img.format} {img.width}')
         b, q, w = D.a_webp(img)
         (OUT / f'{slug}.webp').write_bytes(b)
         cred[slug] = {'receta': cand[slug]['nombre'], 'archivo': f'{slug}.webp', 'kb': round(len(b)/1024, 1), 'autor': limpia(c['autor']) or 'desconocido',
