@@ -3078,7 +3078,7 @@ function commit(){ save(); render(); if(hoja) pintarHoja(); if(ficha) pintarFich
 // Fin de semana: lo que sobra y se conserva pasa a la despensa; los frescos se dan por gastados
 /* ================= Usuarios y opiniones (CRM básico en Supabase) ================= */
 const CRM_API={url:'https://ugofryfbjcapifmwgcms.supabase.co', clave:'sb_publishable_ufxfYW_N39ecBhJxV12mJg_voaj4td2'};   // se rellena al conectar Supabase (solo la clave pública)
-const CONTACTO='';                  // email para pedir que se borren los datos
+const CONTACTO='mateocodoneralemany@gmail.com';                  // email para pedir que se borren los datos
 try{ if(location.hostname==='localhost'){ const d=JSON.parse(localStorage.getItem('mci-crm-pruebas')||'null'); if(d) Object.assign(CRM_API,d); } }catch(e){}
 const crmActivo=()=>!!CRM_API.url;
 const miId=()=>{ try{ let id=localStorage.getItem('mci-uid'); if(!id){ id=crypto.randomUUID?crypto.randomUUID():'10000000-1000-4000-8000-100000000000'.replace(/[018]/g,c=>(c^crypto.getRandomValues(new Uint8Array(1))[0]&15>>c/4).toString(16)); localStorage.setItem('mci-uid',id);} return id; }catch(e){ return null; } };
