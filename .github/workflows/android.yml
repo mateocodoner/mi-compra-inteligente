@@ -42,7 +42,10 @@ jobs:
         run: |
           if [ -z "$KS_B64" ]; then echo "Sin clave de firma: se omite el AAB."; exit 0; fi
           ./gradlew bundleRelease --no-daemon
-          echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/subida.jks"
+          KS_PW="$(printf '%s' "$KS_PW" | tr -d '[:space:]')"
+          printf '%s' "$KS_B64" | tr -d '[:space:]' | base64 -d > "$RUNNER_TEMP/subida.jks"
+          echo "Clave decodificada: $(wc -c < "$RUNNER_TEMP/subida.jks") bytes (deben ser 2668) · contraseña de ${#KS_PW} caracteres (deben ser 20)"
+          keytool -list -keystore "$RUNNER_TEMP/subida.jks" -storepass "$KS_PW" 2>&1 | grep -E "Keystore type|micompra|Exception|error" || true
           AAB=app/build/outputs/bundle/release/app-release.aab
           jarsigner -sigalg SHA256withRSA -digestalg SHA-256 -keystore "$RUNNER_TEMP/subida.jks" -storepass "$KS_PW" "$AAB" micompra
           jarsigner -verify "$AAB" | head -2
