@@ -19,7 +19,7 @@ h1{font-size:26px;margin:0}
 .k span{color:var(--muted);font-size:14px}
 .meta{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;gap:8px}
 .bar{height:14px;border-radius:9px;background:var(--soft);overflow:hidden}.bar i{display:block;height:100%;background:var(--green);border-radius:9px}
-.fila{display:grid;grid-template-columns:110px 1fr 40px;gap:10px;align-items:center;font-size:14px}
+.fila{display:grid;grid-template-columns:140px 1fr 40px;gap:10px;align-items:center;font-size:14px}
 .fila .bar{height:10px}
 .err{background:#FDECEC;color:#8A1C1C;border-radius:12px;padding:12px}
 small{color:var(--muted)}
@@ -31,6 +31,7 @@ small{color:var(--muted)}
   <div class="meta"><b id="meta-t">Objetivo: 50 opiniones</b><div class="bar"><i id="meta-b" style="width:0"></i></div><small id="meta-s"></small></div>
   <div class="kpis" id="kpis"></div>
   <div class="meta"><b>Notas</b><div id="notas"></div></div>
+  <div class="meta"><b>De qué opinan</b><div id="temas"></div></div>
   <div class="meta"><b>Supermercados</b><div id="supers"></div></div>
   <p class="sub"><small>Solo números, sin datos personales. Los comentarios y los emails se leen en Supabase → Table Editor → opiniones.</small></p>
 </main>
@@ -53,11 +54,14 @@ async function cargar(){
     $('meta-b').style.width=Math.min(100,op/50*100)+'%';
     $('meta-t').textContent=`Objetivo: 50 opiniones · llevas ${op}`;
     $('meta-s').textContent=op>=50?'¡Objetivo cumplido!':`Faltan ${50-op}`;
-    const k=[['Usuarios',d.usuarios],['Activos esta semana',d.activos_7_dias],['Vuelven otro día',d.vuelven],['Hicieron la lista',d.hicieron_lista],['Terminaron una compra',d.terminaron_compra],['Nota media',d.nota_media!=null?String(d.nota_media).replace('.',',')+' / 5':'—'],['Opiniones',d.opiniones],['Aceptan que les escribas',d.con_contacto]];
+    const k=[['Móviles que han entrado',d.moviles],['Entradas hoy',d.entradas_hoy],['Entradas, 7 días',d.entradas_7_dias],['Usuarios que ayudan',d.usuarios],['Activos esta semana',d.activos_7_dias],['Vuelven otro día',d.vuelven],['Hicieron la lista',d.hicieron_lista],['Terminaron una compra',d.terminaron_compra],['Nota media',d.nota_media!=null?String(d.nota_media).replace('.',',')+' / 5':'—'],['Opiniones',d.opiniones],['Aceptan que les escribas',d.con_contacto]];
     $('kpis').innerHTML=k.map(([t,v])=>`<div class="k"><b>${v??0}</b><span>${t}</span></div>`).join('');
     const notas={}; for(let n=5;n>=1;n--) notas['★'.repeat(n)]=(d.notas||{})[n]||0;
     $('notas').innerHTML=filas(notas);
     $('supers').innerHTML=filas(d.supermercados,(a,b)=>b[1]-a[1]);
+    const NT={menu:'Menú',lista:'Lista de la compra',recetas:'Recetas',despensa:'Despensa',ahorro:'Ahorro',diseno:'Diseño y facilidad',otro:'Otra cosa'};
+    const tm={}; Object.entries(d.temas||{}).forEach(([k2,v])=>tm[NT[k2]||k2]=v);
+    if($('temas')) $('temas').innerHTML=filas(tm,(a,b)=>b[1]-a[1]);
   }catch(e){ $('cuando').innerHTML='<span class="err">No se han podido cargar los datos. Revisa la conexión y que el SQL esté ejecutado.</span>'; }
 }
 cargar(); setInterval(cargar,60000);

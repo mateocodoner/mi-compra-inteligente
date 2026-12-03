@@ -2437,7 +2437,7 @@ function render(){
 
 const aviso=`<p class="aviso">Precios orientativos de demostración. App independiente, sin relación con ningún supermercado.</p>`;
 
-const VERSION_APP='33 · 1 dic';  // súbela en cada cambio: sirve para saber qué versión tiene cada móvil
+const VERSION_APP='36 · 3 dic';  // súbela en cada cambio: sirve para saber qué versión tiene cada móvil
 const PRESU_MIN=20, PRESU_MAX=400;
 const FRECUENCIAS=[[7,'Toda la semana','De lunes a domingo'],[4,'4 días','Desde hoy'],[3,'3 días','Desde hoy'],[2,'2 días','Desde hoy']];
 function vHogar(){
@@ -3087,17 +3087,32 @@ function apuntar(evento){
   const id=miId(); if(!id) return;
   rpcCrm('apuntar_uso',{p_id:id,p_evento:evento,p_super:miSuper(),p_personas:state.hogar.personas,p_version:VERSION_APP}).catch(()=>{});
 }
+// Cuenta, sin pedir nada y sin identificar a nadie, que alguien ha abierto la app: +1 al día por móvil.
+// No se envía ningún identificador ni dato: solo «ha entrado uno» y si es la primera vez en este móvil.
+async function contarEntrada(){
+  try{
+    if(!crmActivo()||!navigator.onLine||/\/prueba\//.test(location.pathname)) return;
+    const hoy=hoyISO(); if(localStorage.getItem('mci-entrada')===hoy) return;
+    localStorage.setItem('mci-entrada',hoy);   // se marca antes para no contar dos veces si se abre rápido
+    const nuevo=!localStorage.getItem('mci-visto');
+    try{ await rpcCrm('contar_entrada',{p_nuevo:nuevo}); if(nuevo) localStorage.setItem('mci-visto',hoy); }
+    catch(e){ localStorage.removeItem('mci-entrada'); }   // sin conexión o sin el SQL: se reintenta la próxima vez
+  }catch(e){}
+}
 function avisoAyuda(){
   if(!crmActivo()||state.ayuda!==undefined||state.nuevo) return '';
   return `<div class="card ayuda"><b>¿Nos ayudas a mejorar la app?</b><p class="small muted">Contamos, sin tu nombre ni tu email, cuánta gente la usa y si vuelve. Nada más.</p>
     <div class="row" style="gap:8px"><button class="btn sm grow" data-act="ayuda" data-v="si">Vale</button><button class="btn ghost sm grow" data-act="ayuda" data-v="no">No, gracias</button></div></div>`;
 }
-let opNota=0;
+let opNota=0, opTemas=[];
+const TEMAS_OP=[['menu','Menú'],['lista','Lista de la compra'],['recetas','Recetas'],['despensa','Despensa'],['ahorro','Ahorro'],['diseno','Diseño y facilidad'],['otro','Otra cosa']];
 function formOpinion(){
   if(!crmActivo()) return '';
   if(state.opinado) return `<div class="card opinion hecho"><b>${icon('ok',18)} ¡Gracias por tu opinión!</b><button class="linkbtn" data-act="op-otra">Dejar otra</button></div>`;
   return `<div class="card opinion"><b>¿Qué te parece la app?</b>
     <div class="estrellas" role="group" aria-label="Tu nota">${[1,2,3,4,5].map(n=>`<button data-act="op-nota" data-v="${n}" aria-pressed="${n<=opNota}" aria-label="${n} de 5">★</button>`).join('')}</div>
+    <p class="small muted" style="margin:0">¿De qué quieres opinar? Marca lo que quieras, o nada.</p>
+    <div class="chips" role="group" aria-label="Temas">${TEMAS_OP.map(([k,t])=>`<button type="button" class="chip" data-act="op-tema" data-v="${k}" aria-pressed="${opTemas.includes(k)}">${t}</button>`).join('')}</div>
     <textarea id="op-com" rows="3" maxlength="1500" placeholder="¿Qué te gusta? ¿Qué cambiarías?"></textarea>
     <label class="op-check"><input type="checkbox" id="op-acepta"> Quiero que me escribáis sobre la app</label>
     <input id="op-email" type="email" maxlength="200" placeholder="Tu email (opcional)" autocomplete="email" hidden>
@@ -3109,7 +3124,11 @@ async function enviarOpinion(){
   const com=document.getElementById('op-com')?.value||'', acepta=!!document.getElementById('op-acepta')?.checked, email=acepta?(document.getElementById('op-email')?.value||'').trim():'';
   if(acepta&&email&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ toast('Revisa el email'); return; }
   const b=document.querySelector('[data-act="op-enviar"]'); if(b){ b.disabled=true; b.textContent='Enviando…'; }
-  try{ await rpcCrm('dejar_opinion',{p_id:miId(),p_nota:opNota,p_comentario:com,p_email:email,p_acepta:acepta&&!!email}); state.opinado=true; opNota=0; save(); render(); toast('¡Gracias! Tu opinión nos ayuda mucho'); }
+  try{
+    const cuerpo={p_id:miId(),p_nota:opNota,p_comentario:com,p_email:email,p_acepta:acepta&&!!email};
+    try{ await rpcCrm('dejar_opinion',Object.assign({p_temas:opTemas},cuerpo)); }
+    catch(e1){ if(!navigator.onLine) throw e1; await rpcCrm('dejar_opinion',cuerpo); }   // si el SQL nuevo aún no está en Supabase, la opinión se guarda igual, sin los temas
+    state.opinado=true; opNota=0; opTemas=[]; save(); render(); toast('¡Gracias! Tu opinión nos ayuda mucho'); }
   catch(e){ if(b){ b.disabled=false; b.textContent='Enviar opinión'; } toast(navigator.onLine?'No se ha podido enviar. Prueba en un rato':'Sin conexión: inténtalo cuando tengas internet'); }
 }
 
@@ -3237,6 +3256,7 @@ document.addEventListener('click',e=>{
     case 'aviso-x': state.avisoCerrado=hoyISO(); break;
     case 'ayuda': state.ayuda=v==='si'; save(); if(state.ayuda){ apuntar('abre'); toast('¡Gracias!'); } break;
     case 'op-nota': opNota=Number(v); document.querySelectorAll('[data-act="op-nota"]').forEach(x=>x.setAttribute('aria-pressed',String(Number(x.dataset.v)<=opNota))); return;
+    case 'op-tema': opTemas=opTemas.includes(v)?opTemas.filter(x=>x!==v):[...opTemas,v]; document.querySelectorAll('[data-act="op-tema"]').forEach(x=>x.setAttribute('aria-pressed',String(opTemas.includes(x.dataset.v)))); return;
     case 'op-enviar': enviarOpinion(); return;
     case 'op-otra': state.opinado=false; break;
     case 'rap': h.rapido=!h.rapido; break;
@@ -3316,6 +3336,7 @@ diaSel=diaInicial();
 aprovechar();
 render();
 if(state.nuevo) pintarBienvenida(); else apuntar('abre');
+contarEntrada(); document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible') contarEntrada(); });
 if(state.modoSuper&&tab==='lista') pedirPantalla();
 </script>
 

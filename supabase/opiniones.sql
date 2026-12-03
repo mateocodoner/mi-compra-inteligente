@@ -9,10 +9,15 @@
 --     terminó una compra. Solo si la persona acepta ayudar a mejorar la app.
 --   · opiniones: nota de 1 a 5, comentario y, si la persona quiere, su email.
 --
+--   · entradas: cuántas veces se abre la app cada día y cuántos móviles la
+--     abren por primera vez. Se cuenta a todo el mundo, sin pedir nada y sin
+--     guardar ningún identificador: solo números.
+--   · temas: lo que la persona marca en su opinión (menú, lista, recetas…).
+--
 --  Seguridad:
 --   · Con la clave pública NO se pueden leer ni tocar las tablas.
---   · La app solo puede llamar a 3 funciones: apuntar un uso, dejar una
---     opinión y ver el resumen (solo números, sin emails ni comentarios).
+--   · La app solo puede llamar a 4 funciones: apuntar un uso, contar una
+--     entrada, dejar una opinión y ver el resumen (solo números, sin emails ni comentarios).
 --   · Los comentarios y emails solo los ves tú, en Supabase → Table Editor.
 -- =====================================================================
 
@@ -39,9 +44,18 @@ create table if not exists public.opiniones (
   acepta_contacto boolean not null default false
 );
 
+-- Entradas: un contador por día, sin identificar a nadie
+create table if not exists public.entradas (
+  dia      date primary key,
+  entradas int not null default 0,
+  nuevos   int not null default 0
+);
+alter table public.opiniones add column if not exists temas text[];
+
+alter table public.entradas  enable row level security;
 alter table public.usuarios  enable row level security;
 alter table public.opiniones enable row level security;
-revoke all on public.usuarios, public.opiniones from anon, authenticated, public;
+revoke all on public.usuarios, public.opiniones, public.entradas from anon, authenticated, public;
 revoke all on sequence public.opiniones_id_seq from anon, authenticated, public;
 
 -- Apuntar un uso: 'abre' (una vez al día), 'lista' o 'compra'
@@ -64,8 +78,19 @@ begin
   where id = p_id;
 end $$;
 
+-- Contar una entrada: «ha entrado alguien» (y si es la primera vez en ese móvil)
+create or replace function public.contar_entrada(p_nuevo boolean)
+returns void language sql security definer set search_path = public as $$
+  insert into public.entradas(dia, entradas, nuevos)
+  values ((now() at time zone 'Europe/Madrid')::date, 1, case when coalesce(p_nuevo,false) then 1 else 0 end)
+  on conflict (dia) do update set
+    entradas = public.entradas.entradas + 1,
+    nuevos   = public.entradas.nuevos + case when coalesce(p_nuevo,false) then 1 else 0 end;
+$$;
+
 -- Dejar una opinión (como mucho 3 al día por móvil, para evitar abusos)
-create or replace function public.dejar_opinion(p_id uuid, p_nota int, p_comentario text, p_email text, p_acepta boolean)
+drop function if exists public.dejar_opinion(uuid,int,text,text,boolean);
+create or replace function public.dejar_opinion(p_id uuid, p_nota int, p_comentario text, p_email text, p_acepta boolean, p_temas text[] default null)
 returns void language plpgsql security definer set search_path = public as $$
 begin
   if p_nota is null or p_nota not between 1 and 5 then raise exception 'nota no válida'; end if;
@@ -73,16 +98,22 @@ begin
     raise exception 'demasiadas opiniones hoy';
   end if;
   insert into public.usuarios(id) values (p_id) on conflict (id) do nothing;
-  insert into public.opiniones(usuario, nota, comentario, email, acepta_contacto)
+  insert into public.opiniones(usuario, nota, comentario, email, acepta_contacto, temas)
   values (p_id, p_nota, nullif(left(trim(p_comentario),1500),''),
           case when coalesce(p_acepta,false) then nullif(lower(trim(p_email)),'') end,
-          coalesce(p_acepta,false) and nullif(trim(p_email),'') is not null);
+          coalesce(p_acepta,false) and nullif(trim(p_email),'') is not null,
+          (select array_agg(t) from (select distinct t from unnest(p_temas) t where t in ('menu','lista','recetas','despensa','ahorro','diseno','otro') limit 7) x));
 end $$;
 
 -- Resumen para el panel: solo números, nada personal
 create or replace function public.resumen()
 returns jsonb language sql stable security definer set search_path = public as $$
   select jsonb_build_object(
+    'moviles',             (select coalesce(sum(nuevos),0) from public.entradas),
+    'entradas_total',      (select coalesce(sum(entradas),0) from public.entradas),
+    'entradas_hoy',        (select coalesce(sum(entradas),0) from public.entradas where dia = (now() at time zone 'Europe/Madrid')::date),
+    'entradas_7_dias',     (select coalesce(sum(entradas),0) from public.entradas where dia > (now() at time zone 'Europe/Madrid')::date - 7),
+    'temas',               (select coalesce(jsonb_object_agg(t, n), '{}'::jsonb) from (select t, count(*) n from public.opiniones, unnest(temas) t group by t) x),
     'usuarios',            (select count(*) from public.usuarios),
     'activos_7_dias',      (select count(*) from public.usuarios where ultima_vez > now() - interval '7 days'),
     'vuelven',             (select count(*) from public.usuarios where dias_activo >= 2),
@@ -99,8 +130,8 @@ returns jsonb language sql stable security definer set search_path = public as $
   );
 $$;
 
-revoke all on function public.apuntar_uso(uuid,text,text,int,text), public.dejar_opinion(uuid,int,text,text,boolean), public.resumen() from public;
-grant execute on function public.apuntar_uso(uuid,text,text,int,text), public.dejar_opinion(uuid,int,text,text,boolean), public.resumen() to anon, authenticated;
+revoke all on function public.apuntar_uso(uuid,text,text,int,text), public.dejar_opinion(uuid,int,text,text,boolean,text[]), public.contar_entrada(boolean), public.resumen() from public;
+grant execute on function public.apuntar_uso(uuid,text,text,int,text), public.dejar_opinion(uuid,int,text,text,boolean,text[]), public.contar_entrada(boolean), public.resumen() to anon, authenticated;
 
 -- =====================================================================
 --  NOTIFICACIONES («Uy, ¿qué habrá nuevo?»)
