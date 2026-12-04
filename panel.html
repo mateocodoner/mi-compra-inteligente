@@ -6,64 +6,154 @@
 <meta name="robots" content="noindex">
 <title>Panel · Mi Compra Inteligente</title>
 <style>
-:root{--bg:#F4FBF6;--card:#FFFFFF;--ink:#10261A;--muted:#4A5D52;--line:#D5EADC;--green:#10934F;--soft:#E3F5E9;--leaf:#FFB627}
-@media (prefers-color-scheme:dark){:root{--bg:#0E1A13;--card:#16261C;--ink:#EAF5EE;--muted:#A9C2B3;--line:#24402F;--soft:#1C3527}}
+:root{--bg:#F4FBF6;--card:#FFFFFF;--ink:#10261A;--muted:#4A5D52;--line:#D5EADC;--green:#10934F;--deep:#0C6B3A;--soft:#E3F5E9;--leaf:#F5A524;--shadow:0 1px 2px rgba(16,38,26,.06),0 8px 24px rgba(16,38,26,.06)}
+@media (prefers-color-scheme:dark){:root{--bg:#0E1A13;--card:#16261C;--ink:#EAF5EE;--muted:#A9C2B3;--line:#24402F;--soft:#1C3527;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25)}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:860px;margin:0 auto;padding:24px 16px 48px;display:grid;gap:16px}
-h1{font-size:26px;margin:0}
-.sub{color:var(--muted);margin:0}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
-.k{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
-.k b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
-.k span{color:var(--muted);font-size:14px}
-.meta{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;gap:8px}
-.bar{height:14px;border-radius:9px;background:var(--soft);overflow:hidden}.bar i{display:block;height:100%;background:var(--green);border-radius:9px}
-.fila{display:grid;grid-template-columns:140px 1fr 40px;gap:10px;align-items:center;font-size:14px}
-.fila .bar{height:10px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:980px;margin:0 auto;padding:28px 16px 56px;display:grid;gap:18px}
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-size:28px;line-height:1.15;margin:0;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:4px 0 0;font-size:14px;display:flex;align-items:center;gap:8px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(16,147,79,.5);animation:pulso 2s infinite}
+@keyframes pulso{70%{box-shadow:0 0 0 9px rgba(16,147,79,0)}100%{box-shadow:0 0 0 0 rgba(16,147,79,0)}}
+button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer;min-height:40px;touch-action:manipulation}
+button:hover{border-color:var(--green)}
+button:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+
+/* Números grandes */
+.hero{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:14px}
+.big{border-radius:22px;padding:22px 24px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:150px;box-shadow:var(--shadow)}
+.big b{font-size:clamp(44px,9vw,84px);line-height:1;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.big span{font-size:15px;font-weight:600;opacity:.9}
+.big.main{background:linear-gradient(135deg,#10934F,#0C6B3A);color:#F4FBF6}
+.big.main b{font-size:clamp(56px,12vw,112px)}
+.big.alt{background:var(--card);border:1px solid var(--line)}
+.big.alt b{color:var(--green)}
+.big small{font-size:13px;font-weight:500;opacity:.8}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px 22px;box-shadow:var(--shadow);display:grid;gap:14px;align-content:start}
+.card h2{font-size:13px;margin:0;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);font-weight:700}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+
+/* Objetivo */
+.meta{display:grid;gap:10px}
+.meta .t{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.meta .t b{font-size:18px}
+.pista{height:18px;border-radius:12px;background:var(--soft);overflow:hidden}
+.pista i{display:block;height:100%;width:0;background:linear-gradient(90deg,#10934F,#3DBE7A);border-radius:12px;transition:width 1s cubic-bezier(.2,.8,.2,1)}
+
+/* Nota */
+.nota{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.nota .n{font-size:64px;font-weight:800;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.nota .n small{font-size:22px;color:var(--muted);font-weight:600}
+.stars{font-size:34px;letter-spacing:3px;line-height:1;background:linear-gradient(90deg,var(--leaf) var(--p,0%),var(--line) var(--p,0%));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+
+/* Filas con barras */
+.fila{display:grid;grid-template-columns:minmax(96px,190px) 1fr 96px;gap:12px;align-items:center;font-size:15px}
+.fila .bar{height:12px;border-radius:8px;background:var(--soft);overflow:hidden}
+.fila .bar i{display:block;height:100%;width:0;border-radius:8px;background:var(--green);transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.fila.o .bar i{background:var(--leaf)}
+.fila b{font-variant-numeric:tabular-nums;font-size:16px;text-align:right;white-space:nowrap}
+.fila em{font-style:normal;color:var(--muted);font-size:13px;margin-left:6px;font-weight:500}
+.vacio{color:var(--muted);font-size:14px}
+
 .err{background:#FDECEC;color:#8A1C1C;border-radius:12px;padding:12px}
-small{color:var(--muted)}
+.pie{color:var(--muted);font-size:13px;margin:4px 0 0}
+@media (max-width:720px){.hero{grid-template-columns:1fr 1fr}.big.main{grid-column:1/-1}.cols{grid-template-columns:1fr}.big{min-height:120px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <main>
-  <div><h1>Panel de Mi Compra Inteligente</h1><p class="sub" id="cuando">Cargando…</p></div>
-  <div class="meta"><b id="meta-t">Objetivo: 50 opiniones</b><div class="bar"><i id="meta-b" style="width:0"></i></div><small id="meta-s"></small></div>
-  <div class="kpis" id="kpis"></div>
-  <div class="meta"><b>Notas</b><div id="notas"></div></div>
-  <div class="meta"><b>De qué opinan</b><div id="temas"></div></div>
-  <div class="meta"><b>Supermercados</b><div id="supers"></div></div>
-  <p class="sub"><small>Solo números, sin datos personales. Los comentarios y los emails se leen en Supabase → Table Editor → opiniones.</small></p>
+  <header>
+    <div><h1>Panel de Mi Compra Inteligente</h1><p class="sub"><span class="dot" aria-hidden="true"></span><span id="cuando">Cargando…</span></p></div>
+    <button id="act" type="button">Actualizar</button>
+  </header>
+
+  <section class="hero" aria-label="Entradas a la app">
+    <div class="big main"><span>Móviles que han abierto la app</span><b id="n-moviles">–</b><small>Cuenta cada móvil una vez, sin identificar a nadie</small></div>
+    <div class="big alt"><span>Entradas hoy</span><b id="n-hoy">–</b></div>
+    <div class="big alt"><span>Entradas en 7 días</span><b id="n-7">–</b></div>
+  </section>
+
+  <section class="card meta" aria-label="Objetivo de opiniones">
+    <div class="t"><b id="meta-t">Objetivo: 50 opiniones</b><span id="meta-s" class="vacio"></span></div>
+    <div class="pista"><i id="meta-b"></i></div>
+  </section>
+
+  <div class="cols">
+    <section class="card"><h2>Qué nota ponen</h2>
+      <div class="nota"><div class="n" id="nota-n">–</div><div><div class="stars" id="nota-s" aria-hidden="true">★★★★★</div><div class="vacio" id="nota-o"></div></div></div>
+      <div id="notas"></div>
+    </section>
+    <section class="card"><h2>Qué hace la gente</h2><div id="uso"></div></section>
+  </div>
+
+  <div class="cols">
+    <section class="card"><h2>De qué opinan</h2><div id="temas"></div></section>
+    <section class="card"><h2>Supermercados</h2><div id="supers"></div></section>
+  </div>
+
+  <p class="pie">Solo números, sin datos personales. «Usuarios que ayudan» son quienes aceptaron compartir su uso. Los comentarios y los emails se leen en Supabase → Table Editor → opiniones.</p>
 </main>
 <script>
 const CRM_API={url:'https://ugofryfbjcapifmwgcms.supabase.co', clave:'sb_publishable_ufxfYW_N39ecBhJxV12mJg_voaj4td2'};   // la misma URL y clave pública que la app
 try{ if(location.hostname==='localhost'){ const d=JSON.parse(localStorage.getItem('mci-crm-pruebas')||'null'); if(d) Object.assign(CRM_API,d); } }catch(e){}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const filas=(obj,orden)=>{ const e=Object.entries(obj||{}); if(orden) e.sort(orden); const mx=Math.max(1,...e.map(x=>x[1]));
-  return e.length?e.map(([k,v])=>`<div class="fila"><span>${esc(k)}</span><div class="bar"><i style="width:${v/mx*100}%"></i></div><b>${v}</b></div>`).join(''):'<small>Aún no hay datos</small>'; };
+const fmt=n=>Number(n||0).toLocaleString('es-ES',{useGrouping:'always'});
+const quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const previos={};
+function contar(id,hasta){            // el número sube hasta su valor
+  const el=$(id), a=previos[id]||0, b=Number(hasta)||0; previos[id]=b;
+  if(quieto||a===b){ el.textContent=fmt(b); return; }
+  const t0=performance.now(), dur=900;
+  (function paso(t){ const p=Math.min(1,(t-t0)/dur), e=1-Math.pow(1-p,3); el.textContent=fmt(Math.round(a+(b-a)*e)); if(p<1) requestAnimationFrame(paso); })(t0);
+}
+function filas(obj,{orden,total,clase}={}){
+  const e=Object.entries(obj||{}); if(orden) e.sort(orden);
+  const mx=Math.max(1,...e.map(x=>x[1]));
+  if(!e.length||e.every(x=>!x[1])) return '<div class="vacio">Aún no hay datos</div>';
+  return e.map(([k,v])=>{
+    const pc=total?` <em>${Math.round(v/total*100)} %</em>`:'';
+    return `<div class="fila ${clase||''}"><span>${esc(k)}</span><div class="bar"><i data-w="${v/mx*100}"></i></div><b>${fmt(v)}${pc}</b></div>`; }).join('');
+}
+function animarBarras(){ requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('.bar i[data-w]').forEach(i=>{ i.style.width=i.dataset.w+'%'; }))); }
 async function cargar(){
   if(!CRM_API.url){ $('cuando').innerHTML='<span class="err">Falta conectar Supabase.</span>'; return; }
   try{
     const r=await fetch(CRM_API.url.replace(/\/$/,'')+'/rest/v1/rpc/resumen',{method:'POST',cache:'no-store',
       headers:Object.assign({'Content-Type':'application/json',apikey:CRM_API.clave},/^sb_publishable_/.test(CRM_API.clave)?{}:{Authorization:'Bearer '+CRM_API.clave}),body:'{}'});
     if(!r.ok) throw new Error(r.status);
-    const d=await r.json();
-    $('cuando').textContent='Actualizado a las '+new Date().toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});
-    const op=d.personas_opinan??d.opiniones??0;
-    $('meta-b').style.width=Math.min(100,op/50*100)+'%';
-    $('meta-t').textContent=`Objetivo: 50 opiniones · llevas ${op}`;
-    $('meta-s').textContent=op>=50?'¡Objetivo cumplido!':`Faltan ${50-op}`;
-    const k=[['Móviles que han entrado',d.moviles],['Entradas hoy',d.entradas_hoy],['Entradas, 7 días',d.entradas_7_dias],['Usuarios que ayudan',d.usuarios],['Activos esta semana',d.activos_7_dias],['Vuelven otro día',d.vuelven],['Hicieron la lista',d.hicieron_lista],['Terminaron una compra',d.terminaron_compra],['Nota media',d.nota_media!=null?String(d.nota_media).replace('.',',')+' / 5':'—'],['Opiniones',d.opiniones],['Aceptan que les escribas',d.con_contacto]];
-    $('kpis').innerHTML=k.map(([t,v])=>`<div class="k"><b>${v??0}</b><span>${t}</span></div>`).join('');
-    const notas={}; for(let n=5;n>=1;n--) notas['★'.repeat(n)]=(d.notas||{})[n]||0;
-    $('notas').innerHTML=filas(notas);
-    $('supers').innerHTML=filas(d.supermercados,(a,b)=>b[1]-a[1]);
-    const NT={menu:'Menú',lista:'Lista de la compra',recetas:'Recetas',despensa:'Despensa',ahorro:'Ahorro',diseno:'Diseño y facilidad',otro:'Otra cosa'};
-    const tm={}; Object.entries(d.temas||{}).forEach(([k2,v])=>tm[NT[k2]||k2]=v);
-    if($('temas')) $('temas').innerHTML=filas(tm,(a,b)=>b[1]-a[1]);
+    pintar(await r.json());
   }catch(e){ $('cuando').innerHTML='<span class="err">No se han podido cargar los datos. Revisa la conexión y que el SQL esté ejecutado.</span>'; }
 }
+function pintar(d){
+  $('cuando').textContent='Actualizado a las '+new Date().toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});
+  contar('n-moviles',d.moviles); contar('n-hoy',d.entradas_hoy); contar('n-7',d.entradas_7_dias);
+
+  const op=d.personas_opinan??d.opiniones??0;
+  $('meta-t').textContent=`Objetivo: 50 opiniones · llevas ${fmt(op)}`;
+  $('meta-s').textContent=op>=50?'¡Objetivo cumplido!':`Faltan ${50-op}`;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{ $('meta-b').style.width=Math.min(100,op/50*100)+'%'; }));
+
+  const media=d.nota_media!=null?Number(d.nota_media):null;
+  $('nota-n').innerHTML=media!=null?String(media.toFixed(1)).replace('.',',')+'<small> / 5</small>':'–';
+  $('nota-s').style.setProperty('--p',(media!=null?media/5*100:0)+'%');
+  $('nota-o').textContent=d.opiniones?`${fmt(d.opiniones)} ${d.opiniones===1?'opinión':'opiniones'}${d.con_contacto?` · ${fmt(d.con_contacto)} aceptan que les escribas`:''}`:'Aún no hay opiniones';
+  const notas={}; for(let n=5;n>=1;n--) notas['★'.repeat(n)]=(d.notas||{})[n]||0;
+  $('notas').innerHTML=filas(notas,{total:d.opiniones,clase:'o'});
+
+  const u=d.usuarios||0;
+  $('uso').innerHTML=filas({'Usuarios que ayudan':u,'Activos esta semana':d.activos_7_dias,'Vuelven otro día':d.vuelven,'Hicieron la lista':d.hicieron_lista,'Terminaron una compra':d.terminaron_compra},{total:u});
+
+  const NT={menu:'Menú',lista:'Lista de la compra',recetas:'Recetas',despensa:'Despensa',ahorro:'Ahorro',diseno:'Diseño y facilidad',otro:'Otra cosa'};
+  const tm={}; Object.entries(d.temas||{}).forEach(([k,v])=>tm[NT[k]||k]=v);
+  $('temas').innerHTML=filas(tm,{orden:(a,b)=>b[1]-a[1]});
+  $('supers').innerHTML=filas(d.supermercados,{orden:(a,b)=>b[1]-a[1]});
+  animarBarras();
+}
+$('act').onclick=cargar;
 cargar(); setInterval(cargar,60000);
 </script>
 </body>
